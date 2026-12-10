@@ -1,0 +1,19 @@
+Command: ninja all
+[1/10] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\bootloader\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/2_light_drivers/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5210 bytes. 0x2df0 bytes (36%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_driver.c.obj
+[5/10] Linking C static library esp-idf\main\libmain.a
+[6/10] Generating esp-idf/esp_system/ld/sections.ld
+[7/10] Building C object CMakeFiles/2_light_drivers.elf.dir/project_elf_src_esp32c3.c.obj
+[8/10] Linking CXX executable 2_light_drivers.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c3 image...
+Merged 1 ELF section
+Successfully created esp32c3 image.
+Generated E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/2_light_drivers/build/2_light_drivers.bin
+[10/10] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/2_light_drivers/build/partition_table/partition-table.bin E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/2_light_drivers/build/2_light_drivers.bin"
+2_light_drivers.bin binary size 0x3e450 bytes. Smallest app partition is 0x190000 bytes. 0x151bb0 bytes (84%) free.

@@ -1,0 +1,82 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com8 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\2_light_drivers.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com8'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 12 2026 08:26:44[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (65) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (78) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 00190000[0m
+[0;32mI (91) boot:  5 ota_1            OTA app          00 11 001b0000 00190000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 00340000 00006000[0m
+[0;32mI (104) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c030020 size=0bd20h ( 48416) map[0m
+[0;32mI (123) esp_image: segment 1: paddr=0002bd48 vaddr=3fc8d800 size=01538h (  5432) load[0m
+[0;32mI (124) esp_image: segment 2: paddr=0002d288 vaddr=40380000 size=02d90h ( 11664) load[0m
+[0;32mI (132) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=23c7ch (146556) map[0m
+[0;32mI (161) esp_image: segment 4: paddr=00053ca4 vaddr=40382d90 size=0a900h ( 43264) load[0m
+[0;32mI (169) esp_image: segment 5: paddr=0005e5ac vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (173) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (174) boot: Disabling RNG early entropy source...[0m
+[0;32mI (187) cpu_start: Unicore app[0m
+[0;32mI (195) cpu_start: Pro cpu start user code[0m
+[0;32mI (195) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (195) app_init: Application information:[0m
+[0;32mI (195) app_init: Project name:     2_light_drivers[0m
+[0;32mI (200) app_init: App version:      1[0m
+[0;32mI (203) app_init: Compile time:     Sep 12 2026 08:21:33[0m
+[0;32mI (208) app_init: ELF file SHA256:  837ac0f29...[0m
+[0;32mI (212) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (216) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (220) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (224) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (228) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (234) heap_init: At 3FC8FEB0 len 00030150 (192 KiB): RAM[0m
+[0;32mI (239) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (245) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (251) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (258) spi_flash: detected chip: generic[0m
+[0;32mI (261) spi_flash: flash io: dio[0m
+[0;32mI (264) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (270) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (277) main_task: Started on CPU0[0m
+[0;32mI (307) main_task: Calling app_main()[0m
+[1;31mE (307) light_drivers: app_main[0m
+[0;32mI (307) light_drivers: NVS Flash initialization[0m
+[0;32mI (307) light_drivers: Application driver initialization[0m
+[0;32mI (327) light_drivers: [00] Hello world![0m
+[0;32mI (5327) light_drivers: [01] Hello world![0m
+[0;32mI (10327) light_drivers: [02] Hello world![0m
+[0;32mI (15327) light_drivers: [03] Hello world![0m
+[0;32mI (20327) light_drivers: [04] Hello world![0m
+[0;32mI (25327) light_drivers: [05] Hello world![0m
+[0;32mI (30327) light_drivers: [06] Hello world![0m
+[0;32mI (35327) light_drivers: [07] Hello world![0m
+[0;32mI (40327) light_drivers: [08] Hello world![0m
+[0;32mI (45327) light_drivers: [09] Hello world![0m
+[0;32mI (50327) light_drivers: [10] Hello world![0m
+[0;32mI (55327) light_drivers: [11] Hello world![0m
+[0;32mI (60327) light_drivers: [12] Hello world![0m
+[0;32mI (62267) app_driver: Light OFF[0m
+[0;32mI (65327) light_drivers: [13] Hello world![0m
+[0;32mI (70327) light_drivers: [14] Hello world![0m
+[0;32mI (75327) light_drivers: [15] Hello world![0m
+[0;32mI (80327) light_drivers: [16] Hello world![0m
+[0;32mI (85327) light_drivers: [17] Hello world![0m
+[0;32mI (90327) light_drivers: [18] Hello world![0m

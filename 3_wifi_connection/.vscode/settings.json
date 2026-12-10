@@ -1,0 +1,15 @@
+{
+  "idf.currentSetup": "C:\\Users\\ADMIN\\esp\\v5.5.1\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c3"
+  },
+  "clangd.path": "C:\\Users\\ADMIN\\.espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=e:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\3_wifi_connection\\build"
+  ]
+}

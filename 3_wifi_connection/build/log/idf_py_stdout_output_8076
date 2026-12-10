@@ -1,0 +1,21 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\bootloader\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/3_wifi_connection/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5210 bytes. 0x2df0 bytes (36%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/3_wifi_connection/main/app_main.c:44:12: warning: 's_retry_num' defined but not used [-Wunused-variable]
+   44 | static int s_retry_num = 0;
+      |            ^~~~~~~~~~~
+[5/9] Linking C static library esp-idf\main\libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable 3_wifi_connection.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c3 image...
+Merged 1 ELF section
+Successfully created esp32c3 image.
+Generated E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/3_wifi_connection/build/3_wifi_connection.bin
+[9/9] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/3_wifi_connection/build/partition_table/partition-table.bin E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/3_wifi_connection/build/3_wifi_connection.bin"
+3_wifi_connection.bin binary size 0xce990 bytes. Smallest app partition is 0x190000 bytes. 0xc1670 bytes (48%) free.

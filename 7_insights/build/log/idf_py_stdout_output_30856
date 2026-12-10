@@ -1,0 +1,5357 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\7_insights.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3008
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Nov 13 2026 23:27:37[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (31) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (66) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (79) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 001c0000[0m
+[0;32mI (92) boot:  5 ota_1            OTA app          00 11 001e0000 001c0000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 003a0000 00006000[0m
+[0;32mI (105) boot:  7 coredump         Unknown data     01 03 003b0000 00010000[0m
+[0;32mI (111) boot: End of partition table[0m
+[0;32mI (115) esp_image: segment 0: paddr=00020020 vaddr=3c140020 size=5bec0h (376512) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0007bee8 vaddr=3fc9f000 size=0386ch ( 14444) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0007f75c vaddr=40380000 size=008bch (  2236) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=135c5ch (1268828) map[0m
+[0;32mI (145) esp_image: segment 4: paddr=001b5c84 vaddr=403808bc size=1e6f8h (124664) load[0m
+[0;32mI (161) esp_image: segment 5: paddr=001d4384 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (161) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (181) cpu_start: Unicore app[0m
+[0;32mI (190) cpu_start: Pro cpu start user code[0m
+[0;32mI (190) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (190) app_init: Application information:[0m
+[0;32mI (190) app_init: Project name:     7_insights[0m
+[0;32mI (194) app_init: App version:      2.0[0m
+[0;32mI (198) app_init: Compile time:     Nov 14 2026 08:04:04[0m
+[0;32mI (203) app_init: ELF file SHA256:  61591fed8...[0m
+[0;32mI (207) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (211) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (215) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (219) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (223) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (229) heap_init: At 3FCAA090 len 00015F70 (87 KiB): RAM[0m
+[0;32mI (234) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (240) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (246) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (253) spi_flash: detected chip: generic[0m
+[0;32mI (255) spi_flash: flash io: dio[0m
+[0;32mI (259) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (265) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (271) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (276) esp_core_dump_flash: Found partition 'coredump' @ 3b0000 65536 bytes[0m
+[0;32mI (294) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (302) coexist: coexist rom version 9387209[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (302) rainmaker_insight: Starting ESP Insights Light Example[0m
+[0;32mI (302) rainmaker_insight: NVS Flash initialization[0m
+[0;32mI (312) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (312) rainmaker_insight: Application driver initialization[0m
+[0;32mI (322) led_strips: LED Indicator Version: 2.1.2[0m
+[0;32mI (322) led_strips: blink_lists is null, use default blink list[0m
+[0;32mI (332) led_strips: Indicator create successfully. type:LED Strips mode, hardware_data:0x3fcaef20, blink_lists:default[0m
+[0;32mI (342) app-pm: APB lock acquired (Power ON -> Hold 80MHz)[0m
+[0;32mI (352) button: IoT Button Version: 4.2.3[0m
+[0;32mI (352) pp: pp rom version: 9387209[0m
+[0;32mI (352) net80211: net80211 rom version: 9387209[0m
+[0;32mI (372) wifi:wifi driver task: 3fcb4274, prio:23, stack:6656, core=0[0m
+[0;32mI (382) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (382) wifi:wifi certification version: v7.0[0m
+[0;32mI (382) wifi:config NVS flash: enabled[0m
+[0;32mI (382) wifi:config nano formatting: disabled[0m
+[0;32mI (382) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (392) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (392) wifi:Init management short buffer num: 32[0m
+[0;32mI (392) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (402) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (402) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (412) wifi:Init static rx buffer num: 10[0m
+[0;32mI (412) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (412) wifi_init: rx ba win: 6[0m
+[0;32mI (422) wifi_init: accept mbox: 6[0m
+[0;32mI (422) wifi_init: tcpip mbox: 32[0m
+[0;32mI (422) wifi_init: udp mbox: 6[0m
+[0;32mI (422) wifi_init: tcp mbox: 6[0m
+[0;32mI (432) wifi_init: tcp tx win: 5760[0m
+[0;32mI (432) wifi_init: tcp rx win: 5760[0m
+[0;32mI (432) wifi_init: tcp mss: 1440[0m
+[0;32mI (442) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (442) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (462) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (462) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|84F703097730[0m
+[0;32mI (462) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (462) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;32mI (472) esp_rmaker_mqtt_budget: MQTT Budgeting initialised. Default: 100, Max: 1024, Revive count: 1, Revive period: 5[0m
+[0;32mI (482) esp_rmaker_node: Node ID ----- 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (482) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (492) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (492) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (502) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (502) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (512) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (532) heap_metrics: free:0x1fdd0 lfb:0x1c000 min_free_ever:0x1fdcc[0m
+[0;32mI (532) esp_insights: =========================================[0m
+[0;32mI (532) esp_insights: Insights enabled for Node ID 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (542) esp_insights: =========================================[0m
+[1;31mE (542) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (552) app_insights: Failed to enabled insights command response[0m
+[0;32mI (562) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (562) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (572) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (582) network_prov_scheme_ble: BT memory released[0m
+[0;32mI (582) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (582) network_prov_scheme_ble: BTDM memory released[0m
+[0;32mI (592) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (662) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (662) wifi:enable tsf[0m
+[0;32mI (3082) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3082) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4192) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4202) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4262) wifi:connected with pi2, aid = 4, channel 1, BW20, bssid = c2:94:0a:17:7a:c4[0m
+[0;32mI (4262) wifi:security: WPA3-SAE, phy: bgn, rssi: -42[0m
+[0;32mI (4262) wifi:pm start, type: 1[0m
+
+[0;32mI (4262) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (4272) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (4352) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (4352) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (5352) app_wifi: Connected with IP Address:10.122.53.46[0m
+[0;32mI (5352) esp_netif_handlers: sta ip: 10.122.53.46, mask: 255.255.255.0, gw: 10.122.53.63[0m
+[0;32mI (5352) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (5352) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (5362) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (5372) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (5372) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (5382) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (5392) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (5402) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (5402) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (5412) esp_insights: Insights metadata changed[0m
+[0;32mI (5412) esp_insights: Insights meta data length 1446[0m
+
+{
+  "diagmeta" : {
+    "ver" : "1.0",
+    "ts" : 5229493,
+    "sha256" : "61591fed85800b93",
+    "data" : {
+      "metrics" : {
+        "alloc_fail" : {
+          "tag" : "heap",
+          "label" : "Malloc fail",
+          "path" : "heap",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "free" : {
+          "tag" : "heap",
+          "label" : "Free heap",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "lfb" : {
+          "tag" : "heap",
+          "label" : "Largest free block",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "min_free_ever" : {
+          "tag" : "heap",
+          "label" : "Minimum free size",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "rssi" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "min_rssi_ever" : {
+          "tag" : "wifi",
+          "label" : "Minimum ever Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "conn_status" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi connect status",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 0
+        }
+      },
+      "params" : {
+        "ssid" : {
+          "tag" : "wifi",
+          "label" : "SSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 4
+        },
+        "bssid" : {
+          "tag" : "wifi",
+          "label" : "BSSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 6
+        },
+        "channel" : {
+          "tag" : "wifi",
+          "label" : "Channel",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "auth" : {
+          "tag" : "wifi",
+          "label" : "Auth Mode",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 2
+        },
+        "disconn_cnt" : {
+          "tag" : "wifi",
+          "label" : "Disconnect count since last reboot",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "reason" : {
+          "tag" : "wifi",
+          "label" : "Last Wi-Fi disconnect reason",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "ipv4" : {
+          "tag" : "ip",
+          "label" : "IPv4",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "netmask" : {
+          "tag" : "ip",
+          "label" : "Netmask",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "gw" : {
+          "tag" : "ip",
+          "label" : "Gateway",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "log_wr_fail" : {
+          "tag" : "diag",
+          "label" : "Log write fail count",
+          "path" : "Diagnostics.Log",
+          "data_type" : 2
+        },
+        "light_power" : {
+          "tag" : "light",
+          "label" : "Light Power",
+          "path" : "Light.Device",
+          "data_type" : 4
+        },
+        "brightness" : {
+          "tag" : "light",
+          "label" : "Brightness",
+          "path" : "Light.Device",
+          "data_type" : 2
+        }
+      }
+    }
+  }
+}
+
+[0;33mW (5722) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5732) esp_insights: meta message send failed[0m
+[0;32mI (5742) esp_insights: Sending boottime data of length: 144[0m
+[0;32mI (5742) wifi:<ba-add>idx:0 (ifx:0, c2:94:0a:17:7a:c4), tid:0, ssn:3, winSize:64[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 5553115,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "boot" : {
+        "ts" : 113251,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;33mW (5782) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5792) esp_insights: boottime_data message send failed[0m
+[0;32mI (5802) esp_insights: Sending data of length: 488[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 5614777,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 130512,
+          "t" : 344483
+        },
+        {
+          "n" : "lfb",
+          "v" : 114688,
+          "t" : 344585
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 130508,
+          "t" : 344626
+        },
+        {
+          "n" : "conn_status",
+          "v" : false,
+          "t" : 345843
+        },
+        {
+          "n" : "conn_status",
+          "v" : true,
+          "t" : 4098073
+        }
+      ],
+      "params" : [
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 346365
+        },
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 4098227
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 4098302
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 4098346
+        },
+        {
+          "n" : "auth",
+          "v" : 6,
+          "t" : 4098393
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 5167022
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 5167150
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 5167192
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[0;33mW (5952) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5972) esp_insights: insights_data message send failed[0m
+[0;32mI (7152) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (8912) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (8912) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (8922) esp_rmaker_node_config: Generated Node config of length 1529[0m
+[0;32mI (8932) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (8932) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (8932) esp_rmaker_param: Reporting params (init): {"Light":{"Name":"Light","Power":true,"Brightness":25,"Hue":180,"Saturation":100},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]}}[0m
+[0;32mI (8952) esp_rmaker_ota_using_topics: Subscribing to: node/9My6trYBxW9FJAGKZxa8by/otaurl[0m
+[1;31mE (9972) test: boot error test[0m
+[0;33mW (9972) test: boot warn test[0m
+[0;32mI (9972) esp_insights: Sending data to cloud[0m
+[0;32mI (9972) esp_insights: Insights metadata changed[0m
+[0;32mI (9972) esp_insights: Insights meta data length 1446[0m
+
+{
+  "diagmeta" : {
+    "ver" : "1.0",
+    "ts" : 9788445,
+    "sha256" : "61591fed85800b93",
+    "data" : {
+      "metrics" : {
+        "alloc_fail" : {
+          "tag" : "heap",
+          "label" : "Malloc fail",
+          "path" : "heap",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "free" : {
+          "tag" : "heap",
+          "label" : "Free heap",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "lfb" : {
+          "tag" : "heap",
+          "label" : "Largest free block",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "min_free_ever" : {
+          "tag" : "heap",
+          "label" : "Minimum free size",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "rssi" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "min_rssi_ever" : {
+          "tag" : "wifi",
+          "label" : "Minimum ever Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "conn_status" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi connect status",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 0
+        }
+      },
+      "params" : {
+        "brightness" : {
+          "tag" : "light",
+          "label" : "Brightness",
+          "path" : "Light.Device",
+          "data_type" : 2
+        },
+        "light_power" : {
+          "tag" : "light",
+          "label" : "Light Power",
+          "path" : "Light.Device",
+          "data_type" : 4
+        },
+        "log_wr_fail" : {
+          "tag" : "diag",
+          "label" : "Log write fail count",
+          "path" : "Diagnostics.Log",
+          "data_type" : 2
+        },
+        "ssid" : {
+          "tag" : "wifi",
+          "label" : "SSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 4
+        },
+        "bssid" : {
+          "tag" : "wifi",
+          "label" : "BSSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 6
+        },
+        "channel" : {
+          "tag" : "wifi",
+          "label" : "Channel",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "auth" : {
+          "tag" : "wifi",
+          "label" : "Auth Mode",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 2
+        },
+        "disconn_cnt" : {
+          "tag" : "wifi",
+          "label" : "Disconnect count since last reboot",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "reason" : {
+          "tag" : "wifi",
+          "label" : "Last Wi-Fi disconnect reason",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "ipv4" : {
+          "tag" : "ip",
+          "label" : "IPv4",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "netmask" : {
+          "tag" : "ip",
+          "label" : "Netmask",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "gw" : {
+          "tag" : "ip",
+          "label" : "Gateway",
+          "path" : "IP.Station",
+          "data_type" : 5
+        }
+      }
+    }
+  }
+}
+
+[0;32mI (10292) esp_insights: Sending boottime data of length: 144[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 10102580,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "boot" : {
+        "ts" : 123029,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;32mI (10322) esp_insights: Sending data of length: 413[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 10132851,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 9784326
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 9784445
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 9784490
+        },
+        {
+          "n" : "auth",
+          "v" : 7,
+          "t" : 9784533
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 9784779
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 9784826
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 9784873
+        },
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 9784916
+        },
+        {
+          "n" : "light_power",
+          "v" : "ON",
+          "t" : 9784969
+        },
+        {
+          "n" : "brightness",
+          "v" : 25,
+          "t" : 9785012
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[0;32mI (10442) rainmaker_insight: [00] Hello world![0m
+[0;32mI (10452) test: event test 1[0m
+[0;32mI (10452) esp_insights: Sending data to cloud[0m
+Time since bootup: 10208837 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         32             6531804         64 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              10114328        100%
+rtos0           CPU_FREQ_MAX    0      1         2096           4057650         40 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        6107209     59%
+CPU_MAX   80 M        4115358     40%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (11332) esp_insights: Boot message send success, msg_id:62979.[0m
+[0;32mI (11642) esp_insights: Data message send success, msg_id:43790.[0m
+[0;32mI (11642) esp_insights: Meta message send success, msg_id:20906.[0m
+[0;32mI (13962) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (15532) rainmaker_insight: [01] Hello world![0m
+[0;32mI (15532) test: event test 2[0m
+[0;32mI (15532) esp_insights: Sending data to cloud[0m
+[0;32mI (15532) esp_insights: Sending data of length: 302[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 15346485,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 10263889,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              10452,
+              "test",
+              1
+            ],
+            "task" : "main"
+          },
+          {
+            "ts" : 15343734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              15532,
+              "test",
+              2
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 15380297 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         57             7655113         50 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              15285788        100%
+rtos0           CPU_FREQ_MAX    0      1         3573           4665157         31 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        10671162    69%
+CPU_MAX   80 M        4718856     30%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (16032) esp_insights: Data message send success, msg_id:45101.[0m
+[0;32mI (20702) rainmaker_insight: [02] Hello world![0m
+[0;32mI (20702) test: event test 3[0m
+[0;32mI (20702) esp_insights: Sending data to cloud[0m
+[0;32mI (20702) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 20516500,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 20513734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              20702,
+              "test",
+              3
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 20526027 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         86             8055990         40 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              20431518        100%
+rtos0           CPU_FREQ_MAX    0      1         5117           4927580         25 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        15554469    75%
+CPU_MAX   80 M        4981314     24%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (21162) esp_insights: Data message send success, msg_id:21259.[0m
+[0;32mI (25852) rainmaker_insight: [03] Hello world![0m
+[0;32mI (25852) test: event test 4[0m
+[0;32mI (25852) esp_insights: Sending data to cloud[0m
+[0;32mI (25852) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 25666887,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 25663734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              25852,
+              "test",
+              4
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 25675759 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         115            8485458         34 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              25581250        100%
+rtos0           CPU_FREQ_MAX    0      1         6663           5190769         21 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        20441012    79%
+CPU_MAX   80 M        5244770     20%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (26272) esp_insights: Data message send success, msg_id:36379.[0m
+[0;32mI (30532) heap_metrics: free:0x18e98 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (30532) wifi_metrics: rssi:-41 min_rssi_ever:-50[0m
+[0;32mI (31002) rainmaker_insight: [04] Hello world![0m
+[0;32mI (31002) test: event test 5[0m
+[0;32mI (31002) esp_insights: Sending data to cloud[0m
+[0;32mI (31002) esp_insights: Sending data of length: 466[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 30816357,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 30813606,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              31002,
+              "test",
+              5
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 102040,
+          "t" : 30343545
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 30343659
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 30343703
+        },
+        {
+          "n" : "rssi",
+          "v" : -41,
+          "t" : 30345147
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 30345205
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 30892358 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         144            8896280         29 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              30797849        100%
+rtos0           CPU_FREQ_MAX    0      1         8205           5522764         18 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        25325616    81%
+CPU_MAX   80 M        5576233     18%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (31592) esp_insights: Data message send success, msg_id:60614.[0m
+[0;32mI (36212) rainmaker_insight: [05] Hello world![0m
+[0;32mI (36212) test: event test 6[0m
+[0;32mI (36212) esp_insights: Sending data to cloud[0m
+[0;32mI (36212) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 36026484,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 36023734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              36212,
+              "test",
+              6
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 36036001 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         170            9284628         26 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              35941492        100%
+rtos0           CPU_FREQ_MAX    0      1         9739           5781371         17 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        30210652    83%
+CPU_MAX   80 M        5835130     16%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (36732) esp_insights: Data message send success, msg_id:6329.[0m
+[0;32mI (41362) rainmaker_insight: [06] Hello world![0m
+[0;32mI (41362) test: event test 7[0m
+[0;32mI (41362) esp_insights: Sending data to cloud[0m
+[0;32mI (41362) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 41176488,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 41173732,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              41362,
+              "test",
+              7
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 41186012 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         198            9752493         24 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              41091503        100%
+rtos0           CPU_FREQ_MAX    0      1         11276          6042607         15 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        35099427    85%
+CPU_MAX   80 M        6096368     14%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (41842) esp_insights: Data message send success, msg_id:45798.[0m
+[0;32mI (44742) esp_rmaker_param: Received params: {"Light":{"Brightness":24}}[0m
+[0;32mI (44742) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (44742) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (44752) rainmaker_insight: Received value = 24 for Light - Brightness[0m
+[0;32mI (44762) esp_insights: Sending data to cloud[0m
+[0;32mI (44762) esp_insights: Sending data of length: 200[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 44580172,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "brightness",
+          "v" : 24,
+          "t" : 44574787
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : I (44802) esp_rmaker_param: Reporting params: {"Light":{"Brightness":24}}
+[
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[0;32mI (45322) esp_rmaker_param: Received params: {"Light":{"Brightness":81}}[0m
+[0;32mI (45322) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (45322) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (45322) rainmaker_insight: Received value = 81 for Light - Brightness[0m
+[0;32mI (45332) esp_insights: Sending data to cloud[0m
+[0;32mI (45342) esp_rmaker_param: Reporting params: {"Light":{"Brightness":81}}[0m
+[0;32mI (45522) esp_insights: Data message send success, msg_id:57628.[0m
+[0;32mI (46142) esp_rmaker_param: Received params: {"Light":{"Brightness":90}}[0m
+[0;32mI (46152) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (46152) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (46152) rainmaker_insight: Received value = 90 for Light - Brightness[0m
+[0;32mI (46162) esp_insights: Sending data to cloud[0m
+[0;32mI (46172) esp_insights: Sending data of length: 226[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 45982406,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "brightness",
+          "v" : 81,
+          "t" : 45148633
+        },
+        {
+          "n" : "brightness",
+          "v" : 90,
+          "t" : 45977020
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[0;32mI (46192) esp_rmaker_param: Reporting params: {"Light":{"Brightness":90}}[0m
+[0;32mI (46512) rainmaker_insight: [07] Hello world![0m
+[0;32mI (46512) test: event test 8[0m
+[0;32mI (46512) esp_insights: Sending data to cloud[0m
+Time since bootup: 46263271 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      0         225            10721081        24 %
+rmt_0_0         APB_FREQ_MAX    0      0         32             74890           1  %
+l_apb           APB_FREQ_MAX    0      1         1              46168762        100%
+rtos0           CPU_FREQ_MAX    0      1         12795          6468730         14 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        39750563    85%
+CPU_MAX   80 M        6524827     14%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (46962) esp_insights: Data message send success, msg_id:9644.[0m
+[0;32mI (46962) esp_rmaker_param: Received params: {"Light":{"Brightness":100}}[0m
+[0;32mI (46962) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (46962) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (46972) rainmaker_insight: Received value = 100 for Light - Brightness[0m
+[0;32mI (46982) esp_insights: Sending data to cloud[0m
+[0;32mI (46982) esp_insights: Sending data of length: 366[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 46798881,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 46323732,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              46512,
+              "test",
+              8
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : W (47012) ALERT: User set brightness to MAX
+[
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+      ],
+      "params" : I (47042) esp_insights: Sending data to cloud
+[0;32mI (47062) esp_rmaker_param: Reporting params: {"Light":{"Brightness":100}}[0m
+[
+        {
+          "n" : "brightness",
+          "v" : 100,
+          "t" : 46793445
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[0;32mI (47982) esp_insights: Data message send success, msg_id:58799.[0m
+[0;32mI (51592) rainmaker_insight: [08] Hello world![0m
+[0;32mI (51592) test: event test 9[0m
+[0;32mI (51592) esp_insights: Sending data to cloud[0m
+[0;32mI (51592) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 51406497,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 51403734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              51592,
+              "test",
+              9
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 51416074 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         255            11413791        23 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              51321565        100%
+rtos0           CPU_FREQ_MAX    0      1         14298          6883870         14 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        44488226    86%
+CPU_MAX   80 M        6937679     13%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (52282) esp_insights: Data message send success, msg_id:31503.[0m
+[0;32mI (56742) rainmaker_insight: [09] Hello world![0m
+[0;32mI (56742) test: event test 10[0m
+[0;32mI (56742) esp_insights: Sending data to cloud[0m
+[0;32mI (56742) esp_insights: Sending data of length: 243[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 56556528,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 56553734,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              56742,
+              "test",
+              10
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (56812) rainmaker_insight: [10] Test Insight[0m
+[0;32mI (56812) esp_insights: Sending data to cloud[0m
+Time since bootup: 56569973 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         284            11800728        21 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              56475464        100%
+rtos0           CPU_FREQ_MAX    0      1         15837          7150731         13 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        49375264    87%
+CPU_MAX   80 M        7208937     12%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (57202) esp_insights: Data message send success, msg_id:36814.[0m
+[0;32mI (60532) heap_metrics: free:0x18e2c lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (60532) wifi_metrics: rssi:-43 min_rssi_ever:-50[0m
+[0;32mI (61902) rainmaker_insight: [10] Hello world![0m
+[0;32mI (61902) test: event test 11[0m
+[0;32mI (61902) esp_insights: Sending data to cloud[0m
+[0;32mI (61902) esp_insights: Sending data of length: 466[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 61715656,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 61713735,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              61902,
+              "test",
+              11
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101932,
+          "t" : 60343546
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 60343663
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 60343707
+        },
+        {
+          "n" : "rssi",
+          "v" : -43,
+          "t" : 60345161
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 60345212
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 61792435 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         311            12267004        20 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              61697926        100%
+rtos0           CPU_FREQ_MAX    0      1         17384          7489761         13 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        54258696    87%
+CPU_MAX   80 M        7543399     12%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (62362) esp_insights: Data message send success, msg_id:59337.[0m
+[0;32mI (65412) esp_insights: No data to send[0m
+[0;32mI (67112) rainmaker_insight: [11] Hello world![0m
+[0;32mI (67112) test: event test 12[0m
+[0;32mI (67112) esp_insights: Sending data to cloud[0m
+[0;32mI (67112) esp_insights: Sending data of length: 245[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 66926502,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 66923735,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              67112,
+              "test",
+              12
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 66935968 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         340            12625840        19 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              66841459        100%
+rtos0           CPU_FREQ_MAX    0      1         18912          7750760         12 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        59141230    88%
+CPU_MAX   80 M        7804954     11%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (67652) esp_insights: Data message send success, msg_id:29260.[0m
+[0;32mI (72262) rainmaker_insight: [12] Hello world![0m
+[0;32mI (72262) test: event test 13[0m
+[0;32mI (72262) esp_insights: Sending data to cloud[0m
+[0;32mI (72262) esp_insights: Sending data of length: 245[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 72076503,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 72073729,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              72262,
+              "test",
+              13
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 72085968 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         368            13147171        19 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              71991459        100%
+rtos0           CPU_FREQ_MAX    0      1         20464          8023361         12 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        64018629    88%
+CPU_MAX   80 M        8077323     11%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (72762) esp_insights: Data message send success, msg_id:27709.[0m
+[0;32mI (76902) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (76902) esp_rmaker_time: The current time is: Sat Nov 14 09:06:59 2026 +0800[CST], DST: No.[0m
+[0;32mI (77412) rainmaker_insight: [13] Hello world![0m
+[0;32mI (77412) test: event test 14[0m
+[0;32mI (77412) esp_insights: Sending data to cloud[0m
+[0;32mI (77412) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618420042636,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618420039820,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              77412,
+              "test",
+              14
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 77237581 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         396            13730386        18 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              77143072        100%
+rtos0           CPU_FREQ_MAX    0      1         22010          8294732         11 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        68898871    89%
+CPU_MAX   80 M        8348479     10%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (77882) esp_insights: Data message send success, msg_id:34175.[0m
+[0;32mI (82562) rainmaker_insight: [14] Hello world![0m
+[0;32mI (82562) test: event test 15[0m
+[0;32mI (82562) esp_insights: Sending data to cloud[0m
+[0;32mI (82562) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618425192595,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618425189817,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              82562,
+              "test",
+              15
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 82387343 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         425            14093723        18 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              82292834        100%
+rtos0           CPU_FREQ_MAX    0      1         23552          8557755         11 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        73785610    89%
+CPU_MAX   80 M        8611735     10%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (83052) esp_insights: Data message send success, msg_id:36492.[0m
+[0;32mI (87712) rainmaker_insight: [15] Hello world![0m
+[0;32mI (87712) test: event test 16[0m
+[0;32mI (87712) esp_insights: Sending data to cloud[0m
+[0;32mI (87712) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618430342586,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618430339817,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              87712,
+              "test",
+              16
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 87537585 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         453            14531725        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              87443076        100%
+rtos0           CPU_FREQ_MAX    0      1         25094          8820750         11 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        78672857    89%
+CPU_MAX   80 M        8874488     10%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (88132) esp_insights: Data message send success, msg_id:59575.[0m
+[0;32mI (90532) heap_metrics: free:0x18db8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (90532) wifi_metrics: rssi:-42 min_rssi_ever:-50[0m
+[0;32mI (92862) rainmaker_insight: [16] Hello world![0m
+[0;32mI (92862) test: event test 17[0m
+[0;32mI (92862) esp_insights: Sending data to cloud[0m
+[0;32mI (92862) esp_insights: Sending data of length: 496[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618435492609,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618435489820,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              92862,
+              "test",
+              17
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101816,
+          "t" : 1794618433159629
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618433159748
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618433159793
+        },
+        {
+          "n" : "rssi",
+          "v" : -42,
+          "t" : 1794618433161229
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618433161287
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 92757650 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         482            14830978        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              92663141        100%
+rtos0           CPU_FREQ_MAX    0      1         26631          9157052         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        83556620    90%
+CPU_MAX   80 M        9210342     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (93442) esp_insights: Data message send success, msg_id:4536.[0m
+[0;32mI (98082) rainmaker_insight: [17] Hello world![0m
+[0;32mI (98082) test: event test 18[0m
+[0;32mI (98082) esp_insights: Sending data to cloud[0m
+[0;32mI (98082) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618440712574,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618440709820,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              98082,
+              "test",
+              18
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 97907833 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         510            15306026        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              97813324        100%
+rtos0           CPU_FREQ_MAX    0      1         28175          9422208         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        88441647    90%
+CPU_MAX   80 M        9475716     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (98572) esp_insights: Data message send success, msg_id:10192.[0m
+[0;32mI (103232) rainmaker_insight: [18] Hello world![0m
+[0;32mI (103232) test: event test 19[0m
+[0;32mI (103232) esp_insights: Sending data to cloud[0m
+[0;32mI (103232) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618445862595,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618445859822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              103232,
+              "test",
+              19
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 103058016 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         539            15667479        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              102963507       100%
+rtos0           CPU_FREQ_MAX    0      1         29715          9685178         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        93328860    90%
+CPU_MAX   80 M        9739015     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (103732) esp_insights: Data message send success, msg_id:49564.[0m
+[0;32mI (108382) rainmaker_insight: [19] Hello world![0m
+[0;32mI (108382) test: event test 20[0m
+[0;32mI (108382) esp_insights: Sending data to cloud[0m
+[0;32mI (108382) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618451012742,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618451009892,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              108382,
+              "test",
+              20
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (108452) rainmaker_insight: [20] Test Insight[0m
+[0;32mI (108452) esp_insights: Sending data to cloud[0m
+Time since bootup: 108212034 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         567            16077077        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              108117525       100%
+rtos0           CPU_FREQ_MAX    0      1         31254          9953151         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        98214905    90%
+CPU_MAX   80 M        10011703    9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (108802) esp_insights: Data message send success, msg_id:25841.[0m
+[0;32mI (113542) rainmaker_insight: [20] Hello world![0m
+[0;32mI (113542) test: event test 21[0m
+[0;32mI (113542) esp_insights: Sending data to cloud[0m
+[0;32mI (113542) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618456172617,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618456169822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              113542,
+              "test",
+              21
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 113367768 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         596            16519209        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              113273259       100%
+rtos0           CPU_FREQ_MAX    0      1         32801          10222857        10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        103100933   90%
+CPU_MAX   80 M        10276958    9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (113932) esp_insights: Data message send success, msg_id:24123.[0m
+[0;32mI (118692) rainmaker_insight: [21] Hello world![0m
+[0;32mI (118692) test: event test 22[0m
+[0;32mI (118692) esp_insights: Sending data to cloud[0m
+[0;32mI (118692) esp_insights: Sending data of length: 253[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618461322595,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618461319826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              118692,
+              "test",
+              22
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 118517785 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         626            16855849        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              118423276       100%
+rtos0           CPU_FREQ_MAX    0      1         34336          10489291        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        107984516   91%
+CPU_MAX   80 M        10543356    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (119152) esp_insights: Data message send success, msg_id:2623.[0m
+[0;32mI (120532) heap_metrics: free:0x18dd4 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (120532) wifi_metrics: rssi:-39 min_rssi_ever:-50[0m
+[0;32mI (123842) rainmaker_insight: [22] Hello world![0m
+[0;32mI (123842) test: event test 23[0m
+[0;32mI (123842) esp_insights: Sending data to cloud[0m
+[0;32mI (123842) esp_insights: Sending data of length: 496[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618466472591,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618466469822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              123842,
+              "test",
+              23
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101844,
+          "t" : 1794618463159629
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618463159748
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618463159790
+        },
+        {
+          "n" : "rssi",
+          "v" : -39,
+          "t" : 1794618463161296
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618463161358
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 123737774 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         656            17704506        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              123643265       100%
+rtos0           CPU_FREQ_MAX    0      1         35921          10828059        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        112865737   91%
+CPU_MAX   80 M        10881745    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (124472) esp_insights: Data message send success, msg_id:30861.[0m
+[0;32mI (129062) rainmaker_insight: [23] Hello world![0m
+[0;32mI (129062) test: event test 24[0m
+[0;32mI (129062) esp_insights: Sending data to cloud[0m
+[0;32mI (129062) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618471692591,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618471689822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              129062,
+              "test",
+              24
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 128887758 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         682            18496112        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              128793249       100%
+rtos0           CPU_FREQ_MAX    0      1         37455          11088825        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        117754955   91%
+CPU_MAX   80 M        11142914    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (129602) esp_insights: Data message send success, msg_id:25276.[0m
+[0;32mI (134212) rainmaker_insight: [24] Hello world![0m
+[0;32mI (134212) test: event test 25[0m
+[0;32mI (134212) esp_insights: Sending data to cloud[0m
+[0;32mI (134212) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618476842616,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618476839816,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              134212,
+              "test",
+              25
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 134037978 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         709            19066653        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              133943469       100%
+rtos0           CPU_FREQ_MAX    0      1         38995          11360209        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        122633791   91%
+CPU_MAX   80 M        11414087    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (134722) esp_insights: Data message send success, msg_id:44322.[0m
+[0;32mI (139362) rainmaker_insight: [25] Hello world![0m
+[0;32mI (139362) test: event test 26[0m
+[0;32mI (139362) esp_insights: Sending data to cloud[0m
+[0;32mI (139362) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618481992621,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618481989824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              139362,
+              "test",
+              26
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 139187763 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         737            19762840        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              139093254       100%
+rtos0           CPU_FREQ_MAX    0      1         40551          11623289        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        127520496   91%
+CPU_MAX   80 M        11677374    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (139882) esp_insights: Data message send success, msg_id:49373.[0m
+[0;32mI (144512) rainmaker_insight: [26] Hello world![0m
+[0;32mI (144512) test: event test 27[0m
+[0;32mI (144512) esp_insights: Sending data to cloud[0m
+[0;32mI (144512) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618487142611,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618487139826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              144512,
+              "test",
+              27
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 144337770 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         766            20484295        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              144243261       100%
+rtos0           CPU_FREQ_MAX    0      1         42093          11885087        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        132408705   91%
+CPU_MAX   80 M        11939172    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (144962) esp_insights: Data message send success, msg_id:25393.[0m
+[0;32mI (149662) rainmaker_insight: [27] Hello world![0m
+[0;32mI (149662) test: event test 28[0m
+[0;32mI (149662) esp_insights: Sending data to cloud[0m
+[0;32mI (149662) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618492291728,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618492289824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              149662,
+              "test",
+              28
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 149487995 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         792            20840224        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              149393486       100%
+rtos0           CPU_FREQ_MAX    0      1         43630          12146488        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        137297529   91%
+CPU_MAX   80 M        12200343    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (150292) esp_insights: Data message send success, msg_id:54959.[0m
+[0;32mI (150532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (150532) wifi_metrics: rssi:-37 min_rssi_ever:-50[0m
+[0;32mI (154812) rainmaker_insight: [28] Hello world![0m
+[0;32mI (154812) test: event test 29[0m
+[0;32mI (154812) esp_insights: Sending data to cloud[0m
+[0;32mI (154812) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618497442597,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618497439822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              154812,
+              "test",
+              29
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618493159628
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618493159747
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618493159789
+        },
+        {
+          "n" : "rssi",
+          "v" : -37,
+          "t" : 1794618493161244
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618493161298
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 154707743 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         821            21272792        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              154613234       100%
+rtos0           CPU_FREQ_MAX    0      1         45169          12481039        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        142182726   91%
+CPU_MAX   80 M        12534753    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (155402) esp_insights: Data message send success, msg_id:33744.[0m
+[0;32mI (160032) rainmaker_insight: [29] Hello world![0m
+[0;32mI (160032) test: event test 30[0m
+[0;32mI (160032) esp_insights: Sending data to cloud[0m
+[0;32mI (160032) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618502662620,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618502659822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              160032,
+              "test",
+              30
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (160102) rainmaker_insight: [30] Test Insight[0m
+[0;32mI (160102) esp_insights: Sending data to cloud[0m
+Time since bootup: 159862020 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         849            21790283        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              159767511       100%
+rtos0           CPU_FREQ_MAX    0      1         46716          12748470        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        147069572   91%
+CPU_MAX   80 M        12806727    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (160522) esp_insights: Data message send success, msg_id:13144.[0m
+[0;32mI (165192) rainmaker_insight: [30] Hello world![0m
+[0;32mI (165192) test: event test 31[0m
+[0;32mI (165192) esp_insights: Sending data to cloud[0m
+[0;32mI (165192) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618507822616,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618507819822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              165192,
+              "test",
+              31
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 165017768 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         878            22091389        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              164923259       100%
+rtos0           CPU_FREQ_MAX    0      1         48253          13012688        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        151961102   92%
+CPU_MAX   80 M        13066766    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (165642) esp_insights: Data message send success, msg_id:10198.[0m
+[0;32mI (170342) rainmaker_insight: [31] Hello world![0m
+[0;32mI (170342) test: event test 32[0m
+[0;32mI (170342) esp_insights: Sending data to cloud[0m
+[0;32mI (170342) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618512972587,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618512969822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              170342,
+              "test",
+              32
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 170167772 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         907            22549264        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              170073263       100%
+rtos0           CPU_FREQ_MAX    0      1         49808          13277561        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        156846233   92%
+CPU_MAX   80 M        13331635    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (170762) esp_insights: Data message send success, msg_id:59516.[0m
+[0;32mI (175492) rainmaker_insight: [32] Hello world![0m
+[0;32mI (175492) test: event test 33[0m
+[0;32mI (175492) esp_insights: Sending data to cloud[0m
+[0;32mI (175492) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618518122612,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618518119822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              175492,
+              "test",
+              33
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 175317977 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         935            23026316        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              175223468       100%
+rtos0           CPU_FREQ_MAX    0      1         51358          13542951        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        161731048   92%
+CPU_MAX   80 M        13596839    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (175882) esp_insights: Data message send success, msg_id:31833.[0m
+[0;32mI (180532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (180532) wifi_metrics: rssi:-40 min_rssi_ever:-50[0m
+[0;32mI (180642) rainmaker_insight: [33] Hello world![0m
+[0;32mI (180642) test: event test 34[0m
+[0;32mI (180642) esp_insights: Sending data to cloud[0m
+[0;32mI (180642) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618523272447,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618523269655,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              180642,
+              "test",
+              34
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618523159628
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618523159744
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618523159789
+        },
+        {
+          "n" : "rssi",
+          "v" : -40,
+          "t" : 1794618523161247
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618523161306
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 180537701 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         966            23452341        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              180443192       100%
+rtos0           CPU_FREQ_MAX    0      1         52898          13877883        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        166615840   92%
+CPU_MAX   80 M        13931493    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (181212) esp_insights: Data message send success, msg_id:63837.[0m
+[0;32mI (185412) esp_insights: No data to send[0m
+[0;32mI (185862) rainmaker_insight: [34] Hello world![0m
+[0;32mI (185862) test: event test 35[0m
+[0;32mI (185862) esp_insights: Sending data to cloud[0m
+[0;32mI (185862) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618528492409,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618528489597,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              185862,
+              "test",
+              35
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 185687816 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         996            23790670        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              185593307       100%
+rtos0           CPU_FREQ_MAX    0      1         54441          14146363        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        171497475   92%
+CPU_MAX   80 M        14200203    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (186332) esp_insights: Data message send success, msg_id:2976.[0m
+[0;32mI (191012) rainmaker_insight: [35] Hello world![0m
+[0;32mI (191012) test: event test 36[0m
+[0;32mI (191012) esp_insights: Sending data to cloud[0m
+[0;32mI (191012) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618533642678,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618533639822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              191012,
+              "test",
+              36
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 190837989 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1024           24184185        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              190743480       100%
+rtos0           CPU_FREQ_MAX    0      1         55984          14408122        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        176385889   92%
+CPU_MAX   80 M        14462055    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (191462) esp_insights: Data message send success, msg_id:39831.[0m
+[0;32mI (196162) rainmaker_insight: [36] Hello world![0m
+[0;32mI (196162) test: event test 37[0m
+[0;32mI (196162) esp_insights: Sending data to cloud[0m
+[0;32mI (196162) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618538792614,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618538789822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              196162,
+              "test",
+              37
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 195987987 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1052           24757822        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              195893478       100%
+rtos0           CPU_FREQ_MAX    0      1         57526          14679911        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        181264098   92%
+CPU_MAX   80 M        14733770    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (196562) esp_insights: Data message send success, msg_id:7408.[0m
+[0;32mI (201312) rainmaker_insight: [37] Hello world![0m
+[0;32mI (201312) test: event test 38[0m
+[0;32mI (201312) esp_insights: Sending data to cloud[0m
+[0;32mI (201312) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618543942595,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618543939826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              201312,
+              "test",
+              38
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 201137990 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1081           25125606        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              201043481       100%
+rtos0           CPU_FREQ_MAX    0      1         59079          14945155        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        186148857   92%
+CPU_MAX   80 M        14999031    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (201692) esp_insights: Data message send success, msg_id:38646.[0m
+[0;32mI (206462) rainmaker_insight: [38] Hello world![0m
+[0;32mI (206462) test: event test 39[0m
+[0;32mI (206462) esp_insights: Sending data to cloud[0m
+[0;32mI (206462) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618549092619,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618549089822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              206462,
+              "test",
+              39
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 206287757 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1109           25550056        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              206193248       100%
+rtos0           CPU_FREQ_MAX    0      1         60621          15205691        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        191038088   92%
+CPU_MAX   80 M        15259780    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (207012) esp_insights: Data message send success, msg_id:50628.[0m
+[0;32mI (210532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (210532) wifi_metrics: rssi:-37 min_rssi_ever:-50[0m
+[0;32mI (211612) rainmaker_insight: [39] Hello world![0m
+[0;32mI (211612) test: event test 40[0m
+[0;32mI (211612) esp_insights: Sending data to cloud[0m
+[0;32mI (211612) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618554242596,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618554239824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              211612,
+              "test",
+              40
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618553159666
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618553159785
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618553159830
+        },
+        {
+          "n" : "rssi",
+          "v" : -37,
+          "t" : 1794618553161295
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618553161345
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (211752) rainmaker_insight: [40] Test Insight[0m
+[0;32mI (211752) esp_insights: Sending data to cloud[0m
+Time since bootup: 211511663 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1138           25980982        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              211417154       100%
+rtos0           CPU_FREQ_MAX    0      1         62164          15543383        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        195924302   92%
+CPU_MAX   80 M        15601600    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (212332) esp_insights: Data message send success, msg_id:17246.[0m
+[0;32mI (216842) rainmaker_insight: [40] Hello world![0m
+[0;32mI (216842) test: event test 41[0m
+[0;32mI (216842) esp_insights: Sending data to cloud[0m
+[0;32mI (216842) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618559472828,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618559470045,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              216842,
+              "test",
+              41
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 216667965 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1165           26445031        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              216573456       100%
+rtos0           CPU_FREQ_MAX    0      1         63701          15811326        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        200812661   92%
+CPU_MAX   80 M        15865467    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (217712) esp_insights: Data message send success, msg_id:35470.[0m
+[0;32mI (221992) rainmaker_insight: [41] Hello world![0m
+[0;32mI (221992) test: event test 42[0m
+[0;32mI (221992) esp_insights: Sending data to cloud[0m
+[0;32mI (221992) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618564622593,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618564619820,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              221992,
+              "test",
+              42
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 221817754 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1191           27419325        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              221723245       100%
+rtos0           CPU_FREQ_MAX    0      1         65266          16077299        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        205696477   92%
+CPU_MAX   80 M        16131604    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (222372) esp_insights: Data message send success, msg_id:40655.[0m
+[0;32mI (227142) rainmaker_insight: [42] Hello world![0m
+[0;32mI (227142) test: event test 43[0m
+[0;32mI (227142) esp_insights: Sending data to cloud[0m
+[0;32mI (227142) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618569772617,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618569769824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              227142,
+              "test",
+              43
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 226967757 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1218           27898053        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              226873248       100%
+rtos0           CPU_FREQ_MAX    0      1         66801          16334890        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        210588889   92%
+CPU_MAX   80 M        16388983    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (228112) esp_insights: Data message send success, msg_id:45030.[0m
+[0;32mI (232292) rainmaker_insight: [43] Hello world![0m
+[0;32mI (232292) test: event test 44[0m
+[0;32mI (232292) esp_insights: Sending data to cloud[0m
+[0;32mI (232292) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618574922570,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618574919816,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              232292,
+              "test",
+              44
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 232117971 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1243           28673479        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              232023462       100%
+rtos0           CPU_FREQ_MAX    0      1         68361          16593391        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        215480602   92%
+CPU_MAX   80 M        16647295    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (232832) esp_insights: Data message send success, msg_id:38929.[0m
+[0;32mI (237442) rainmaker_insight: [44] Hello world![0m
+[0;32mI (237442) test: event test 45[0m
+[0;32mI (237442) esp_insights: Sending data to cloud[0m
+[0;32mI (237442) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618580072609,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618580069824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              237442,
+              "test",
+              45
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 237267993 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1270           29031670        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              237173484       100%
+rtos0           CPU_FREQ_MAX    0      1         69901          16850204        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        220373811   92%
+CPU_MAX   80 M        16904059    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (237942) esp_insights: Data message send success, msg_id:43951.[0m
+[0;32mI (240532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (240532) wifi_metrics: rssi:-37 min_rssi_ever:-50[0m
+[0;32mI (242592) rainmaker_insight: [45] Hello world![0m
+[0;32mI (242592) test: event test 46[0m
+[0;32mI (242592) esp_insights: Sending data to cloud[0m
+[0;32mI (242592) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618585222566,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618585219826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              242592,
+              "test",
+              46
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618583159628
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618583159747
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618583159792
+        },
+        {
+          "n" : "rssi",
+          "v" : -37,
+          "t" : 1794618583161256
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618583161312
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 242487784 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1300           29457775        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              242393275       100%
+rtos0           CPU_FREQ_MAX    0      1         71477          17188750        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        225255056   92%
+CPU_MAX   80 M        17242427    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (243112) esp_insights: Data message send success, msg_id:56248.[0m
+[0;32mI (247812) rainmaker_insight: [46] Hello world![0m
+[0;32mI (247812) test: event test 47[0m
+[0;32mI (247812) esp_insights: Sending data to cloud[0m
+[0;32mI (247812) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618590442613,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618590439824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              247812,
+              "test",
+              47
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 247637988 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1329           29837819        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              247543479       100%
+rtos0           CPU_FREQ_MAX    0      1         73018          17444995        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        230149015   92%
+CPU_MAX   80 M        17498855    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (248292) esp_insights: Data message send success, msg_id:39304.[0m
+[0;32mI (252962) rainmaker_insight: [47] Hello world![0m
+[0;32mI (252962) test: event test 48[0m
+[0;32mI (252962) esp_insights: Sending data to cloud[0m
+[0;32mI (252962) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618595591721,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618595589826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              252962,
+              "test",
+              48
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 252787790 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1354           30632401        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              252693281       100%
+rtos0           CPU_FREQ_MAX    0      1         74563          17718457        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        235025355   92%
+CPU_MAX   80 M        17772517    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (253612) esp_insights: Data message send success, msg_id:3901.[0m
+[0;32mI (258112) rainmaker_insight: [48] Hello world![0m
+[0;32mI (258112) test: event test 49[0m
+[0;32mI (258112) esp_insights: Sending data to cloud[0m
+[0;32mI (258112) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618600742600,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618600739822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              258112,
+              "test",
+              49
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 257937748 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1382           31059793        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              257843239       100%
+rtos0           CPU_FREQ_MAX    0      1         76104          17980354        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        239913416   92%
+CPU_MAX   80 M        18034452    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (258522) esp_insights: Data message send success, msg_id:26109.[0m
+[0;32mI (263262) rainmaker_insight: [49] Hello world![0m
+[0;32mI (263262) test: event test 50[0m
+[0;32mI (263262) esp_insights: Sending data to cloud[0m
+[0;32mI (263262) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618605892610,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618605889826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              263262,
+              "test",
+              50
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (263332) rainmaker_insight: [50] Test Insight[0m
+[0;32mI (263332) esp_insights: Sending data to cloud[0m
+Time since bootup: 263091960 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1411           31516930        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              262997451       100%
+rtos0           CPU_FREQ_MAX    0      1         77648          18246189        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        244801793   93%
+CPU_MAX   80 M        18304504    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (263642) esp_insights: Data message send success, msg_id:48684.[0m
+[0;32mI (268422) rainmaker_insight: [50] Hello world![0m
+[0;32mI (268422) test: event test 51[0m
+[0;32mI (268422) esp_insights: Sending data to cloud[0m
+[0;32mI (268422) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618611052623,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618611049822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              268422,
+              "test",
+              51
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 268247755 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1440           31969267        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              268153246       100%
+rtos0           CPU_FREQ_MAX    0      1         79188          18512980        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        249690797   93%
+CPU_MAX   80 M        18567071    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (269032) esp_insights: Data message send success, msg_id:54839.[0m
+[0;32mI (270532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (270532) wifi_metrics: rssi:-41 min_rssi_ever:-50[0m
+[0;32mI (273572) rainmaker_insight: [51] Hello world![0m
+[0;32mI (273572) test: event test 52[0m
+[0;32mI (273572) esp_insights: Sending data to cloud[0m
+[0;32mI (273572) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618616202574,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618616199822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              273572,
+              "test",
+              52
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618613159624
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618613159743
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618613159785
+        },
+        {
+          "n" : "rssi",
+          "v" : -41,
+          "t" : 1794618613161221
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618613161274
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 273467759 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1469           32394488        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              273373250       100%
+rtos0           CPU_FREQ_MAX    0      1         80724          18845981        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        254577800   93%
+CPU_MAX   80 M        18899699    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (274092) esp_insights: Data message send success, msg_id:1783.[0m
+[0;32mI (278792) rainmaker_insight: [52] Hello world![0m
+[0;32mI (278792) test: event test 53[0m
+[0;32mI (278792) esp_insights: Sending data to cloud[0m
+[0;32mI (278792) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618621421989,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618621420078,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              278792,
+              "test",
+              53
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 278618009 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1495           32783250        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              278523500       100%
+rtos0           CPU_FREQ_MAX    0      1         82259          19108492        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        259465539   93%
+CPU_MAX   80 M        19162623    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (279272) esp_insights: Data message send success, msg_id:39696.[0m
+[0;32mI (283942) rainmaker_insight: [53] Hello world![0m
+[0;32mI (283942) test: event test 54[0m
+[0;32mI (283942) esp_insights: Sending data to cloud[0m
+[0;32mI (283942) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618626572590,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618626569824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              283942,
+              "test",
+              54
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 283767759 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1523           33281553        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              283673250       100%
+rtos0           CPU_FREQ_MAX    0      1         83810          19372316        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        264351465   93%
+CPU_MAX   80 M        19426405    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (284332) esp_insights: Data message send success, msg_id:17547.[0m
+[0;32mI (289092) rainmaker_insight: [54] Hello world![0m
+[0;32mI (289092) test: event test 55[0m
+[0;32mI (289092) esp_insights: Sending data to cloud[0m
+[0;32mI (289092) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618631722612,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618631719824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              289092,
+              "test",
+              55
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 288917750 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1551           33597973        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              288823241       100%
+rtos0           CPU_FREQ_MAX    0      1         85343          19631877        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        269241895   93%
+CPU_MAX   80 M        19685978    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (289662) esp_insights: Data message send success, msg_id:5488.[0m
+[0;32mI (294242) rainmaker_insight: [55] Hello world![0m
+[0;32mI (294242) test: event test 56[0m
+[0;32mI (294242) esp_insights: Sending data to cloud[0m
+[0;32mI (294242) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618636872586,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618636869822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              294242,
+              "test",
+              56
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 294067753 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1579           34117607        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              293973244       100%
+rtos0           CPU_FREQ_MAX    0      1         86894          19894205        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        274129570   93%
+CPU_MAX   80 M        19948300    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (294782) esp_insights: Data message send success, msg_id:33625.[0m
+[0;32mI (299392) rainmaker_insight: [56] Hello world![0m
+[0;32mI (299392) test: event test 57[0m
+[0;32mI (299392) esp_insights: Sending data to cloud[0m
+[0;32mI (299392) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618642022597,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618642019826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              299392,
+              "test",
+              57
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 299217763 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1606           34662403        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              299123254       100%
+rtos0           CPU_FREQ_MAX    0      1         88432          20156138        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        279017647   93%
+CPU_MAX   80 M        20210225    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (299902) esp_insights: Data message send success, msg_id:7571.[0m
+[0;32mI (300532) heap_metrics: free:0x18de8 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (300532) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (304542) rainmaker_insight: [57] Hello world![0m
+[0;32mI (304542) test: event test 58[0m
+[0;32mI (304542) esp_insights: Sending data to cloud[0m
+[0;32mI (304542) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618647172599,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618647169826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              304542,
+              "test",
+              58
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 101864,
+          "t" : 1794618643159628
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618643159744
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618643159789
+        },
+        {
+          "n" : "rssi",
+          "v" : -38,
+          "t" : 1794618643161249
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618643161304
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 304437987 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1636           35120647        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              304343478       100%
+rtos0           CPU_FREQ_MAX    0      1         89990          20496323        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        283897686   93%
+CPU_MAX   80 M        20549797    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (305012) esp_insights: Data message send success, msg_id:54640.[0m
+[0;32mI (309762) rainmaker_insight: [58] Hello world![0m
+[0;32mI (309762) test: event test 59[0m
+[0;32mI (309762) esp_insights: Sending data to cloud[0m
+[0;32mI (309762) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618652392617,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618652389824,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              309762,
+              "test",
+              59
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 309587981 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1664           35498829        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              309493472       100%
+rtos0           CPU_FREQ_MAX    0      1         91535          20758345        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        288785658   93%
+CPU_MAX   80 M        20812237    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (310142) esp_insights: Data message send success, msg_id:59380.[0m
+[0;32mI (314912) rainmaker_insight: [59] Hello world![0m
+[0;32mI (314912) test: event test 60[0m
+[0;32mI (314912) esp_insights: Sending data to cloud[0m
+[0;32mI (314912) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618657542647,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618657539826,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              314912,
+              "test",
+              60
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+[1;31mE (314982) rainmaker_insight: [60] Test Insight[0m
+[0;32mI (314982) esp_insights: Sending data to cloud[0m
+Time since bootup: 314741954 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1692           36342714        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              314647445       100%
+rtos0           CPU_FREQ_MAX    0      1         93091          21033883        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        293664093   93%
+CPU_MAX   80 M        21092198    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (315462) esp_insights: Data message send success, msg_id:2430.[0m
+[0;32mI (320072) rainmaker_insight: [60] Hello world![0m
+[0;32mI (320072) test: event test 61[0m
+[0;32mI (320072) esp_insights: Sending data to cloud[0m
+[0;32mI (320072) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618662702595,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618662699822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              320072,
+              "test",
+              61
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 319897975 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1719           36850337        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              319803466       100%
+rtos0           CPU_FREQ_MAX    0      1         94640          21298146        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        298555851   93%
+CPU_MAX   80 M        21352017    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (320592) esp_insights: Data message send success, msg_id:12167.[0m
+[0;32mI (325222) rainmaker_insight: [61] Hello world![0m
+[0;32mI (325222) test: event test 62[0m
+[0;32mI (325222) esp_insights: Sending data to cloud[0m
+[0;32mI (325222) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618667852609,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618667849822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              325222,
+              "test",
+              62
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 325047985 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1747           37301995        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              324953476       100%
+rtos0           CPU_FREQ_MAX    0      1         96173          21557248        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        303446759   93%
+CPU_MAX   80 M        21611132    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (325702) esp_insights: Data message send success, msg_id:33345.[0m
+[0;32mI (330372) rainmaker_insight: [62] Hello world![0m
+[0;32mI (330372) test: event test 63[0m
+[0;32mI (330372) esp_insights: Sending data to cloud[0m
+[0;32mI (330372) esp_insights: Sending data of length: 254[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618673002615,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618672999822,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              330372,
+              "test",
+              63
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 330197791 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1775           37679878        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              330103282       100%
+rtos0           CPU_FREQ_MAX    0      1         97721          21815035        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        308338778   93%
+CPU_MAX   80 M        21869090    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (330532) heap_metrics: free:0x18640 lfb:0x17000 min_free_ever:0x1576c[0m
+[0;32mI (330532) wifi_metrics: rssi:-37 min_rssi_ever:-50[0m
+[0;32mI (330862) esp_insights: Data message send success, msg_id:64226.[0m
+[0;32mI (335522) rainmaker_insight: [63] Hello world![0m
+[0;32mI (335522) test: event test 64[0m
+[0;32mI (335522) esp_insights: Sending data to cloud[0m
+[0;32mI (335522) esp_insights: Sending data of length: 497[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794618678152200,
+    "sha256" : "61591fed85800b93",
+    "gen_id" : 214,
+    "boot_cnt" : 16,
+    "data" : {
+      "traces" : {
+        "errors" : [
+        ],
+        "warnings" : [
+        ],
+        "events" : [
+          {
+            "ts" : 1794618678149813,
+            "tag" : "test",
+            "pc" : 1107351180,
+            "ro" : 1007970260,
+            "av" : [
+              335522,
+              "test",
+              64
+            ],
+            "task" : "main"
+          }
+        ]
+      },
+      "meta_c" : {
+        "maps_to" : [
+          "traces"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      },
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99904,
+          "t" : 1794618673159630
+        },
+        {
+          "n" : "lfb",
+          "v" : 94208,
+          "t" : 1794618673159749
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 87916,
+          "t" : 1794618673159793
+        },
+        {
+          "n" : "rssi",
+          "v" : -37,
+          "t" : 1794618673161056
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794618673161108
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "61591fed85800b93",
+        "gen_id" : 214,
+        "boot_cnt" : 16
+      }
+    }
+  }
+}
+
+Time since bootup: 335417648 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2996            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             3001            1  %
+wifi            APB_FREQ_MAX    0      1         1802           37991350        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         40             108012          1  %
+l_apb           APB_FREQ_MAX    0      1         1              335323139       100%
+rtos0           CPU_FREQ_MAX    0      1         99255          22156312        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        313217358   93%
+CPU_MAX   80 M        22210025    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (336142) esp_insights: Data message send success, msg_id:61229.[0m

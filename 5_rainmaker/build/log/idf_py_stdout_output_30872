@@ -1,0 +1,5 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Configuring incomplete, errors occurred!
+FAILED: build.ninja 
+C:\Users\ADMIN\.espressif\tools\cmake\3.30.2\bin\cmake.exe --regenerate-during-build -SE:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\5_rainmaker -BE:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\5_rainmaker\build

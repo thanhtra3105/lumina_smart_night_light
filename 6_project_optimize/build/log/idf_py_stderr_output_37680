@@ -1,0 +1,3 @@
+Command: ninja cleanall
+ESP RainMaker Project commit: v1.17.0-dirty
+ninja: error: unknown target 'cleanall', did you mean 'clean'?

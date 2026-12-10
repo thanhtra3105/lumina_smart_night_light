@@ -1,0 +1,6 @@
+Command: ninja all
+CMake Error at CMakeLists.txt:9 (message):
+  Please set RAIMAKER_PATH to esp-rainmaker repo
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

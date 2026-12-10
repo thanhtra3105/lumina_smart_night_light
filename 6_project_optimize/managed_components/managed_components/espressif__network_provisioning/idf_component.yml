@@ -1,0 +1,13 @@
+dependencies:
+  espressif/cjson:
+    rules:
+    - if: idf_version >= 6.0
+    version: ^1.7.19
+  idf: '>=5.1'
+description: Network provisioning component for Wi-Fi or Thread devices
+repository: git://github.com/espressif/idf-extra-components.git
+repository_info:
+  commit_sha: 9db0a7a7787cf12184aa8948d4e8e1985ed83cda
+  path: network_provisioning
+url: https://github.com/espressif/idf-extra-components/tree/master/network_provisioning
+version: 1.2.5

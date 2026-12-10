@@ -1,0 +1,398 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\3_wifi_connection.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+�ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 18 2026 22:11:27[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (65) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (78) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 00190000[0m
+[0;32mI (91) boot:  5 ota_1            OTA app          00 11 001b0000 00190000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 00340000 00006000[0m
+[0;32mI (104) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c0a0020 size=1b804h (112644) map[0m
+[0;32mI (133) esp_image: segment 1: paddr=0003b82c vaddr=3fc95000 size=02e44h ( 11844) load[0m
+[0;32mI (136) esp_image: segment 2: paddr=0003e678 vaddr=40380000 size=019a0h (  6560) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=9bb74h (637812) map[0m
+[0;32mI (246) esp_image: segment 4: paddr=000dbb9c vaddr=403819a0 size=135c0h ( 79296) load[0m
+[0;32mI (261) esp_image: segment 5: paddr=000ef164 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (268) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (268) boot: Disabling RNG early entropy source...[0m
+[0;32mI (278) cpu_start: Unicore app[0m
+[0;32mI (287) cpu_start: Pro cpu start user code[0m
+[0;32mI (287) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (287) app_init: Application information:[0m
+[0;32mI (287) app_init: Project name:     3_wifi_connection[0m
+[0;32mI (292) app_init: App version:      1[0m
+[0;32mI (295) app_init: Compile time:     Sep 18 2026 22:09:57[0m
+[0;32mI (300) app_init: ELF file SHA256:  4f2999fb7...[0m
+[0;32mI (304) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (308) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (312) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (316) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (320) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (326) heap_init: At 3FC9C3B0 len 00023C50 (143 KiB): RAM[0m
+[0;32mI (331) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (337) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (343) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (350) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (356) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (362) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (369) main_task: Started on CPU0[0m
+[0;32mI (399) main_task: Calling app_main()[0m
+[1;31mE (399) wifi connection: app_main[0m
+[0;32mI (399) wifi connection: NVS Flash initialization[0m
+[0;32mI (409) wifi connection: Application driver initialization[0m
+[0;32mI (429) wifi connection: Wi-Fi initialization[0m
+[0;32mI (429) pp: pp rom version: 9387209[0m
+[0;32mI (429) net80211: net80211 rom version: 9387209[0m
+[0;32mI (439) wifi:wifi driver task: 3fca5d7c, prio:23, stack:6656, core=0[0m
+[0;32mI (439) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (439) wifi:wifi certification version: v7.0[0m
+[0;32mI (439) wifi:config NVS flash: enabled[0m
+[0;32mI (449) wifi:config nano formatting: disabled[0m
+[0;32mI (449) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (449) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (459) wifi:Init management short buffer num: 32[0m
+[0;32mI (459) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (469) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (469) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (479) wifi:Init static rx buffer num: 10[0m
+[0;32mI (479) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (479) wifi_init: rx ba win: 6[0m
+[0;32mI (489) wifi_init: accept mbox: 6[0m
+[0;32mI (489) wifi_init: tcpip mbox: 32[0m
+[0;32mI (489) wifi_init: udp mbox: 6[0m
+[0;32mI (489) wifi_init: tcp mbox: 6[0m
+[0;32mI (499) wifi_init: tcp tx win: 5760[0m
+[0;32mI (499) wifi_init: tcp rx win: 5760[0m
+[0;32mI (499) wifi_init: tcp mss: 1440[0m
+[0;32mI (509) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (509) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (509) wifi connection: Wi-Fi Station initialization[0m
+[0;32mI (519) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (579) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (579) wifi:enable tsf[0m
+[0;32mI (579) wifi connection: wifi Station_initialize finished.[0m
+[0;32mI (609) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (609) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1279) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1289) wifi:Association refused temporarily time 196, comeback time 296 (TUs)[0m
+[0;32mI (1589) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (2269) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2299) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (12309) wifi:state: run -> init (0xcc00)[0m
+[0;32mI (12319) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (12319) wifi connection: retry to connect to the AP[0m
+[0;32mI (12319) wifi connection: connect to the AP fail[0m
+[0;32mI (14729) wifi connection: retry to connect to the AP[0m
+[0;32mI (14729) wifi connection: connect to the AP fail[0m
+[0;32mI (14729) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14729) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (15489) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (15539) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (15849) wifi:connected with Android16, aid = 2, channel 6, BW20, bssid = b6:ff:2e:97:3b:fb[0m
+[0;32mI (15849) wifi:security: WPA3-SAE, phy: bgn, rssi: -39[0m
+[0;32mI (15849) wifi:pm start, type: 1[0m
+
+[0;32mI (15859) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (15859) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (15909) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (15919) wifi:<ba-add>idx:0 (ifx:0, b6:ff:2e:97:3b:fb), tid:0, ssn:2, winSize:64[0m
+[0;32mI (16949) esp_netif_handlers: sta ip: 172.20.10.2, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (16949) wifi connection: got ip:172.20.10.2[0m
+[0;32mI (16949) wifi connection: connected to ap SSID:Android16 password:01212004[0m
+[0;32mI (16949) wifi connection: Scan wifi.[0m
+[0;32mI (19959) wifi connection: Wifi scan completed.[0m
+[0;32mI (19959) wifi connection: Number of access points found: 32[0m
+[0;32mI (19959) wifi connection: SSID: Android16, RSSI: -41[0m
+[0;32mI (19959) wifi connection: SSID: Guest, RSSI: -41[0m
+[0;32mI (19959) wifi connection: SSID: Giangvien-B, RSSI: -41[0m
+[0;32mI (19969) wifi connection: SSID: Sinhvien-B, RSSI: -41[0m
+[0;32mI (19969) wifi connection: SSID: IMC Lab, RSSI: -52[0m
+[0;32mI (19979) wifi connection: SSID: NotThanh, RSSI: -52[0m
+[0;32mI (19979) wifi connection: SSID: Tvt, RSSI: -56[0m
+[0;32mI (19989) wifi connection: SSID: Sinhvien-B, RSSI: -58[0m
+[0;32mI (19989) wifi connection: SSID: riprip, RSSI: -59[0m
+[0;32mI (19999) wifi connection: SSID: Laura Coffee, RSSI: -59[0m
+[0;32mI (19999) wifi connection: SSID: Guest, RSSI: -59[0m
+[0;32mI (20009) wifi connection: SSID: 🤸🏼‍♀️, RSSI: -60[0m
+[0;32mI (20009) wifi connection: SSID: Giangvien-B, RSSI: -61[0m
+[0;32mI (20019) wifi connection: SSID: Guest, RSSI: -62[0m
+[0;32mI (20019) wifi connection: SSID: Sinhvien-B, RSSI: -63[0m
+[0;32mI (20019) wifi connection: SSID: Qwaaa1123, RSSI: -63[0m
+[0;32mI (20029) wifi connection: SSID: AndroidAP6FE5, RSSI: -63[0m
+[0;32mI (20029) wifi connection: SSID: Giangvien-B, RSSI: -63[0m
+[0;32mI (20039) wifi connection: SSID: Giangvien-B, RSSI: -64[0m
+[0;32mI (20039) wifi connection: SSID: Novello, RSSI: -65[0m
+[0;32mI (20049) wifi connection: SSID: kannim, RSSI: -66[0m
+[0;32mI (20049) wifi connection: SSID: hehe, RSSI: -66[0m
+[0;32mI (20059) wifi connection: SSID: Sinhvien-B, RSSI: -68[0m
+[0;32mI (20059) wifi connection: SSID: NHP, RSSI: -70[0m
+[0;32mI (20069) wifi connection: SSID: Quepa4, RSSI: -70[0m
+[0;32mI (20069) wifi connection: SSID: Viet, RSSI: -71[0m
+[0;32mI (20079) wifi connection: SSID: Guest, RSSI: -71[0m
+[0;32mI (20079) wifi connection: SSID: Guest, RSSI: -71[0m
+[0;32mI (20089) wifi connection: SSID: realme C75, RSSI: -72[0m
+[0;32mI (20089) wifi connection: SSID: Sinhvien-B, RSSI: -73[0m
+[0;32mI (20089) wifi connection: SSID: Giangvien-B, RSSI: -74[0m
+[0;32mI (20099) wifi connection: SSID: Sinhvien-B, RSSI: -80[0m
+[0;32mI (20099) wifi connection: [00] Hello world![0m
+[0;32mI (25109) wifi connection: [01] Hello world![0m
+[0;32mI (30109) wifi connection: [02] Hello world![0m
+[0;32mI (35109) wifi connection: [03] Hello world![0m
+[0;32mI (40109) wifi connection: [04] Hello world![0m
+[0;32mI (45109) wifi connection: [05] Hello world![0m
+[0;32mI (50109) wifi connection: [06] Hello world![0m
+[0;32mI (55109) wifi connection: [07] Hello world![0m
+[0;32mI (60109) wifi connection: [08] Hello world![0m
+[0;32mI (65109) wifi connection: [09] Hello world![0m
+[0;32mI (70109) wifi connection: [10] Hello world![0m
+[0;32mI (75109) wifi connection: [11] Hello world![0m
+[0;32mI (80109) wifi connection: [12] Hello world![0m
+[0;32mI (85109) wifi connection: [13] Hello world![0m
+[0;32mI (90109) wifi connection: [14] Hello world![0m
+[0;32mI (95109) wifi connection: [15] Hello world![0m
+[0;32mI (100109) wifi connection: [16] Hello world![0m
+[0;32mI (105109) wifi connection: [17] Hello world![0m
+[0;32mI (110109) wifi connection: [18] Hello world![0m
+[0;32mI (115109) wifi connection: [19] Hello world![0m
+[0;32mI (120109) wifi connection: [20] Hello world![0m
+[0;32mI (125109) wifi connection: [21] Hello world![0m
+[0;32mI (130109) wifi connection: [22] Hello world![0m
+[0;32mI (135109) wifi connection: [23] Hello world![0m
+[0;32mI (140109) wifi connection: [24] Hello world![0m
+[0;32mI (145109) wifi connection: [25] Hello world![0m
+[0;32mI (150109) wifi connection: [26] Hello world![0m
+[0;32mI (155109) wifi connection: [27] Hello world![0m
+[0;32mI (160109) wifi connection: [28] Hello world![0m
+[0;32mI (165109) wifi connection: [29] Hello world![0m
+[0;32mI (170109) wifi connection: [30] Hello world![0m
+[0;32mI (175109) wifi connection: [31] Hello world![0m
+[0;32mI (180109) wifi connection: [32] Hello world![0m
+[0;32mI (185109) wifi connection: [33] Hello world![0m
+[0;32mI (190109) wifi connection: [34] Hello world![0m
+[0;32mI (195109) wifi connection: [35] Hello world![0m
+[0;32mI (200109) wifi connection: [36] Hello world![0m
+[0;32mI (205109) wifi connection: [37] Hello world![0m
+[0;32mI (210109) wifi connection: [38] Hello world![0m
+[0;32mI (215109) wifi connection: [39] Hello world![0m
+[0;32mI (220109) wifi connection: [40] Hello world![0m
+[0;32mI (225109) wifi connection: [41] Hello world![0m
+[0;32mI (230109) wifi connection: [42] Hello world![0m
+[0;32mI (235109) wifi connection: [43] Hello world![0m
+[0;32mI (240109) wifi connection: [44] Hello world![0m
+[0;32mI (245109) wifi connection: [45] Hello world![0m
+[0;32mI (250109) wifi connection: [46] Hello world![0m
+[0;32mI (255109) wifi connection: [47] Hello world![0m
+[0;32mI (260109) wifi connection: [48] Hello world![0m
+[0;32mI (265109) wifi connection: [49] Hello world![0m
+[0;32mI (270109) wifi connection: [50] Hello world![0m
+[0;32mI (275109) wifi connection: [51] Hello world![0m
+[0;32mI (280109) wifi connection: [52] Hello world![0m
+[0;32mI (285109) wifi connection: [53] Hello world![0m
+[0;32mI (290109) wifi connection: [54] Hello world![0m
+[0;32mI (295109) wifi connection: [55] Hello world![0m
+[0;32mI (300109) wifi connection: [56] Hello world![0m
+[0;32mI (305109) wifi connection: [57] Hello world![0m
+[0;32mI (310109) wifi connection: [58] Hello world![0m
+[0;32mI (315109) wifi connection: [59] Hello world![0m
+[0;32mI (320109) wifi connection: [60] Hello world![0m
+[0;32mI (325109) wifi connection: [61] Hello world![0m
+[0;32mI (330109) wifi connection: [62] Hello world![0m
+[0;32mI (335109) wifi connection: [63] Hello world![0m
+[0;32mI (340109) wifi connection: [64] Hello world![0m
+[0;32mI (345109) wifi connection: [65] Hello world![0m
+[0;32mI (350109) wifi connection: [66] Hello world![0m
+[0;32mI (355109) wifi connection: [67] Hello world![0m
+[0;32mI (360109) wifi connection: [68] Hello world![0m
+[0;32mI (365109) wifi connection: [69] Hello world![0m
+[0;32mI (370109) wifi connection: [70] Hello world![0m
+[0;32mI (375109) wifi connection: [71] Hello world![0m
+[0;32mI (380109) wifi connection: [72] Hello world![0m
+[0;32mI (385109) wifi connection: [73] Hello world![0m
+[0;32mI (390109) wifi connection: [74] Hello world![0m
+[0;32mI (395109) wifi connection: [75] Hello world![0m
+[0;32mI (400109) wifi connection: [76] Hello world![0m
+[0;32mI (405109) wifi connection: [77] Hello world![0m
+[0;32mI (410109) wifi connection: [78] Hello world![0m
+[0;32mI (415109) wifi connection: [79] Hello world![0m
+[0;32mI (420109) wifi connection: [80] Hello world![0m
+[0;32mI (425109) wifi connection: [81] Hello world![0m
+[0;32mI (430109) wifi connection: [82] Hello world![0m
+[0;32mI (435109) wifi connection: [83] Hello world![0m
+[0;32mI (440109) wifi connection: [84] Hello world![0m
+[0;32mI (445109) wifi connection: [85] Hello world![0m
+[0;32mI (450109) wifi connection: [86] Hello world![0m
+[0;32mI (455109) wifi connection: [87] Hello world![0m
+[0;32mI (460109) wifi connection: [88] Hello world![0m
+[0;32mI (465109) wifi connection: [89] Hello world![0m
+[0;32mI (470109) wifi connection: [90] Hello world![0m
+[0;32mI (475109) wifi connection: [91] Hello world![0m
+[0;32mI (480109) wifi connection: [92] Hello world![0m
+[0;32mI (485109) wifi connection: [93] Hello world![0m
+[0;32mI (490109) wifi connection: [94] Hello world![0m
+[0;32mI (495109) wifi connection: [95] Hello world![0m
+[0;32mI (500109) wifi connection: [96] Hello world![0m
+[0;32mI (505109) wifi connection: [97] Hello world![0m
+[0;32mI (510109) wifi connection: [98] Hello world![0m
+[0;32mI (515109) wifi connection: [99] Hello world![0m
+[0;32mI (520109) wifi connection: [100] Hello world![0m
+[0;32mI (525109) wifi connection: [101] Hello world![0m
+[0;32mI (530109) wifi connection: [102] Hello world![0m
+[0;32mI (535109) wifi connection: [103] Hello world![0m
+[0;32mI (540109) wifi connection: [104] Hello world![0m
+[0;32mI (545109) wifi connection: [105] Hello world![0m
+[0;32mI (550109) wifi connection: [106] Hello world![0m
+[0;32mI (555109) wifi connection: [107] Hello world![0m
+[0;32mI (560109) wifi connection: [108] Hello world![0m
+[0;32mI (565109) wifi connection: [109] Hello world![0m
+[0;32mI (570109) wifi connection: [110] Hello world![0m
+[0;32mI (575109) wifi connection: [111] Hello world![0m
+[0;32mI (580109) wifi connection: [112] Hello world![0m
+[0;32mI (585109) wifi connection: [113] Hello world![0m
+[0;32mI (590109) wifi connection: [114] Hello world![0m
+[0;32mI (595109) wifi connection: [115] Hello world![0m
+[0;32mI (600109) wifi connection: [116] Hello world![0m
+[0;32mI (605109) wifi connection: [117] Hello world![0m
+[0;32mI (610109) wifi connection: [118] Hello world![0m
+[0;32mI (615109) wifi connection: [119] Hello world![0m
+[0;32mI (620109) wifi connection: [120] Hello world![0m
+[0;32mI (625109) wifi connection: [121] Hello world![0m
+[0;32mI (630109) wifi connection: [122] Hello world![0m
+[0;32mI (635109) wifi connection: [123] Hello world![0m
+[0;32mI (640109) wifi connection: [124] Hello world![0m
+[0;32mI (645109) wifi connection: [125] Hello world![0m
+[0;32mI (650109) wifi connection: [126] Hello world![0m
+[0;32mI (655109) wifi connection: [127] Hello world![0m
+[0;32mI (660109) wifi connection: [128] Hello world![0m
+[0;32mI (665109) wifi connection: [129] Hello world![0m
+[0;32mI (670109) wifi connection: [130] Hello world![0m
+[0;32mI (675109) wifi connection: [131] Hello world![0m
+[0;32mI (680109) wifi connection: [132] Hello world![0m
+[0;32mI (685109) wifi connection: [133] Hello world![0m
+[0;32mI (690109) wifi connection: [134] Hello world![0m
+[0;32mI (695109) wifi connection: [135] Hello world![0m
+[0;32mI (700109) wifi connection: [136] Hello world![0m
+[0;32mI (705109) wifi connection: [137] Hello world![0m
+[0;32mI (710109) wifi connection: [138] Hello world![0m
+[0;32mI (715109) wifi connection: [139] Hello world![0m
+[0;32mI (720109) wifi connection: [140] Hello world![0m
+[0;32mI (725109) wifi connection: [141] Hello world![0m
+[0;32mI (730109) wifi connection: [142] Hello world![0m
+[0;32mI (735109) wifi connection: [143] Hello world![0m
+[0;32mI (740109) wifi connection: [144] Hello world![0m
+[0;32mI (745109) wifi connection: [145] Hello world![0m
+[0;32mI (750109) wifi connection: [146] Hello world![0m
+[0;32mI (755109) wifi connection: [147] Hello world![0m
+[0;32mI (760109) wifi connection: [148] Hello world![0m
+[0;32mI (765109) wifi connection: [149] Hello world![0m
+[0;32mI (770109) wifi connection: [150] Hello world![0m
+[0;32mI (775109) wifi connection: [151] Hello world![0m
+[0;32mI (780109) wifi connection: [152] Hello world![0m
+[0;32mI (785109) wifi connection: [153] Hello world![0m
+[0;32mI (790109) wifi connection: [154] Hello world![0m
+[0;32mI (795109) wifi connection: [155] Hello world![0m
+[0;32mI (800109) wifi connection: [156] Hello world![0m
+[0;32mI (805109) wifi connection: [157] Hello world![0m
+[0;32mI (810109) wifi connection: [158] Hello world![0m
+[0;32mI (815109) wifi connection: [159] Hello world![0m
+[0;32mI (820109) wifi connection: [160] Hello world![0m
+[0;32mI (825109) wifi connection: [161] Hello world![0m
+[0;32mI (830109) wifi connection: [162] Hello world![0m
+[0;32mI (835109) wifi connection: [163] Hello world![0m
+[0;32mI (840109) wifi connection: [164] Hello world![0m
+[0;32mI (845109) wifi connection: [165] Hello world![0m
+[0;32mI (850109) wifi connection: [166] Hello world![0m
+[0;32mI (855109) wifi connection: [167] Hello world![0m
+[0;32mI (860109) wifi connection: [168] Hello world![0m
+[0;32mI (865109) wifi connection: [169] Hello world![0m
+[0;32mI (870109) wifi connection: [170] Hello world![0m
+[0;32mI (875109) wifi connection: [171] Hello world![0m
+[0;32mI (880109) wifi connection: [172] Hello world![0m
+[0;32mI (885109) wifi connection: [173] Hello world![0m
+[0;32mI (890109) wifi connection: [174] Hello world![0m
+[0;32mI (895109) wifi connection: [175] Hello world![0m
+[0;32mI (900109) wifi connection: [176] Hello world![0m
+[0;32mI (905109) wifi connection: [177] Hello world![0m
+[0;32mI (910109) wifi connection: [178] Hello world![0m
+[0;32mI (915109) wifi connection: [179] Hello world![0m
+[0;32mI (920109) wifi connection: [180] Hello world![0m
+[0;32mI (925109) wifi connection: [181] Hello world![0m
+[0;32mI (930109) wifi connection: [182] Hello world![0m
+[0;32mI (935109) wifi connection: [183] Hello world![0m
+[0;32mI (940109) wifi connection: [184] Hello world![0m
+[0;32mI (945109) wifi connection: [185] Hello world![0m
+[0;32mI (950109) wifi connection: [186] Hello world![0m
+[0;32mI (955109) wifi connection: [187] Hello world![0m
+[0;32mI (960109) wifi connection: [188] Hello world![0m
+[0;32mI (965109) wifi connection: [189] Hello world![0m
+[0;32mI (970109) wifi connection: [190] Hello world![0m
+[0;32mI (975109) wifi connection: [191] Hello world![0m
+[0;32mI (980109) wifi connection: [192] Hello world![0m
+[0;32mI (985109) wifi connection: [193] Hello world![0m
+[0;32mI (990109) wifi connection: [194] Hello world![0m
+[0;32mI (995109) wifi connection: [195] Hello world![0m
+[0;32mI (1000109) wifi connection: [196] Hello world![0m
+[0;32mI (1005109) wifi connection: [197] Hello world![0m
+[0;32mI (1010109) wifi connection: [198] Hello world![0m
+[0;32mI (1015109) wifi connection: [199] Hello world![0m
+[0;32mI (1020109) wifi connection: [200] Hello world![0m
+[0;32mI (1025109) wifi connection: [201] Hello world![0m
+[0;32mI (1030109) wifi connection: [202] Hello world![0m
+[0;32mI (1035109) wifi connection: [203] Hello world![0m
+[0;32mI (1040109) wifi connection: [204] Hello world![0m
+[0;32mI (1045109) wifi connection: [205] Hello world![0m
+[0;32mI (1050109) wifi connection: [206] Hello world![0m
+[0;32mI (1055109) wifi connection: [207] Hello world![0m
+[0;32mI (1060109) wifi connection: [208] Hello world![0m
+[0;32mI (1065109) wifi connection: [209] Hello world![0m
+[0;32mI (1070109) wifi connection: [210] Hello world![0m
+[0;32mI (1075109) wifi connection: [211] Hello world![0m
+[0;32mI (1080109) wifi connection: [212] Hello world![0m
+[0;32mI (1085109) wifi connection: [213] Hello world![0m
+[0;32mI (1090109) wifi connection: [214] Hello world![0m
+[0;32mI (1095109) wifi connection: [215] Hello world![0m
+[0;32mI (1100109) wifi connection: [216] Hello world![0m
+[0;32mI (1105109) wifi connection: [217] Hello world![0m
+[0;32mI (1110109) wifi connection: [218] Hello world![0m
+[0;32mI (1115109) wifi connection: [219] Hello world![0m
+[0;32mI (1120109) wifi connection: [220] Hello world![0m
+[0;32mI (1125109) wifi connection: [221] Hello world![0m
+[0;32mI (1130109) wifi connection: [222] Hello world![0m
+[0;32mI (1135109) wifi connection: [223] Hello world![0m
+[0;32mI (1140109) wifi connection: [224] Hello world![0m
+[0;32mI (1145109) wifi connection: [225] Hello world![0m
+[0;32mI (1150109) wifi connection: [226] Hello world![0m
+[0;32mI (1155109) wifi connection: [227] Hello world![0m
+[0;32mI (1160109) wifi connection: [228] Hello world![0m
+[0;32mI (1165109) wifi connection: [229] Hello world![0m
+[0;32mI (1170109) wifi connection: [230] Hello world![0m
+[0;32mI (1175109) wifi connection: [231] Hello world![0m
+[0;32mI (1180109) wifi connection: [232] Hello world![0m
+[0;32mI (1185109) wifi connection: [233] Hello world![0m
+[0;32mI (1190109) wifi connection: [234] Hello world![0m
+[0;32mI (1195109) wifi connection: [235] Hello world![0m
+[0;32mI (1200109) wifi connection: [236] Hello world![0m
+[0;32mI (1205109) wifi connection: [237] Hello world![0m
+[0;32mI (1210109) wifi connection: [238] Hello world![0m
+[0;32mI (1215109) wifi connection: [239] Hello world![0m
+[0;32mI (1220109) wifi connection: [240] Hello world![0m
+[0;32mI (1225109) wifi connection: [241] Hello worl

@@ -1,0 +1,3971 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\7_insights.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3008
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Nov 13 2026 23:27:37[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (31) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (66) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (79) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 001c0000[0m
+[0;32mI (92) boot:  5 ota_1            OTA app          00 11 001e0000 001c0000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 003a0000 00006000[0m
+[0;32mI (105) boot:  7 coredump         Unknown data     01 03 003b0000 00010000[0m
+[0;32mI (111) boot: End of partition table[0m
+[0;32mI (115) esp_image: segment 0: paddr=00020020 vaddr=3c140020 size=5be50h (376400) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0007be78 vaddr=3fc9f000 size=0386ch ( 14444) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0007f6ec vaddr=40380000 size=0092ch (  2348) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=135bc0h (1268672) map[0m
+[0;32mI (145) esp_image: segment 4: paddr=001b5be8 vaddr=4038092c size=1e688h (124552) load[0m
+[0;32mI (161) esp_image: segment 5: paddr=001d4278 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (161) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (181) cpu_start: Unicore app[0m
+[0;32mI (190) cpu_start: Pro cpu start user code[0m
+[0;32mI (190) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (190) app_init: Application information:[0m
+[0;32mI (190) app_init: Project name:     7_insights[0m
+[0;32mI (194) app_init: App version:      2.0[0m
+[0;32mI (198) app_init: Compile time:     Nov 14 2026 00:05:21[0m
+[0;32mI (203) app_init: ELF file SHA256:  d9ea44cf8...[0m
+[0;32mI (207) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (211) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (215) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (219) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (223) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (229) heap_init: At 3FCAA090 len 00015F70 (87 KiB): RAM[0m
+[0;32mI (234) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (240) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (246) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (253) spi_flash: detected chip: generic[0m
+[0;32mI (255) spi_flash: flash io: dio[0m
+[0;32mI (259) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (265) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (271) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (276) esp_core_dump_flash: Found partition 'coredump' @ 3b0000 65536 bytes[0m
+[0;32mI (294) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (302) coexist: coexist rom version 9387209[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (302) rainmaker_insight: Starting ESP Insights Light Example[0m
+[0;32mI (302) rainmaker_insight: NVS Flash initialization[0m
+[0;32mI (312) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (312) rainmaker_insight: Application driver initialization[0m
+[0;32mI (322) led_strips: LED Indicator Version: 2.1.2[0m
+[0;32mI (322) led_strips: blink_lists is null, use default blink list[0m
+[0;32mI (332) led_strips: Indicator create successfully. type:LED Strips mode, hardware_data:0x3fcaef20, blink_lists:default[0m
+[0;32mI (342) app-pm: APB lock acquired (Power ON -> Hold 80MHz)[0m
+[0;32mI (352) button: IoT Button Version: 4.2.3[0m
+[0;32mI (352) pp: pp rom version: 9387209[0m
+[0;32mI (352) net80211: net80211 rom version: 9387209[0m
+[0;32mI (372) wifi:wifi driver task: 3fcb4274, prio:23, stack:6656, core=0[0m
+[0;32mI (382) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (382) wifi:wifi certification version: v7.0[0m
+[0;32mI (382) wifi:config NVS flash: enabled[0m
+[0;32mI (382) wifi:config nano formatting: disabled[0m
+[0;32mI (382) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (392) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (392) wifi:Init management short buffer num: 32[0m
+[0;32mI (392) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (402) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (402) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (412) wifi:Init static rx buffer num: 10[0m
+[0;32mI (412) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (412) wifi_init: rx ba win: 6[0m
+[0;32mI (422) wifi_init: accept mbox: 6[0m
+[0;32mI (422) wifi_init: tcpip mbox: 32[0m
+[0;32mI (422) wifi_init: udp mbox: 6[0m
+[0;32mI (422) wifi_init: tcp mbox: 6[0m
+[0;32mI (432) wifi_init: tcp tx win: 5760[0m
+[0;32mI (432) wifi_init: tcp rx win: 5760[0m
+[0;32mI (432) wifi_init: tcp mss: 1440[0m
+[0;32mI (442) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (442) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (462) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (462) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|84F703097730[0m
+[0;32mI (462) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (462) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;32mI (472) esp_rmaker_mqtt_budget: MQTT Budgeting initialised. Default: 100, Max: 1024, Revive count: 1, Revive period: 5[0m
+[0;32mI (482) esp_rmaker_node: Node ID ----- 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (482) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (492) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (492) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (502) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (502) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (512) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (532) heap_metrics: free:0x1fdd0 lfb:0x1c000 min_free_ever:0x1fdcc[0m
+[0;32mI (532) esp_insights: =========================================[0m
+[0;32mI (532) esp_insights: Insights enabled for Node ID 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (542) esp_insights: =========================================[0m
+[1;31mE (542) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (552) app_insights: Failed to enabled insights command response[0m
+[0;32mI (562) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (562) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (572) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (582) network_prov_scheme_ble: BT memory released[0m
+[0;32mI (582) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (582) network_prov_scheme_ble: BTDM memory released[0m
+[0;32mI (592) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (642) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (642) wifi:enable tsf[0m
+[0;32mI (3062) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3062) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4152) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (5152) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (5162) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (5162) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (7572) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (9992) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9992) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (11102) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (11142) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (12272) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (13362) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (13402) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (13422) wifi:connected with pi2, aid = 3, channel 1, BW20, bssid = c2:94:0a:17:7a:c4[0m
+[0;32mI (13422) wifi:security: WPA3-SAE, phy: bgn, rssi: -40[0m
+[0;32mI (13422) wifi:pm start, type: 1[0m
+
+[0;32mI (13422) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (13432) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (13452) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (13452) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (14982) app_wifi: Connected with IP Address:10.122.53.46[0m
+[0;32mI (14982) esp_netif_handlers: sta ip: 10.122.53.46, mask: 255.255.255.0, gw: 10.122.53.63[0m
+[0;32mI (14982) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (14982) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (14992) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (15002) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (15002) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (15012) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (15022) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (15032) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (15032) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (15042) esp_insights: Insights metadata changed[0m
+[0;32mI (15042) esp_insights: Insights meta data length 1446[0m
+
+{
+  "diagmeta" : {
+    "ver" : "1.0",
+    "ts" : 14859446,
+    "sha256" : "d9ea44cf86ea6505",
+    "data" : {
+      "metrics" : {
+        "alloc_fail" : {
+          "tag" : "heap",
+          "label" : "Malloc fail",
+          "path" : "heap",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "free" : {
+          "tag" : "heap",
+          "label" : "Free heap",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "lfb" : {
+          "tag" : "heap",
+          "label" : "Largest free block",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "min_free_ever" : {
+          "tag" : "heap",
+          "label" : "Minimum free size",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "rssi" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "min_rssi_ever" : {
+          "tag" : "wifi",
+          "label" : "Minimum ever Wi-Fi RSSI",
+[0;32mI (15152) wifi:<ba-add>idx:0 (ifx:0, c2:94:0a:17:7a:c4), tid:0, ssn:3, winSize:64[0m
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "conn_status" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi connect status",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 0
+        }
+      },
+      "params" : {
+        "ssid" : {
+          "tag" : "wifi",
+          "label" : "SSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 4
+        },
+        "bssid" : {
+          "tag" : "wifi",
+          "label" : "BSSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 6
+        },
+        "channel" : {
+          "tag" : "wifi",
+          "label" : "Channel",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "auth" : {
+          "tag" : "wifi",
+          "label" : "Auth Mode",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 2
+        },
+        "disconn_cnt" : {
+          "tag" : "wifi",
+          "label" : "Disconnect count since last reboot",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "reason" : {
+          "tag" : "wifi",
+          "label" : "Last Wi-Fi disconnect reason",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "ipv4" : {
+          "tag" : "ip",
+          "label" : "IPv4",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "netmask" : {
+          "tag" : "ip",
+          "label" : "Netmask",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "gw" : {
+          "tag" : "ip",
+          "label" : "Gateway",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "log_wr_fail" : {
+          "tag" : "diag",
+          "label" : "Log write fail count",
+          "path" : "Diagnostics.Log",
+          "data_type" : 2
+        },
+        "light_power" : {
+          "tag" : "light",
+          "label" : "Light Power",
+          "path" : "Light.Device",
+          "data_type" : 4
+        },
+        "brightness" : {
+          "tag" : "light",
+          "label" : "Brightness",
+          "path" : "Light.Device",
+          "data_type" : 2
+        }
+      }
+    }
+  }
+}
+
+[0;33mW (15352) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (15372) esp_insights: meta message send failed[0m
+[0;32mI (15372) esp_insights: Sending boottime data of length: 144[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 15190547,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "boot" : {
+        "ts" : 120688,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;33mW (15412) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (15422) esp_insights: boottime_data message send failed[0m
+[0;32mI (15432) esp_insights: Sending data of length: 488[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 15245454,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 130512,
+          "t" : 344481
+        },
+        {
+          "n" : "lfb",
+          "v" : 114688,
+          "t" : 344582
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 130508,
+          "t" : 344623
+        },
+        {
+          "n" : "conn_status",
+          "v" : false,
+          "t" : 345846
+        },
+        {
+          "n" : "conn_status",
+          "v" : true,
+          "t" : 13260549
+        }
+      ],
+      "params" : [
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 346378
+        },
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 13260706
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 13260780
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 13260825
+        },
+        {
+          "n" : "auth",
+          "v" : 6,
+          "t" : 13260868
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 14796048
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 14796174
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 14796215
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+[0;33mW (15582) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (15602) esp_insights: insights_data message send failed[0m
+[0;32mI (16412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (19502) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (19512) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (19522) esp_rmaker_node_config: Generated Node config of length 1529[0m
+[0;32mI (19522) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (19532) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (19532) esp_rmaker_param: Reporting params (init): {"Light":{"Name":"Light","Power":true,"Brightness":25,"Hue":180,"Saturation":100},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]}}[0m
+[0;32mI (19552) esp_rmaker_ota_using_topics: Subscribing to: node/9My6trYBxW9FJAGKZxa8by/otaurl[0m
+[0;32mI (19602) esp_insights: Sending data to cloud[0m
+[0;32mI (19602) esp_insights: Sending boottime data of length: 144[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 19416508,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "boot" : {
+        "ts" : 116644,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;32mI (19632) esp_insights: Sending data of length: 413[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 19447076,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 19413950
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 19414068
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 19414113
+        },
+        {
+          "n" : "auth",
+          "v" : 7,
+          "t" : 19414156
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 19414403
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 19414450
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 19414496
+        },
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 19414540
+        },
+        {
+          "n" : "light_power",
+          "v" : "ON",
+          "t" : 19414588
+        },
+        {
+          "n" : "brightness",
+          "v" : 25,
+          "t" : 19414633
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+[0;32mI (19762) rainmaker_insight: [00] Hello world![0m
+Time since bootup: 19518010 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         36             14865923        77 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              19423506        100%
+rtos0           CPU_FREQ_MAX    0      1         4703           6021873         31 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        13448647    68%
+CPU_MAX   80 M        6082426     31%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (20132) esp_insights: Boot message send success, msg_id:37805.[0m
+[0;32mI (20452) esp_insights: Data message send success, msg_id:6581.[0m
+[0;32mI (24552) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (24842) rainmaker_insight: [01] Hello world![0m
+Time since bootup: 24591343 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         59             15671500        64 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              24496839        100%
+rtos0           CPU_FREQ_MAX    0      1         6151           6542873         27 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        18000980    73%
+CPU_MAX   80 M        6597740     26%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (29912) rainmaker_insight: [02] Hello world![0m
+Time since bootup: 29661338 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         83             16020989        55 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              29566834        100%
+rtos0           CPU_FREQ_MAX    0      1         7734           6722061         23 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        22891787    77%
+CPU_MAX   80 M        6776930     22%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (30532) heap_metrics: free:0x18498 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (30532) wifi_metrics: rssi:-39 min_rssi_ever:-50[0m
+[0;32mI (34982) rainmaker_insight: [03] Hello world![0m
+Time since bootup: 34731343 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         109            16431520        48 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              34636839        100%
+rtos0           CPU_FREQ_MAX    0      1         9310           6900706         20 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        27783147    79%
+CPU_MAX   80 M        6955812     19%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (35062) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (35062) esp_rmaker_time: The current time is: Sat Nov 14 08:45:10 2026 +0800[CST], DST: No.[0m
+[0;32mI (40052) rainmaker_insight: [04] Hello world![0m
+Time since bootup: 39801343 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         133            16919138        43 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              39706839        100%
+rtos0           CPU_FREQ_MAX    0      1         10847          7091180         18 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        32662673    81%
+CPU_MAX   80 M        7146048     17%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (45122) rainmaker_insight: [05] Hello world![0m
+Time since bootup: 44871338 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         158            17294692        39 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              44776834        100%
+rtos0           CPU_FREQ_MAX    0      1         12377          7264081         17 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        37559767    83%
+CPU_MAX   80 M        7318949     16%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (50192) rainmaker_insight: [06] Hello world![0m
+Time since bootup: 49941480 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         183            17673295        36 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              49846976        100%
+rtos0           CPU_FREQ_MAX    0      1         13905          7436421         15 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        42457569    84%
+CPU_MAX   80 M        7491276     14%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (55262) rainmaker_insight: [07] Hello world![0m
+Time since bootup: 55011341 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         208            18008708        33 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              54916837        100%
+rtos0           CPU_FREQ_MAX    0      1         15443          7612621         14 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        47351230    85%
+CPU_MAX   80 M        7667488     13%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (60332) rainmaker_insight: [08] Hello world![0m
+Time since bootup: 60081334 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         232            18268964        31 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              59986830        100%
+rtos0           CPU_FREQ_MAX    0      1         16970          7784657         13 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        52249187    86%
+CPU_MAX   80 M        7839526     13%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (60532) heap_metrics: free:0x18498 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (60532) wifi_metrics: rssi:-44 min_rssi_ever:-50[0m
+[0;32mI (65402) rainmaker_insight: [09] Hello world![0m
+[1;31mE (65402) rainmaker_insight: [10] Test Insight[0m
+[0;32mI (65402) esp_insights: Sending data to cloud[0m
+[0;32mI (65402) esp_insights: Sending data of length: 450[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617141064466,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99480,
+          "t" : 30343560
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 30343673
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 30343716
+        },
+        {
+          "n" : "rssi",
+          "v" : -39,
+          "t" : 30345237
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 30345297
+        },
+        {
+          "n" : "free",
+          "v" : 99480,
+          "t" : 1794617136191736
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617136191852
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617136191897
+        },
+        {
+          "n" : "rssi",
+          "v" : -44,
+          "t" : 1794617136193319
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617136193371
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 65290860 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         263            18643748        29 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              65196356        100%
+rtos0           CPU_FREQ_MAX    0      1         18563          8102418         13 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        57140952    87%
+CPU_MAX   80 M        8159427     12%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (65902) esp_insights: Data message send success, msg_id:21815.[0m
+[0;32mI (70612) rainmaker_insight: [10] Hello world![0m
+Time since bootup: 70361340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         288            19386908        28 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              70266836        100%
+rtos0           CPU_FREQ_MAX    0      1         20105          8284096         12 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        62029754    88%
+CPU_MAX   80 M        8338964     11%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (75042) esp_insights: No data to send[0m
+[0;32mI (75682) rainmaker_insight: [11] Hello world![0m
+Time since bootup: 75431332 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         314            19616492        27 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              75336828        100%
+rtos0           CPU_FREQ_MAX    0      1         21638          8463411         12 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        66920431    88%
+CPU_MAX   80 M        8518280     11%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (80752) rainmaker_insight: [12] Hello world![0m
+Time since bootup: 80501344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         340            20051173        25 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              80406840        100%
+rtos0           CPU_FREQ_MAX    0      1         23179          8649297         11 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        71804557    89%
+CPU_MAX   80 M        8704165     10%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (85822) rainmaker_insight: [13] Hello world![0m
+Time since bootup: 85571336 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         365            20237887        24 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              85476832        100%
+rtos0           CPU_FREQ_MAX    0      1         24706          8822026         11 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        76701820    89%
+CPU_MAX   80 M        8876893     10%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (90532) heap_metrics: free:0x1842c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (90532) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (90892) rainmaker_insight: [14] Hello world![0m
+Time since bootup: 90641320 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         391            20514111        23 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              90546816        100%
+rtos0           CPU_FREQ_MAX    0      1         26237          8997417         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        81596413    89%
+CPU_MAX   80 M        9052435     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (95962) rainmaker_insight: [15] Hello world![0m
+Time since bootup: 95711336 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         415            20774098        22 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              95616832        100%
+rtos0           CPU_FREQ_MAX    0      1         27763          9171576         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        86492270    90%
+CPU_MAX   80 M        9226443     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (101032) rainmaker_insight: [16] Hello world![0m
+Time since bootup: 100781457 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         440            21052550        21 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              100686953       100%
+rtos0           CPU_FREQ_MAX    0      1         29290          9347750         10 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        91386217    90%
+CPU_MAX   80 M        9402776     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (106102) rainmaker_insight: [17] Hello world![0m
+Time since bootup: 105851347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         465            21253824        21 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              105756843       100%
+rtos0           CPU_FREQ_MAX    0      1         30818          9522422         9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        96281435    90%
+CPU_MAX   80 M        9577448     9 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (111172) rainmaker_insight: [18] Hello world![0m
+Time since bootup: 110921351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         490            21531000        20 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              110826847       100%
+rtos0           CPU_FREQ_MAX    0      1         32350          9694953         9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        101178908   91%
+CPU_MAX   80 M        9749979     8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (116242) rainmaker_insight: [19] Hello world![0m
+[1;31mE (116242) rainmaker_insight: [20] Test Insight[0m
+[0;32mI (116242) esp_insights: Sending data to cloud[0m
+[0;32mI (116242) esp_insights: Sending data of length: 324[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617191904741,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99372,
+          "t" : 1794617166193219
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617166193335
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617166193380
+        },
+        {
+          "n" : "rssi",
+          "v" : -38,
+          "t" : 1794617166194842
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617166194900
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 116087149 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         518            22120612        20 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              115992645       100%
+rtos0           CPU_FREQ_MAX    0      1         33873          9964368         9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        106075291   91%
+CPU_MAX   80 M        10021887    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (116792) esp_insights: Data message send success, msg_id:56944.[0m
+[0;32mI (120532) heap_metrics: free:0x18448 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (120532) wifi_metrics: rssi:-40 min_rssi_ever:-50[0m
+[0;32mI (121412) rainmaker_insight: [20] Hello world![0m
+Time since bootup: 121161340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         544            23110227        20 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              121066836       100%
+rtos0           CPU_FREQ_MAX    0      1         35418          10156314        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        110957536   91%
+CPU_MAX   80 M        10211340    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (126482) rainmaker_insight: [21] Hello world![0m
+Time since bootup: 126231349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         568            23701256        19 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              126136845       100%
+rtos0           CPU_FREQ_MAX    0      1         36970          10332956        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        115850903   91%
+CPU_MAX   80 M        10387983    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (131552) rainmaker_insight: [22] Hello world![0m
+Time since bootup: 131301349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         593            24238223        19 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              131206845       100%
+rtos0           CPU_FREQ_MAX    0      1         38497          10505134        9  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        120748725   91%
+CPU_MAX   80 M        10560160    8 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (136622) rainmaker_insight: [23] Hello world![0m
+Time since bootup: 136371342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         618            24642259        19 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              136276838       100%
+rtos0           CPU_FREQ_MAX    0      1         40028          10680760        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        125643092   92%
+CPU_MAX   80 M        10735786    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (141692) rainmaker_insight: [24] Hello world![0m
+Time since bootup: 141442913 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         644            24960794        18 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              141348409       100%
+rtos0           CPU_FREQ_MAX    0      1         41565          10867689        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        130527734   92%
+CPU_MAX   80 M        10922628    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (146762) rainmaker_insight: [25] Hello world![0m
+Time since bootup: 146511351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         667            25564941        18 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              146416847       100%
+rtos0           CPU_FREQ_MAX    0      1         43101          11044321        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        135419540   92%
+CPU_MAX   80 M        11099348    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (150532) heap_metrics: free:0x1845c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (150532) wifi_metrics: rssi:-40 min_rssi_ever:-50[0m
+[0;32mI (151832) rainmaker_insight: [26] Hello world![0m
+Time since bootup: 151581342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         693            25942314        18 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              151486838       100%
+rtos0           CPU_FREQ_MAX    0      1         44629          11218970        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        140314882   92%
+CPU_MAX   80 M        11273996    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (156902) rainmaker_insight: [27] Hello world![0m
+Time since bootup: 156651349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         718            26373702        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              156556845       100%
+rtos0           CPU_FREQ_MAX    0      1         46160          11391622        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        145212237   92%
+CPU_MAX   80 M        11446651    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (161972) rainmaker_insight: [28] Hello world![0m
+Time since bootup: 161721342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         743            26988539        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              161626838       100%
+rtos0           CPU_FREQ_MAX    0      1         47691          11564847        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        150109005   92%
+CPU_MAX   80 M        11619873    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (167042) rainmaker_insight: [29] Hello world![0m
+[1;31mE (167042) rainmaker_insight: [30] Test Insight[0m
+[0;32mI (167042) esp_insights: Sending data to cloud[0m
+[0;32mI (167042) esp_insights: Sending data of length: 470[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617242704743,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99400,
+          "t" : 1794617196191694
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617196191810
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617196191852
+        },
+        {
+          "n" : "rssi",
+          "v" : -40,
+          "t" : 1794617196193303
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617196193357
+        },
+        {
+          "n" : "free",
+          "v" : 99420,
+          "t" : 1794617226191737
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617226191850
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617226191892
+        },
+        {
+          "n" : "rssi",
+          "v" : -40,
+          "t" : 1794617226193342
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617226193398
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 166934476 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         771            27377782        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              166839972       100%
+rtos0           CPU_FREQ_MAX    0      1         49223          11881013        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        155005973   92%
+CPU_MAX   80 M        11938306    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (167682) esp_insights: Data message send success, msg_id:28538.[0m
+[0;32mI (172262) rainmaker_insight: [30] Hello world![0m
+Time since bootup: 172011347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         795            28044040        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              171916843       100%
+rtos0           CPU_FREQ_MAX    0      1         50770          12060176        8  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        159903681   92%
+CPU_MAX   80 M        12115203    7 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (177332) rainmaker_insight: [31] Hello world![0m
+Time since bootup: 177081348 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         820            28409985        17 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              176986844       100%
+rtos0           CPU_FREQ_MAX    0      1         52298          12230787        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        164803071   93%
+CPU_MAX   80 M        12285813    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (180532) heap_metrics: free:0x1845c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (180532) wifi_metrics: rssi:-41 min_rssi_ever:-50[0m
+[0;32mI (182402) rainmaker_insight: [32] Hello world![0m
+Time since bootup: 182151349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         846            28906017        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              182056845       100%
+rtos0           CPU_FREQ_MAX    0      1         53841          12412032        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        169691827   93%
+CPU_MAX   80 M        12467061    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (187472) rainmaker_insight: [33] Hello world![0m
+Time since bootup: 187221349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         871            29160163        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              187126845       100%
+rtos0           CPU_FREQ_MAX    0      1         55368          12585932        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        174587927   93%
+CPU_MAX   80 M        12640958    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (192542) rainmaker_insight: [34] Hello world![0m
+Time since bootup: 192291342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         896            29521722        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              192196838       100%
+rtos0           CPU_FREQ_MAX    0      1         56903          12759274        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        179484578   93%
+CPU_MAX   80 M        12814302    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (195042) esp_insights: Sending data of length: 324[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617270703328,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99420,
+          "t" : 1794617256191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617256191811
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617256191856
+        },
+        {
+          "n" : "rssi",
+          "v" : -41,
+          "t" : 1794617256193312
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617256193368
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+[0;32mI (195692) esp_insights: Data message send success, msg_id:50909.[0m
+[0;32mI (197612) rainmaker_insight: [35] Hello world![0m
+Time since bootup: 197361351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         924            30028398        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              197266847       100%
+rtos0           CPU_FREQ_MAX    0      1         58418          13026812        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        184287049   93%
+CPU_MAX   80 M        13081838    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (202682) rainmaker_insight: [36] Hello world![0m
+Time since bootup: 202431351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         950            30567105        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              202336847       100%
+rtos0           CPU_FREQ_MAX    0      1         59957          13212268        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        189171593   93%
+CPU_MAX   80 M        13267294    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (207752) rainmaker_insight: [37] Hello world![0m
+Time since bootup: 207501340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         973            31637527        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              207406836       100%
+rtos0           CPU_FREQ_MAX    0      1         61480          13383747        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        194070103   93%
+CPU_MAX   80 M        13438773    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (210532) heap_metrics: free:0x1845c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (210532) wifi_metrics: rssi:-39 min_rssi_ever:-50[0m
+[0;32mI (212822) rainmaker_insight: [38] Hello world![0m
+Time since bootup: 212571351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         999            32585503        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              212476847       100%
+rtos0           CPU_FREQ_MAX    0      1         63009          13559809        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        198964052   93%
+CPU_MAX   80 M        13614836    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (217892) rainmaker_insight: [39] Hello world![0m
+[1;31mE (217892) rainmaker_insight: [40] Test Insight[0m
+[0;32mI (217892) esp_insights: Sending data to cloud[0m
+[0;32mI (217892) esp_insights: Sending data of length: 324[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617293554734,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99420,
+          "t" : 1794617286191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617286191814
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617286191859
+        },
+        {
+          "n" : "rssi",
+          "v" : -39,
+          "t" : 1794617286193323
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617286193375
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 217737365 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1026           33177322        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              217642861       100%
+rtos0           CPU_FREQ_MAX    0      1         64539          13825646        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        203864229   93%
+CPU_MAX   80 M        13882903    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (218432) esp_insights: Data message send success, msg_id:18719.[0m
+[0;32mI (223062) rainmaker_insight: [40] Hello world![0m
+Time since bootup: 222811351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1050           33692468        16 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              222716847       100%
+rtos0           CPU_FREQ_MAX    0      1         66079          14011067        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        208752794   93%
+CPU_MAX   80 M        14066094    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (228132) rainmaker_insight: [41] Hello world![0m
+Time since bootup: 227881340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1074           34032703        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              227786836       100%
+rtos0           CPU_FREQ_MAX    0      1         67613          14187176        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        213646674   93%
+CPU_MAX   80 M        14242202    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (233202) rainmaker_insight: [42] Hello world![0m
+Time since bootup: 232951349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1099           34196697        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              232856845       100%
+rtos0           CPU_FREQ_MAX    0      1         69144          14358748        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        218545111   93%
+CPU_MAX   80 M        14413774    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (238272) rainmaker_insight: [43] Hello world![0m
+Time since bootup: 238021351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1124           34571515        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              237926847       100%
+rtos0           CPU_FREQ_MAX    0      1         70675          14532579        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        223441282   93%
+CPU_MAX   80 M        14587605    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (240532) heap_metrics: free:0x1845c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (240532) wifi_metrics: rssi:-50 min_rssi_ever:-50[0m
+[0;32mI (243342) rainmaker_insight: [44] Hello world![0m
+Time since bootup: 243091345 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1150           34789183        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              242996841       100%
+rtos0           CPU_FREQ_MAX    0      1         72209          14710407        7  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        228333448   93%
+CPU_MAX   80 M        14765433    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (248412) rainmaker_insight: [45] Hello world![0m
+Time since bootup: 248161347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1174           35169776        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              248066843       100%
+rtos0           CPU_FREQ_MAX    0      1         73739          14879943        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        233233914   93%
+CPU_MAX   80 M        14934969    6 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (253482) rainmaker_insight: [46] Hello world![0m
+Time since bootup: 253231351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1199           35411864        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              253136847       100%
+rtos0           CPU_FREQ_MAX    0      1         75283          15055431        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        238128430   94%
+CPU_MAX   80 M        15110457    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (258552) rainmaker_insight: [47] Hello world![0m
+Time since bootup: 258301351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1224           35852935        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              258206847       100%
+rtos0           CPU_FREQ_MAX    0      1         76826          15235571        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        243018290   94%
+CPU_MAX   80 M        15290597    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (263622) rainmaker_insight: [48] Hello world![0m
+Time since bootup: 263371351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1251           36738457        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              263276847       100%
+rtos0           CPU_FREQ_MAX    0      1         78402          15422998        6  %
+[0;32mI (263632) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        247900863   94%
+CPU_MAX   80 M        15483861    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (268442) wifi_metrics: Wi-Fi RSSI crossed threshold -52[0m
+[0;32mI (268702) rainmaker_insight: [49] Hello world![0m
+[1;31mE (268702) rainmaker_insight: [50] Test Insight[0m
+[0;32mI (268702) esp_insights: Sending data to cloud[0m
+[0;32mI (268702) esp_insights: Sending data of length: 390[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617344364746,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99420,
+          "t" : 1794617316191696
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617316191812
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617316191857
+        },
+        {
+          "n" : "rssi",
+          "v" : -50,
+          "t" : 1794617316193317
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -50,
+          "t" : 1794617316193375
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -51,
+          "t" : 1794617339294166
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -52,
+          "t" : 1794617344107976
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 268566573 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1278           37645671        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              268472069       100%
+rtos0           CPU_FREQ_MAX    0      1         79942          15719469        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        252799614   94%
+CPU_MAX   80 M        15777176    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (269172) esp_insights: Data message send success, msg_id:58548.[0m
+[0;32mI (270532) heap_metrics: free:0x1845c lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (270532) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (270532) wifi_metrics: rssi:-53 min_rssi_ever:-53[0m
+[0;32mI (273892) rainmaker_insight: [50] Hello world![0m
+Time since bootup: 273641351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1303           38520286        15 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              273546847       100%
+rtos0           CPU_FREQ_MAX    0      1         81491          15907155        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        257686706   94%
+CPU_MAX   80 M        15962245    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (278962) rainmaker_insight: [51] Hello world![0m
+Time since bootup: 278711351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1327           38776019        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4771            1  %
+l_apb           APB_FREQ_MAX    0      1         1              278616847       100%
+rtos0           CPU_FREQ_MAX    0      1         83019          16078340        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        262585521   94%
+CPU_MAX   80 M        16133367    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (281082) esp_rmaker_param: Received params: {"Light":{"Brightness":30}}[0m
+[0;32mI (281082) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (281092) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (281092) rainmaker_insight: Received value = 30 for Light - Brightness[0m
+[0;32mI (281102) esp_insights: Sending data to cloud[0m
+[0;32mI (281102) esp_insights: Sending data of length: 387[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617356768897,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99420,
+          "t" : 1794617346191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617346191814
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617346191859
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617346193355
+        },
+        {
+          "n" : "rssi",
+          "v" : -53,
+          "t" : 1794617346194224
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617346194285
+        }
+      ],
+      "params" : [
+        {
+          "n" : "brightness",
+          "v" : 30,
+          "t" : 1794617356763429
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+[0;32mI (281132) esp_rmaker_param: Reporting params: {"Light":{"Brightness":30}}[0m
+[0;32mI (281702) esp_rmaker_param: Received params: {"Light":{"Brightness":100}}[0m
+[0;32mI (281702) esp_rmaker_param: Found 1 params in write request for Light[0m
+[0;32mI (281702) rainmaker_insight: Received write request via : Cloud[0m
+[0;32mI (281712) rainmaker_insight: Received value = 100 for Light - Brightness[0m
+[0;32mI (281722) esp_insights: Sending data to cloud[0m
+[0;33mW (281732) ALERT: User set brightness to MAX[0m
+[0;32mI (281732) esp_insights: Sending data to cloud[0m
+[0;32mI (281732) esp_rmaker_param: Reporting params: {"Light":{"Brightness":100}}[0m
+[0;32mI (282172) esp_insights: Data message send success, msg_id:15901.[0m
+[0;32mI (284032) rainmaker_insight: [52] Hello world![0m
+Time since bootup: 283781347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1353           39608756        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              283686843       100%
+rtos0           CPU_FREQ_MAX    0      1         84552          16464405        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        267269452   94%
+CPU_MAX   80 M        16519431    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (289102) rainmaker_insight: [53] Hello world![0m
+Time since bootup: 288851342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1378           40357294        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              288756838       100%
+rtos0           CPU_FREQ_MAX    0      1         86087          16642784        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        272161068   94%
+CPU_MAX   80 M        16697810    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (294172) rainmaker_insight: [54] Hello world![0m
+Time since bootup: 293921342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1403           40835163        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              293826838       100%
+rtos0           CPU_FREQ_MAX    0      1         87619          16814246        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        277059606   94%
+CPU_MAX   80 M        16869272    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (299242) rainmaker_insight: [55] Hello world![0m
+Time since bootup: 298991342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1427           41111354        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              298896838       100%
+rtos0           CPU_FREQ_MAX    0      1         89147          16987247        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        281956605   94%
+CPU_MAX   80 M        17042275    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (300532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (300532) wifi_metrics: rssi:-45 min_rssi_ever:-53[0m
+[0;32mI (304312) rainmaker_insight: [56] Hello world![0m
+Time since bootup: 304061347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1453           41528978        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              303966843       100%
+rtos0           CPU_FREQ_MAX    0      1         90681          17167138        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        286846719   94%
+CPU_MAX   80 M        17222165    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (309382) rainmaker_insight: [57] Hello world![0m
+Time since bootup: 309131346 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1478           42184332        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              309036842       100%
+rtos0           CPU_FREQ_MAX    0      1         92199          17343475        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        291740381   94%
+CPU_MAX   80 M        17398503    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (314452) rainmaker_insight: [58] Hello world![0m
+Time since bootup: 314201348 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1502           42681288        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              314106844       100%
+rtos0           CPU_FREQ_MAX    0      1         93727          17514004        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        296639854   94%
+CPU_MAX   80 M        17569030    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (319522) rainmaker_insight: [59] Hello world![0m
+[1;31mE (319522) rainmaker_insight: [60] Test Insight[0m
+[0;32mI (319522) esp_insights: Sending data to cloud[0m
+[0;32mI (319522) esp_insights: Sending data of length: 354[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617395184730,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617376191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617376191815
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617376191859
+        },
+        {
+          "n" : "rssi",
+          "v" : -45,
+          "t" : 1794617376193299
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617376193350
+        }
+      ],
+      "params" : [
+        {
+          "n" : "brightness",
+          "v" : 100,
+          "t" : 1794617357382008
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 319376875 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1530           42917752        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              319282371       100%
+rtos0           CPU_FREQ_MAX    0      1         95255          17790744        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        301538641   94%
+CPU_MAX   80 M        17847958    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (320062) esp_insights: Data message send success, msg_id:53807.[0m
+[0;32mI (324702) rainmaker_insight: [60] Hello world![0m
+Time since bootup: 324451351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1554           43530299        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              324356847       100%
+rtos0           CPU_FREQ_MAX    0      1         96810          17990612        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        306413249   94%
+CPU_MAX   80 M        18045639    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (329772) rainmaker_insight: [61] Hello world![0m
+Time since bootup: 329521342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1578           44192538        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              329426838       100%
+rtos0           CPU_FREQ_MAX    0      1         98341          18161600        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        311312252   94%
+CPU_MAX   80 M        18216628    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (330532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (330532) wifi_metrics: rssi:-47 min_rssi_ever:-53[0m
+[0;32mI (334842) rainmaker_insight: [62] Hello world![0m
+Time since bootup: 334591342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1604           44704583        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              334496838       100%
+rtos0           CPU_FREQ_MAX    0      1         99924          18343427        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        316200425   94%
+CPU_MAX   80 M        18398453    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (339912) rainmaker_insight: [63] Hello world![0m
+Time since bootup: 339661349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1629           45068331        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              339566845       100%
+rtos0           CPU_FREQ_MAX    0      1         101449         18518580        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        321095279   94%
+CPU_MAX   80 M        18573606    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (344982) rainmaker_insight: [64] Hello world![0m
+Time since bootup: 344731342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1653           45577628        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              344636838       100%
+rtos0           CPU_FREQ_MAX    0      1         102984         18692371        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        325991481   94%
+CPU_MAX   80 M        18747397    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (350052) rainmaker_insight: [65] Hello world![0m
+Time since bootup: 349801340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1678           45736541        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              349706836       100%
+rtos0           CPU_FREQ_MAX    0      1         104513         18863855        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        330889995   94%
+CPU_MAX   80 M        18918881    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (355122) rainmaker_insight: [66] Hello world![0m
+Time since bootup: 354871344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1703           46395365        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              354776840       100%
+rtos0           CPU_FREQ_MAX    0      1         106044         19039392        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        335784462   94%
+CPU_MAX   80 M        19094418    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (360192) rainmaker_insight: [67] Hello world![0m
+Time since bootup: 359941524 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1728           46873749        14 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              359847020       100%
+rtos0           CPU_FREQ_MAX    0      1         107572         19210015        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        340684019   94%
+CPU_MAX   80 M        19265043    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (360532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (360532) wifi_metrics: rssi:-45 min_rssi_ever:-53[0m
+[0;32mI (365262) rainmaker_insight: [68] Hello world![0m
+Time since bootup: 365011345 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1754           47146422        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              364916841       100%
+rtos0           CPU_FREQ_MAX    0      1         109149         19392358        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        345571497   94%
+CPU_MAX   80 M        19447383    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (370332) rainmaker_insight: [69] Hello world![0m
+[1;31mE (370332) rainmaker_insight: [70] Test Insight[0m
+[0;32mI (370332) esp_insights: Sending data to cloud[0m
+[0;32mI (370332) esp_insights: Sending data of length: 470[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617445994738,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617406191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617406191815
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617406191859
+        },
+        {
+          "n" : "rssi",
+          "v" : -47,
+          "t" : 1794617406193295
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617406193345
+        },
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617436191737
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617436191853
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617436191895
+        },
+        {
+          "n" : "rssi",
+          "v" : -45,
+          "t" : 1794617436193336
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617436193390
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 370224463 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1783           47419456        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              370129959       100%
+rtos0           CPU_FREQ_MAX    0      1         110676         19707139        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        350469834   94%
+CPU_MAX   80 M        19764433    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (371062) esp_insights: Data message send success, msg_id:41167.[0m
+[0;32mI (375552) rainmaker_insight: [70] Hello world![0m
+Time since bootup: 375301344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1807           48319454        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              375206840       100%
+rtos0           CPU_FREQ_MAX    0      1         112212         19888945        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        355364909   94%
+CPU_MAX   80 M        19943973    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (380622) rainmaker_insight: [71] Hello world![0m
+Time since bootup: 380371345 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1831           48638719        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              380276841       100%
+rtos0           CPU_FREQ_MAX    0      1         113743         20064558        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        360259297   94%
+CPU_MAX   80 M        20119583    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (385692) rainmaker_insight: [72] Hello world![0m
+Time since bootup: 385442314 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         1856           49579079        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              385347810       100%
+rtos0           CPU_FREQ_MAX    0      1         115283         20245069        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        365149755   94%
+CPU_MAX   80 M        20300095    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (390532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (390532) wifi_metrics: rssi:-45 min_rssi_ever:-53[0m
+[0;32mI (390762) rainmaker_insight: [73] Hello world![0m
+Time since bootup: 390511349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1882           50213612        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              390416845       100%
+rtos0           CPU_FREQ_MAX    0      1         116811         20419896        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        370043963   94%
+CPU_MAX   80 M        20474924    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (395832) rainmaker_insight: [74] Hello world![0m
+Time since bootup: 395581342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1907           50498786        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              395486838       100%
+rtos0           CPU_FREQ_MAX    0      1         118341         20593099        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        374940753   94%
+CPU_MAX   80 M        20648125    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (400902) rainmaker_insight: [75] Hello world![0m
+Time since bootup: 400651342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1930           51053006        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              400556838       100%
+rtos0           CPU_FREQ_MAX    0      1         119872         20763480        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        379840372   94%
+CPU_MAX   80 M        20818514    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (405972) rainmaker_insight: [76] Hello world![0m
+Time since bootup: 405721344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1955           51230109        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              405626840       100%
+rtos0           CPU_FREQ_MAX    0      1         121402         20935773        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        384738081   94%
+CPU_MAX   80 M        20990799    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (411042) rainmaker_insight: [77] Hello world![0m
+Time since bootup: 410791347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         1980           51483358        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              410696843       100%
+rtos0           CPU_FREQ_MAX    0      1         122930         21110422        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        389633435   94%
+CPU_MAX   80 M        21165447    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (416112) rainmaker_insight: [78] Hello world![0m
+Time since bootup: 415861351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2005           51636592        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              415766847       100%
+rtos0           CPU_FREQ_MAX    0      1         124458         21282673        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        394531188   94%
+CPU_MAX   80 M        21337700    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (420532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (420532) wifi_metrics: rssi:-43 min_rssi_ever:-53[0m
+[0;32mI (421182) rainmaker_insight: [79] Hello world![0m
+[1;31mE (421182) rainmaker_insight: [80] Test Insight[0m
+[0;32mI (421182) esp_insights: Sending data to cloud[0m
+[0;32mI (421182) esp_insights: Sending data of length: 470[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617496844739,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617466191694
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617466191807
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617466191851
+        },
+        {
+          "n" : "rssi",
+          "v" : -45,
+          "t" : 1794617466193306
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617466193359
+        },
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617496191737
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617496191850
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617496191895
+        },
+        {
+          "n" : "rssi",
+          "v" : -43,
+          "t" : 1794617496193340
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617496193393
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 421074718 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2035           52032099        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              420980214       100%
+rtos0           CPU_FREQ_MAX    0      1         126038         21608328        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        399418900   94%
+CPU_MAX   80 M        21665369    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (421642) esp_insights: Data message send success, msg_id:11992.[0m
+[0;32mI (426402) rainmaker_insight: [80] Hello world![0m
+Time since bootup: 426151342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2060           52350106        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              426056838       100%
+rtos0           CPU_FREQ_MAX    0      1         127570         21790078        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        404313774   94%
+CPU_MAX   80 M        21845107    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (431472) rainmaker_insight: [81] Hello world![0m
+Time since bootup: 431221351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2085           52583970        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              431126847       100%
+rtos0           CPU_FREQ_MAX    0      1         129105         21964220        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        409209641   94%
+CPU_MAX   80 M        22019247    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (435122) esp_insights: No data to send[0m
+[0;32mI (436542) rainmaker_insight: [82] Hello world![0m
+Time since bootup: 436291351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2111           52951792        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              436196847       100%
+rtos0           CPU_FREQ_MAX    0      1         130636         22137758        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        414106103   94%
+CPU_MAX   80 M        22192785    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (441612) rainmaker_insight: [83] Hello world![0m
+Time since bootup: 441361344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2136           53137554        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              441266840       100%
+rtos0           CPU_FREQ_MAX    0      1         132167         22309151        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        419004703   94%
+CPU_MAX   80 M        22364177    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (446682) rainmaker_insight: [84] Hello world![0m
+Time since bootup: 446431348 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2160           53816469        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              446336844       100%
+rtos0           CPU_FREQ_MAX    0      1         133700         22490701        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        423893157   94%
+CPU_MAX   80 M        22545727    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (450532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (450532) wifi_metrics: rssi:-40 min_rssi_ever:-53[0m
+[0;32mI (451752) rainmaker_insight: [85] Hello world![0m
+Time since bootup: 451501346 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2186           54800554        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              451406842       100%
+rtos0           CPU_FREQ_MAX    0      1         135240         22669190        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        428784666   94%
+CPU_MAX   80 M        22724216    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (456822) rainmaker_insight: [86] Hello world![0m
+Time since bootup: 456571349 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2211           55072178        13 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              456476845       100%
+rtos0           CPU_FREQ_MAX    0      1         136768         22842568        6  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        433681291   94%
+CPU_MAX   80 M        22897594    5 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (461892) rainmaker_insight: [87] Hello world![0m
+Time since bootup: 461641351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2236           55316237        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              461546847       100%
+rtos0           CPU_FREQ_MAX    0      1         138306         23017759        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        438576102   94%
+CPU_MAX   80 M        23072862    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (466962) rainmaker_insight: [88] Hello world![0m
+Time since bootup: 466711344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2259           55888255        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              466616840       100%
+rtos0           CPU_FREQ_MAX    0      1         139855         23191645        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        443472209   95%
+CPU_MAX   80 M        23246734    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (472032) rainmaker_insight: [89] Hello world![0m
+[1;31mE (472032) rainmaker_insight: [90] Test Insight[0m
+[0;32mI (472032) esp_insights: Sending data to cloud[0m
+[0;32mI (472032) esp_insights: Sending data of length: 324[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617547696281,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617526191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617526191815
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617526191859
+        },
+        {
+          "n" : "rssi",
+          "v" : -40,
+          "t" : 1794617526193321
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617526193376
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 471878876 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2288           56031704        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              471784372       100%
+rtos0           CPU_FREQ_MAX    0      1         141386         23458204        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        448373182   95%
+CPU_MAX   80 M        23515476    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (472542) esp_insights: Data message send success, msg_id:1687.[0m
+[0;32mI (477202) rainmaker_insight: [90] Hello world![0m
+Time since bootup: 476951347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2312           56619098        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              476856843       100%
+rtos0           CPU_FREQ_MAX    0      1         142929         23641344        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        453262513   95%
+CPU_MAX   80 M        23696372    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (480532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (480532) wifi_metrics: rssi:-44 min_rssi_ever:-53[0m
+[0;32mI (482272) rainmaker_insight: [91] Hello world![0m
+Time since bootup: 482021342 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2338           56853541        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              481926838       100%
+rtos0           CPU_FREQ_MAX    0      1         144461         23816207        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        458157645   95%
+CPU_MAX   80 M        23871233    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (487342) rainmaker_insight: [92] Hello world![0m
+Time since bootup: 487091351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2363           56994192        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              486996847       100%
+rtos0           CPU_FREQ_MAX    0      1         145991         23988723        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        463055138   95%
+CPU_MAX   80 M        24043749    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (492412) rainmaker_insight: [93] Hello world![0m
+Time since bootup: 492161351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2388           57146779        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              492066847       100%
+rtos0           CPU_FREQ_MAX    0      1         147524         24160956        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        467952905   95%
+CPU_MAX   80 M        24215982    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (497482) rainmaker_insight: [94] Hello world![0m
+Time since bootup: 497231346 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2412           57294523        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              497136842       100%
+rtos0           CPU_FREQ_MAX    0      1         149053         24329526        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        472854330   95%
+CPU_MAX   80 M        24384556    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (502552) rainmaker_insight: [95] Hello world![0m
+Time since bootup: 502301344 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2437           57559097        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              502206840       100%
+rtos0           CPU_FREQ_MAX    0      1         150588         24502559        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        477751295   95%
+CPU_MAX   80 M        24557585    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (507622) rainmaker_insight: [96] Hello world![0m
+Time since bootup: 507371351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2462           58166259        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              507276847       100%
+rtos0           CPU_FREQ_MAX    0      1         152132         24686857        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        482637004   95%
+CPU_MAX   80 M        24741883    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (510532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (510532) wifi_metrics: rssi:-47 min_rssi_ever:-53[0m
+[0;32mI (512692) rainmaker_insight: [97] Hello world![0m
+Time since bootup: 512441532 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2488           58471502        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              512347028       100%
+rtos0           CPU_FREQ_MAX    0      1         153672         24863855        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        487530187   95%
+CPU_MAX   80 M        24918881    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (517762) rainmaker_insight: [98] Hello world![0m
+Time since bootup: 517511340 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2512           58710404        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              517416836       100%
+rtos0           CPU_FREQ_MAX    0      1         155196         25033876        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        492429974   95%
+CPU_MAX   80 M        25088904    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (522832) rainmaker_insight: [99] Hello world![0m
+[1;31mE (522832) rainmaker_insight: [100] Test Insight[0m
+[0;32mI (522832) esp_insights: Sending data to cloud[0m
+[0;32mI (522832) esp_insights: Sending data of length: 470[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617598494828,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617556191694
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617556191810
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617556191855
+        },
+        {
+          "n" : "rssi",
+          "v" : -44,
+          "t" : 1794617556193302
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617556193354
+        },
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617586191737
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617586191853
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617586191895
+        },
+        {
+          "n" : "rssi",
+          "v" : -47,
+          "t" : 1794617586193353
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617586193411
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 522724579 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2541           58868166        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              522630075       100%
+rtos0           CPU_FREQ_MAX    0      1         156727         25351003        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        497326086   95%
+CPU_MAX   80 M        25408272    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (523332) esp_insights: Data message send success, msg_id:26243.[0m
+[0;32mI (528052) rainmaker_insight: [100] Hello world![0m
+Time since bootup: 527801357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2567           59221167        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              527706853       100%
+rtos0           CPU_FREQ_MAX    0      1         158264         25532932        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        502220935   95%
+CPU_MAX   80 M        25588042    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (533122) rainmaker_insight: [101] Hello world![0m
+Time since bootup: 532871355 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2590           59653294        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              532776851       100%
+rtos0           CPU_FREQ_MAX    0      1         159787         25706104        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        507117761   95%
+CPU_MAX   80 M        25761216    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (538192) rainmaker_insight: [102] Hello world![0m
+Time since bootup: 537941441 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2615           59801362        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              537846937       100%
+rtos0           CPU_FREQ_MAX    0      1         161314         25880571        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        512013380   95%
+CPU_MAX   80 M        25935682    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (540532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (540532) wifi_metrics: rssi:-45 min_rssi_ever:-53[0m
+[0;32mI (543262) rainmaker_insight: [103] Hello world![0m
+Time since bootup: 543011355 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2642           60051300        12 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              542916851       100%
+rtos0           CPU_FREQ_MAX    0      1         162851         26059209        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        516904656   95%
+CPU_MAX   80 M        26114319    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (548332) rainmaker_insight: [104] Hello world![0m
+Time since bootup: 548081355 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2667           60185395        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              547986851       100%
+rtos0           CPU_FREQ_MAX    0      1         164380         26232946        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        521800919   95%
+CPU_MAX   80 M        26288056    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (553402) rainmaker_insight: [105] Hello world![0m
+Time since bootup: 553151357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2691           60376016        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              553056853       100%
+rtos0           CPU_FREQ_MAX    0      1         165906         26407376        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        526696491   95%
+CPU_MAX   80 M        26462489    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (558472) rainmaker_insight: [106] Hello world![0m
+Time since bootup: 558221355 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2716           60812822        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              558126851       100%
+rtos0           CPU_FREQ_MAX    0      1         167432         26580252        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        531593613   95%
+CPU_MAX   80 M        26635362    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (563542) rainmaker_insight: [107] Hello world![0m
+Time since bootup: 563291357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2741           61167993        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              563196853       100%
+rtos0           CPU_FREQ_MAX    0      1         168963         26755536        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        536488331   95%
+CPU_MAX   80 M        26810646    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (568612) rainmaker_insight: [108] Hello world![0m
+Time since bootup: 568361357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2767           61502234        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              568266853       100%
+rtos0           CPU_FREQ_MAX    0      1         170494         26940185        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        541373682   95%
+CPU_MAX   80 M        26995296    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (570532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (570532) wifi_metrics: rssi:-44 min_rssi_ever:-53[0m
+[0;32mI (573682) rainmaker_insight: [109] Hello world![0m
+[1;31mE (573682) rainmaker_insight: [110] Test Insight[0m
+[0;32mI (573682) esp_insights: Sending data to cloud[0m
+[0;32mI (573682) esp_insights: Sending data of length: 470[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617649344909,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617616191942
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617616192055
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617616192100
+        },
+        {
+          "n" : "rssi",
+          "v" : -45,
+          "t" : 1794617616193539
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617616193593
+        },
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617646191737
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617646191853
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617646191898
+        },
+        {
+          "n" : "rssi",
+          "v" : -44,
+          "t" : 1794617646193349
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617646193404
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 573574655 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2796           61784679        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              573480151       100%
+rtos0           CPU_FREQ_MAX    0      1         172023         27262399        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        546264766   95%
+CPU_MAX   80 M        27319679    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (574122) esp_insights: Data message send success, msg_id:25746.[0m
+[0;32mI (578902) rainmaker_insight: [110] Hello world![0m
+Time since bootup: 578651357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2820           62435085        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              578556853       100%
+rtos0           CPU_FREQ_MAX    0      1         173564         27451073        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        551152794   95%
+CPU_MAX   80 M        27506191    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (583972) rainmaker_insight: [111] Hello world![0m
+Time since bootup: 583721353 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2845           62916397        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              583626849       100%
+rtos0           CPU_FREQ_MAX    0      1         175092         27620683        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        556053180   95%
+CPU_MAX   80 M        27675793    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (589042) rainmaker_insight: [112] Hello world![0m
+Time since bootup: 588791357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2870           63301920        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              588696853       100%
+rtos0           CPU_FREQ_MAX    0      1         176623         27796876        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        560946991   95%
+CPU_MAX   80 M        27851987    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (594112) rainmaker_insight: [113] Hello world![0m
+Time since bootup: 593861357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2895           63457971        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              593766853       100%
+rtos0           CPU_FREQ_MAX    0      1         178154         27967611        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        565846256   95%
+CPU_MAX   80 M        28022722    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (599182) rainmaker_insight: [114] Hello world![0m
+Time since bootup: 598931357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2919           63645454        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              598836853       100%
+rtos0           CPU_FREQ_MAX    0      1         179682         28141652        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        570742215   95%
+CPU_MAX   80 M        28196763    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (600532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (600532) wifi_metrics: rssi:-44 min_rssi_ever:-53[0m
+[0;32mI (604252) rainmaker_insight: [115] Hello world![0m
+Time since bootup: 604001357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2945           63874909        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              603906853       100%
+rtos0           CPU_FREQ_MAX    0      1         181213         28317508        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        575636359   95%
+CPU_MAX   80 M        28372619    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (609322) rainmaker_insight: [116] Hello world![0m
+Time since bootup: 609071351 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         2970           64467846        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              608976847       100%
+rtos0           CPU_FREQ_MAX    0      1         182742         28490921        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        580532940   95%
+CPU_MAX   80 M        28546031    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (614392) rainmaker_insight: [117] Hello world![0m
+Time since bootup: 614141353 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         2994           64965266        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              614046849       100%
+rtos0           CPU_FREQ_MAX    0      1         184275         28661907        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        585431956   95%
+CPU_MAX   80 M        28717029    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (619462) rainmaker_insight: [118] Hello world![0m
+Time since bootup: 619211357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         3019           65228900        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              619116853       100%
+rtos0           CPU_FREQ_MAX    0      1         185802         28834512        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        590329355   95%
+CPU_MAX   80 M        28889624    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (624532) rainmaker_insight: [119] Hello world![0m
+[1;31mE (624532) rainmaker_insight: [120] Test Insight[0m
+[0;32mI (624532) esp_insights: Sending data to cloud[0m
+[0;32mI (624532) esp_insights: Sending data of length: 324[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794617700194957,
+    "sha256" : "d9ea44cf86ea6505",
+    "gen_id" : 214,
+    "boot_cnt" : 14,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 99304,
+          "t" : 1794617676191698
+        },
+        {
+          "n" : "lfb",
+          "v" : 86016,
+          "t" : 1794617676191815
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 83864,
+          "t" : 1794617676191859
+        },
+        {
+          "n" : "rssi",
+          "v" : -44,
+          "t" : 1794617676193312
+        },
+        {
+          "n" : "min_rssi_ever",
+          "v" : -53,
+          "t" : 1794617676193370
+        }
+      ],
+      "params" : [
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "d9ea44cf86ea6505",
+        "gen_id" : 214,
+        "boot_cnt" : 14
+      }
+    }
+  }
+}
+
+Time since bootup: 624377380 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         3047           65440044        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              624282876       100%
+rtos0           CPU_FREQ_MAX    0      1         187331         29103872        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        595226018   95%
+CPU_MAX   80 M        29161347    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (625022) esp_insights: Data message send success, msg_id:45032.[0m
+[0;32mI (629702) rainmaker_insight: [120] Hello world![0m
+Time since bootup: 629451357 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      1         3072           66362894        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              629356853       100%
+rtos0           CPU_FREQ_MAX    0      1         188896         29297726        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        600106141   95%
+CPU_MAX   80 M        29352836    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (630532) heap_metrics: free:0x183e8 lfb:0x15000 min_free_ever:0x14798[0m
+[0;32mI (630532) wifi_metrics: rssi:-43 min_rssi_ever:-53[0m
+[0;32mI (634772) rainmaker_insight: [121] Hello world![0m
+Time since bootup: 634521347 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         36             9013            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         36             9003            1  %
+wifi            APB_FREQ_MAX    0      0         3097           66688121        11 %
+rmt_0_0         APB_FREQ_MAX    0      0         24             42547           1  %
+l_apb           APB_FREQ_MAX    0      1         1              634426843       100%
+rtos0           CPU_FREQ_MAX    0      1         190424         29476667        5  %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        604997190   95%
+CPU_MAX   80 M        29531777    4 %
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0

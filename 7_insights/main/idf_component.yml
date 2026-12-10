@@ -1,0 +1,11 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=4.1.0'
+  espressif/qrcode: '*'
+  espressif/led_strip: ^3.0.0
+  espressif/led_indicator: '*'
+  espressif/button: '^4.1.4'
+  espressif/esp_insights: '~1.3.3'
+

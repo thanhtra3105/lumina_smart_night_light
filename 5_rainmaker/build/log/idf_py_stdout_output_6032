@@ -1,0 +1,89 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Minimal build - OFF
+-- ccache will be used for faster recompilation
+-- Building ESP-IDF components for target esp32c3
+NOTICE: Skipping optional dependency: espressif/cjson
+NOTICE: Skipping optional dependency: espressif/mqtt
+NOTICE: 
+Following dependencies have new versions available:
+Dependency "espressif/button": "4.2.2" -> "4.2.3"
+Dependency "espressif/cmake_utilities": "1.1.1" -> "1.3.0"
+Dependency "espressif/led_strip": "3.1.0~1" -> "3.1.1"
+Dependency "espressif/mdns": "1.14.0" -> "1.14.1"
+Dependency "espressif/rmaker_common": "1.9.0" -> "1.10.0"
+Dependency "espressif/rmaker_common_events": "1.1.0" -> "1.2.0"
+Consider running "idf.py update-dependencies" to update your lock file.
+NOTICE: Processing 22 dependencies:
+NOTICE: [1/22] espressif/button (4.2.2)
+NOTICE: [2/22] espressif/cbor (0.6.1~4)
+NOTICE: [3/22] espressif/cmake_utilities (1.1.1)
+NOTICE: [4/22] espressif/esp_daylight (1.0.1)
+NOTICE: [5/22] espressif/esp_schedule (1.3.3)
+NOTICE: [6/22] espressif/esp_secure_cert_mgr (2.9.3)
+NOTICE: [7/22] espressif/jsmn (1.1.0)
+NOTICE: [8/22] espressif/json_generator (1.1.2)
+NOTICE: [9/22] espressif/json_parser (1.0.3)
+NOTICE: [10/22] espressif/led_indicator (2.1.2)
+NOTICE: [11/22] espressif/led_strip (3.1.0~1)
+NOTICE: [12/22] espressif/mdns (1.14.0)
+NOTICE: [13/22] espressif/network_provisioning (1.2.5)
+NOTICE: [14/22] espressif/qrcode (0.2.0)
+NOTICE: [15/22] espressif/rmaker_cmd_resp (1.0.0)
+NOTICE: [16/22] espressif/rmaker_common (1.9.0)
+NOTICE: [17/22] espressif/rmaker_common_events (1.1.0)
+NOTICE: [18/22] espressif/rmaker_console (1.0.1)
+NOTICE: [19/22] espressif/rmaker_system_ctrl (1.0.0)
+NOTICE: [20/22] espressif/rmaker_time_sync (1.0.2)
+NOTICE: [21/22] espressif/rmaker_work_queue (1.0.0)
+NOTICE: [22/22] idf (5.5.1)
+NOTICE: Skipping optional dependency: espressif/cjson
+NOTICE: Skipping optional dependency: espressif/mqtt
+-- Project sdkconfig file E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/sdkconfig
+Loading defaults file E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/sdkconfig.defaults...
+warning: unknown kconfig symbol 'MBEDTLS_DYNAMIC_FREE_PEER_CERT' assigned to 'y' in E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/sdkconfig.defaults
+warning: unknown kconfig symbol 'BTDM_CTRL_MODE_BLE_ONLY' assigned to 'y' in E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/sdkconfig.defaults
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/ld/rom.api.ld
+-- USING O3
+-- App "5_rainmaker" version: 2.0
+-- Adding linker script E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.api.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.bt_funcs.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.libgcc.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.version.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.ble_cca.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.ble_test.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.eco3.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.eco3_bt_funcs.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.libc.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.libc-suboptimal_for_misaligned_mem.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom/esp32c3/ld/esp32c3.rom.newlib.ld
+-- Adding linker script C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/soc/esp32c3/ld/esp32c3.peripherals.ld
+-- BUTTON: 4.2.2
+-- LED_INDICATOR: 2.1.2
+-- Components: app_storage app_trace app_update app_wifi bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_rainmaker esp_ringbuf esp_rom esp_security esp_system esp_timer esp_vfs_console esp_wifi espcoredump espressif__button espressif__cbor espressif__cmake_utilities espressif__esp_daylight espressif__esp_schedule espressif__esp_secure_cert_mgr espressif__jsmn espressif__json_generator espressif__json_parser espressif__led_indicator espressif__led_strip espressif__mdns espressif__network_provisioning espressif__qrcode espressif__rmaker_cmd_resp espressif__rmaker_common espressif__rmaker_common_events espressif__rmaker_console espressif__rmaker_system_ctrl espressif__rmaker_time_sync espressif__rmaker_work_queue esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 json light_driver log lwip main mbedtls mqtt newlib nvs_flash nvs_sec_provider openthread partition_table protobuf-c protocomm pthread riscv rmaker_app_reset rt sdmmc soc spi_flash spiffs tcp_transport ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant
+-- Component paths: E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/components/app_storage C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/app_trace C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/app_update E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/components/app_wifi C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bt C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/cmock C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/console C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/cxx C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/driver C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/efuse C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp-tls C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_adc C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_app_format C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_coex C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_common C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_ana_cmpr C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_bitscrambler C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_cam C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_dac C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_gpio C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_gptimer C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_i2c C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_i2s C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_isp C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_jpeg C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_ledc C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_mcpwm C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_parlio C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_pcnt C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_ppa C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_rmt C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_sdio C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_sdm C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_sdmmc C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_sdspi C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_spi C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_touch_sens C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_tsens C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_twai C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_uart C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_usb_serial_jtag C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_eth C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_event C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_gdbstub C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_hid C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_http_client C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_http_server C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_https_ota C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_https_server C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_hw_support C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_lcd C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_local_ctrl C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_mm C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_netif C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_netif_stack C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_partition C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_phy C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_pm C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_psram E:/THANHTRA/KI_9/PBL5/esp-rainmaker/components/esp_rainmaker C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_ringbuf C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_rom C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_security C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_timer C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_vfs_console C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_wifi C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/espcoredump E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__button E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__cbor E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__cmake_utilities E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__esp_daylight E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__esp_schedule E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__esp_secure_cert_mgr E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__jsmn E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__json_generator E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__json_parser E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__led_indicator E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__led_strip E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__mdns E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__network_provisioning E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__qrcode E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_cmd_resp E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_common E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_common_events E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_console E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_system_ctrl E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_time_sync E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/managed_components/espressif__rmaker_work_queue C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esptool_py C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/fatfs C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/freertos C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/hal C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/heap C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/http_parser C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/idf_test C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/ieee802154 C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/json E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/components/light_driver C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/log C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/lwip E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/main C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/mbedtls C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/mqtt C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/newlib C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/nvs_flash C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/nvs_sec_provider C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/openthread C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/protobuf-c C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/protocomm C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/pthread C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv E:/THANHTRA/KI_9/PBL5/esp-rainmaker/examples/common/rmaker_app_reset C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/rt C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/sdmmc C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/soc C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/spi_flash C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/spiffs C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/tcp_transport C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/ulp C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/unity C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/usb C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/vfs C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/wear_levelling C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/wifi_provisioning C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/wpa_supplicant
+-- Configuring done (19.7s)
+-- Generating done (4.1s)
+-- Build files have been written to: E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build
+[1/12] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\5_rainmaker\build\bootloader\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/bootloader/bootloader.bin"
+Bootloader binary size 0x5210 bytes. 0x2df0 bytes (36%) free.
+[2/12] No install step for 'bootloader'
+[3/12] Building C object esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj
+[4/12] Completed 'bootloader'
+[5/12] Linking C static library esp-idf\esp_app_format\libesp_app_format.a
+[6/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_main.c.obj
+[7/12] Linking C static library esp-idf\main\libmain.a
+[8/12] Generating esp-idf/esp_system/ld/sections.ld
+[9/12] Linking CXX executable 5_rainmaker.elf
+[10/12] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c3 image...
+Merged 1 ELF section
+Successfully created esp32c3 image.
+Generated E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/5_rainmaker.bin
+[11/12] C:\WINDOWS\system32\cmd.exe /C "cd /D E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\5_rainmaker\build\esp-idf\esptool_py && C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Users/ADMIN/esp/v5.5.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/partition_table/partition-table.bin E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/5_rainmaker/build/5_rainmaker.bin"
+5_rainmaker.bin binary size 0x1a09f0 bytes. Smallest app partition is 0x1c0000 bytes. 0x1f610 bytes (7%) free.

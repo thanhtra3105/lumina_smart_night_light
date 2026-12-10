@@ -1,0 +1,679 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\7_insights.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3008
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Nov 13 2026 23:27:37[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (31) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (66) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (79) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 001c0000[0m
+[0;32mI (92) boot:  5 ota_1            OTA app          00 11 001e0000 001c0000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 003a0000 00006000[0m
+[0;32mI (105) boot:  7 coredump         Unknown data     01 03 003b0000 00010000[0m
+[0;32mI (111) boot: End of partition table[0m
+[0;32mI (115) esp_image: segment 0: paddr=00020020 vaddr=3c140020 size=5bfe0h (376800) map[0m
+[0;32mI (122) esp_image: segment 1: paddr=0007c008 vaddr=3fc9f000 size=0386ch ( 14444) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0007f87c vaddr=40380000 size=0079ch (  1948) load[0m
+[0;32mI (137) esp_image: segment 3: paddr=00080020 vaddr=42000020 size=135e24h (1269284) map[0m
+[0;32mI (145) esp_image: segment 4: paddr=001b5e4c vaddr=4038079c size=1e818h (124952) load[0m
+[0;32mI (161) esp_image: segment 5: paddr=001d466c vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (161) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (181) cpu_start: Unicore app[0m
+[0;32mI (190) cpu_start: Pro cpu start user code[0m
+[0;32mI (190) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (190) app_init: Application information:[0m
+[0;32mI (190) app_init: Project name:     7_insights[0m
+[0;32mI (194) app_init: App version:      2.0[0m
+[0;32mI (198) app_init: Compile time:     Nov 14 2026 08:13:05[0m
+[0;32mI (203) app_init: ELF file SHA256:  382b580cd...[0m
+[0;32mI (207) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (211) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (215) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (219) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (223) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (229) heap_init: At 3FCAA180 len 00015E80 (87 KiB): RAM[0m
+[0;32mI (234) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (240) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (246) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (253) spi_flash: detected chip: generic[0m
+[0;32mI (255) spi_flash: flash io: dio[0m
+[0;32mI (259) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (265) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (271) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (276) esp_core_dump_flash: Found partition 'coredump' @ 3b0000 65536 bytes[0m
+[0;32mI (294) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (302) coexist: coexist rom version 9387209[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+[0;32mI (302) rainmaker_insight: Starting ESP Insights Light Example[0m
+[0;32mI (302) rainmaker_insight: NVS Flash initialization[0m
+[0;32mI (312) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (312) rainmaker_insight: Application driver initialization[0m
+[0;32mI (322) led_strips: LED Indicator Version: 2.1.2[0m
+[0;32mI (322) led_strips: blink_lists is null, use default blink list[0m
+[0;32mI (332) led_strips: Indicator create successfully. type:LED Strips mode, hardware_data:0x3fcaf094, blink_lists:default[0m
+[0;32mI (342) app-pm: APB lock acquired (Power ON -> Hold 80MHz)[0m
+[0;33mW (342) esp_insights: Wi-Fi not in connected state[0m
+[0;32mI (352) button: IoT Button Version: 4.2.3[0m
+[0;32mI (362) pp: pp rom version: 9387209[0m
+[0;32mI (362) net80211: net80211 rom version: 9387209[0m
+[0;32mI (372) wifi:wifi driver task: 3fcb4498, prio:23, stack:6656, core=0[0m
+[0;32mI (382) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (382) wifi:wifi certification version: v7.0[0m
+[0;32mI (382) wifi:config NVS flash: enabled[0m
+[0;32mI (382) wifi:config nano formatting: disabled[0m
+[0;32mI (382) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (392) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (392) wifi:Init management short buffer num: 32[0m
+[0;32mI (392) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (402) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (402) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (412) wifi:Init static rx buffer num: 10[0m
+[0;32mI (412) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (422) wifi_init: rx ba win: 6[0m
+[0;32mI (422) wifi_init: accept mbox: 6[0m
+[0;32mI (422) wifi_init: tcpip mbox: 32[0m
+[0;32mI (422) wifi_init: udp mbox: 6[0m
+[0;32mI (432) wifi_init: tcp mbox: 6[0m
+[0;32mI (432) wifi_init: tcp tx win: 5760[0m
+[0;32mI (432) wifi_init: tcp rx win: 5760[0m
+[0;32mI (442) wifi_init: tcp mss: 1440[0m
+[0;32mI (442) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (442) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (462) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (462) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|84F703097730[0m
+[0;32mI (462) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (462) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;32mI (472) esp_rmaker_mqtt_budget: MQTT Budgeting initialised. Default: 100, Max: 1024, Revive count: 1, Revive period: 5[0m
+[0;32mI (482) esp_rmaker_node: Node ID ----- 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (482) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (492) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (492) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (502) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (502) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (512) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (532) heap_metrics: free:0x1fbac lfb:0x1c000 min_free_ever:0x1fba8[0m
+[0;32mI (532) esp_insights: =========================================[0m
+[0;32mI (532) esp_insights: Insights enabled for Node ID 9My6trYBxW9FJAGKZxa8by[0m
+[0;32mI (542) esp_insights: =========================================[0m
+[1;31mE (542) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (552) app_insights: Failed to enabled insights command response[0m
+[0;32mI (562) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (562) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (572) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (582) network_prov_scheme_ble: BT memory released[0m
+[0;32mI (582) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (592) network_prov_scheme_ble: BTDM memory released[0m
+[0;32mI (592) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (642) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (642) wifi:enable tsf[0m
+[0;32mI (3062) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3062) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4182) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4222) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (4262) wifi:connected with pi2, aid = 7, channel 1, BW20, bssid = c2:94:0a:17:7a:c4[0m
+[0;32mI (4262) wifi:security: WPA3-SAE, phy: bgn, rssi: -38[0m
+[0;32mI (4262) wifi:pm start, type: 1[0m
+
+[0;32mI (4262) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (4272) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (4332) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (4332) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (5382) app_wifi: Connected with IP Address:10.122.53.46[0m
+[0;32mI (5382) esp_netif_handlers: sta ip: 10.122.53.46, mask: 255.255.255.0, gw: 10.122.53.63[0m
+[0;32mI (5382) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (5382) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (5392) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (5402) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (5402) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (5412) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (5422) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (5432) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (5432) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (5442) esp_insights: Insights metadata changed[0m
+[0;32mI (5442) esp_insights: Insights meta data length 1765[0m
+
+{
+  "diagmeta" : {
+    "ver" : "1.0",
+    "ts" : 5258394,
+    "sha256" : "382b580cd831eacc",
+    "data" : {
+      "metrics" : {
+        "alloc_fail" : {
+          "tag" : "heap",
+          "label" : "Malloc fail",
+          "path" : "heap",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "free" : {
+          "tag" : "heap",
+          "label" : "Free heap",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "lfb" : {
+          "tag" : "heap",
+          "label" : "Largest free block",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "min_free_ever" : {
+          "tag" : "heap",
+          "label" : "Minimum free size",
+          "path" : "heap.internal",
+          "data_type" : 2,
+          "unit" : "bytes"
+        },
+        "rssi" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "min_rssi_ever" : {
+          "tag" : "wifi",
+          "label" : "Minimum ever Wi-Fi RSSI",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1,
+          "unit" : "dB"
+        },
+        "conn_status" : {
+          "tag" : "wifi",
+          "label" : "Wi-Fi connect status",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 0
+        }
+      },
+      "params" : {
+        "ssid" : {
+          "tag" : "wifi",
+          "label" : "SSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 4
+        },
+        "bssid" : {
+          "tag" : "wifi",
+          "label" : "BSSID",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 6
+        },
+        "channel" : {
+          "tag" : "wifi",
+          "label" : "Channel",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "auth" : {
+          "tag" : "wifi",
+          "label" : "Auth Mode",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 2
+        },
+        "disconn_cnt" : {
+          "tag" : "wifi",
+          "label" : "Disconnect count since last reboot",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "reason" : {
+          "tag" : "wifi",
+          "label" : "Last Wi-Fi disconnect reason",
+          "path" : "Wi-Fi.Station",
+          "data_type" : 1
+        },
+        "ipv4" : {
+          "tag" : "ip",
+          "label" : "IPv4",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "netmask" : {
+          "tag" : "ip",
+          "label" : "Netmask",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "gw" : {
+          "tag" : "ip",
+          "label" : "Gateway",
+          "path" : "IP.Station",
+          "data_type" : 5
+        },
+        "log_wr_fail" : {
+          "tag" : "diag",
+          "label" : "Log write fail count",
+          "path" : "Diagnostics.Log",
+          "data_type" : 2
+        },
+        "light_power" : {
+          "tag" : "light",
+          "label" : "Light Power",
+          "path" : "Light.Device",
+          "data_type" : 4
+        },
+        "brightness" : {
+          "tag" : "light",
+          "label" : "Brightness",
+          "path" : "Light.Device",
+          "data_type" : 2
+        },
+        "pm_mode" : {
+          "tag" : "power",
+          "label" : "Power Mode",
+          "path" : "Power.Management",
+          "data_type" : 4
+        },
+        "apb_lock" : {
+          "tag" : "power",
+          "label" : "APB Lock State",
+          "path" : "Power.Management",
+          "data_type" : 4
+        },
+        "cpu_freq_mhz" : {
+          "tag" : "power",
+          "label" : "CPU Frequency",
+          "path" : "Power.Management",
+          "data_type" : 2,
+          "unit" : "MHz"
+        },
+        "apb_freq_mhz" : {
+          "tag" : "power",
+          "label" : "APB Frequency",
+          "path" : "Power.Management",
+          "data_type" : 2,
+          "unit" : "MHz"
+        }
+      }
+    }
+  }
+}
+
+[0;33mW (5812) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5822) esp_insights: meta message send failed[0m
+[0;32mI (5832) esp_insights: Sending boottime data of length: 145[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 5645720,
+    "sha256" : "382b580cd831eacc",
+    "gen_id" : 214,
+    "boot_cnt" : 44,
+    "data" : {
+      "boot" : {
+        "ts" : 115860,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;33mW (5862) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5882) esp_insights: boottime_data message send failed[0m
+[0;32mI (5882) esp_insights: Sending data of length: 490[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 5700268,
+    "sha256" : "382b580cd831eacc",
+    "gen_id" : 214,
+    "boot_cnt" : 44,
+    "data" : {
+      "metrics" : [
+        {
+          "n" : "free",
+          "v" : 129964,
+          "t" : 344412
+        },
+        {
+          "n" : "lfb",
+          "v" : 114688,
+          "t" : 344518
+        },
+        {
+          "n" : "min_free_ever",
+          "v" : 129960,
+          "t" : 344559
+        },
+        {
+          "n" : "conn_status",
+          "v" : false,
+          "t" : 345752
+        },
+        {
+          "n" : "conn_status",
+          "v" : true,
+          "t" : 4098109
+        }
+      ],
+      "params" : [
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 346288
+        },
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 4098263
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 4098344
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 4098385
+        },
+        {
+          "n" : "auth",
+          "v" : 6,
+          "t" : 4098429
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 5195836
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 5195969
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 5196010
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "382b580cd831eacc",
+        "gen_id" : 214,
+        "boot_cnt" : 44
+      }
+    }
+  }
+}
+
+[0;33mW (6042) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/9My6trYBxW9FJAGKZxa8by/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (6052) esp_insights: insights_data message send failed[0m
+[0;32mI (6292) wifi:<ba-add>idx:0 (ifx:0, c2:94:0a:17:7a:c4), tid:0, ssn:3, winSize:64[0m
+[0;32mI (7352) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (7352) esp_rmaker_time: The current time is: Sat Nov 14 10:37:27 2026 +0800[CST], DST: No.[0m
+[0;32mI (7432) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (9192) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (9192) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (9202) esp_rmaker_node_config: Generated Node config of length 1529[0m
+[0;32mI (9212) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (9212) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (9212) esp_rmaker_param: Reporting params (init): {"Light":{"Name":"Light","Power":true,"Brightness":25,"Hue":180,"Saturation":100},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]}}[0m
+[0;32mI (9232) esp_rmaker_ota_using_topics: Subscribing to: node/9My6trYBxW9FJAGKZxa8by/otaurl[0m
+[0;32mI (10062) esp_insights: Sending data to cloud[0m
+[0;32mI (10062) esp_insights: Sending boottime data of length: 153[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794623850592085,
+    "sha256" : "382b580cd831eacc",
+    "gen_id" : 214,
+    "boot_cnt" : 44,
+    "data" : {
+      "boot" : {
+        "ts" : 1794623840832221,
+        "chip" : 5,
+        "chip_rev" : 3,
+        "reason" : 1,
+        "proj" : "7_insights",
+        "app_ver" : "2.0"
+      }
+    }
+  }
+}
+
+[0;32mI (10092) esp_insights: Sending data of length: 613[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794623850625239,
+    "sha256" : "382b580cd831eacc",
+    "gen_id" : 214,
+    "boot_cnt" : 44,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "ssid",
+          "v" : "pi2",
+          "t" : 1794623850589359
+        },
+        {
+          "n" : "bssid",
+          "v" : C2 94 0A 17 7A C4 ,
+          "t" : 1794623850589483
+        },
+        {
+          "n" : "channel",
+          "v" : 1,
+          "t" : 1794623850589530
+        },
+        {
+          "n" : "auth",
+          "v" : 7,
+          "t" : 1794623850589578
+        },
+        {
+          "n" : "ipv4",
+          "v" : 0A 7A 35 2E ,
+          "t" : 1794623850589809
+        },
+        {
+          "n" : "netmask",
+          "v" : FF FF FF 00 ,
+          "t" : 1794623850589863
+        },
+        {
+          "n" : "gw",
+          "v" : 0A 7A 35 3F ,
+          "t" : 1794623850589914
+        },
+        {
+          "n" : "disconn_cnt",
+          "v" : 0,
+          "t" : 1794623850589962
+        },
+        {
+          "n" : "light_power",
+          "v" : "ON",
+          "t" : 1794623850590018
+        },
+        {
+          "n" : "brightness",
+          "v" : 25,
+          "t" : 1794623850590066
+        },
+        {
+          "n" : "pm_mode",
+          "v" : "ACTIVE (Max 80MHz)",
+          "t" : 1794623850590123
+        },
+        {
+          "n" : "apb_lock",
+          "v" : "LOCKED (Hold 80MHz)",
+          "t" : 1794623850590170
+        },
+        {
+          "n" : "cpu_freq_mhz",
+          "v" : 80,
+          "t" : 1794623850590218
+        },
+        {
+          "n" : "apb_freq_mhz",
+          "v" : 80,
+          "t" : 1794623850590261
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "382b580cd831eacc",
+        "gen_id" : 214,
+        "boot_cnt" : 44
+      }
+    }
+  }
+}
+
+[1;31mE (10272) test: boot error test[0m
+[0;33mW (10272) test: boot warn test[0m
+[0;32mI (10272) esp_insights: Sending data to cloud[0m
+[0;32mI (10282) rainmaker_insight: [00] Hello world![0m
+[0;32mI (10282) esp_insights: Sending data to cloud[0m
+Time since bootup: 10041648 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2987            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             2989            1  %
+wifi            APB_FREQ_MAX    0      0         37             5902922         59 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4770            1  %
+l_apb           APB_FREQ_MAX    0      1         1              9947112         100%
+rtos0           CPU_FREQ_MAX    0      1         2214           3871521         39 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        6126162     60%
+CPU_MAX   80 M        3929119     38%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (10592) esp_insights: Boot message send success, msg_id:35644.[0m
+[0;32mI (10892) esp_insights: Data message send success, msg_id:19409.[0m
+[0;32mI (14242) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (15372) rainmaker_insight: [01] Hello world![0m
+[0;32mI (15372) esp_insights: Sending data to cloud[0m
+[0;32mI (15372) esp_insights: Sending data of length: 488[0m
+
+{
+  "diag" : {
+    "ver" : "1.0",
+    "ts" : 1794623855901933,
+    "sha256" : "382b580cd831eacc",
+    "gen_id" : 214,
+    "boot_cnt" : 44,
+    "data" : {
+      "metrics" : [
+      ],
+      "params" : [
+        {
+          "n" : "pm_mode",
+          "v" : "ACTIVE (Max 80MHz)",
+          "t" : 1794623850814564
+        },
+        {
+          "n" : "apb_lock",
+          "v" : "LOCKED (Hold 80MHz)",
+          "t" : 1794623850814697
+        },
+        {
+          "n" : "cpu_freq_mhz",
+          "v" : 80,
+          "t" : 1794623850814748
+        },
+        {
+          "n" : "apb_freq_mhz",
+          "v" : 80,
+          "t" : 1794623850814791
+        },
+        {
+          "n" : "pm_mode",
+          "v" : "ACTIVE (Max 80MHz)",
+          "t" : 1794623855899132
+        },
+        {
+          "n" : "apb_lock",
+          "v" : "LOCKED (Hold 80MHz)",
+          "t" : 1794623855899265
+        },
+        {
+          "n" : "cpu_freq_mhz",
+          "v" : 80,
+          "t" : 1794623855899319
+        },
+        {
+          "n" : "apb_freq_mhz",
+          "v" : 80,
+          "t" : 1794623855899362
+        }
+      ],
+      "meta_nc" : {
+        "maps_to" : [
+          "metrics",
+          "params"
+        ],
+        "sha256" : "382b580cd831eacc",
+        "gen_id" : 214,
+        "boot_cnt" : 44
+      }
+    }
+  }
+}
+
+Time since bootup: 15247900 us
+Lock stats:
+Name            Type            Arg    Active    Total_count    Time(us)        Time(%) 
+mpi_cpu         CPU_FREQ_MAX    0      0         12             2987            1  %
+mpi_sleep       NO_LIGHT_SLEEP  0      0         12             2989            1  %
+wifi            APB_FREQ_MAX    0      1         64             6619440         44 %
+rmt_0_0         APB_FREQ_MAX    0      0         8              4770            1  %
+l_apb           APB_FREQ_MAX    0      1         1              15153364        100%
+rtos0           CPU_FREQ_MAX    0      1         3677           4497388         30 %
+
+Mode stats:
+Mode      CPU_freq    Time(us)    Time(%)   
+SLEEP     10 M        0           0 %
+APB_MIN   10 M        0           0 %
+APB_MAX   80 M        10706547    69%
+CPU_MAX   80 M        4550799     29%
+
+Sleep stats:
+light_sleep_counts:0  light_sleep_reject_counts:0
+[0;32mI (15912) esp_insights: Data message send success, msg_id:35892.[0m

@@ -1,0 +1,325 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com8 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\2_light_drivers.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\2_light_drivers\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com8'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 12 2026 08:26:44[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (65) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (78) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 00190000[0m
+[0;32mI (91) boot:  5 ota_1            OTA app          00 11 001b0000 00190000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 00340000 00006000[0m
+[0;32mI (104) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c030020 size=0bcf0h ( 48368) map[0m
+[0;32mI (123) esp_image: segment 1: paddr=0002bd18 vaddr=3fc8d800 size=01538h (  5432) load[0m
+[0;32mI (124) esp_image: segment 2: paddr=0002d258 vaddr=40380000 size=02dc0h ( 11712) load[0m
+[0;32mI (132) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=23b18h (146200) map[0m
+[0;32mI (161) esp_image: segment 4: paddr=00053b40 vaddr=40382dc0 size=0a8bch ( 43196) load[0m
+[0;32mI (169) esp_image: segment 5: paddr=0005e404 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (173) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (173) boot: Disabling RNG early entropy source...[0m
+[0;32mI (186) cpu_start: Unicore app[0m
+[0;32mI (195) cpu_start: Pro cpu start user code[0m
+[0;32mI (195) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (195) app_init: Application information:[0m
+[0;32mI (195) app_init: Project name:     2_light_drivers[0m
+[0;32mI (200) app_init: App version:      1[0m
+[0;32mI (203) app_init: Compile time:     Sep 12 2026 08:21:33[0m
+[0;32mI (208) app_init: ELF file SHA256:  238ab660c...[0m
+[0;32mI (212) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (216) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (220) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (224) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (228) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (234) heap_init: At 3FC8FEB0 len 00030150 (192 KiB): RAM[0m
+[0;32mI (239) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (245) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (251) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (257) spi_flash: detected chip: generic[0m
+[0;32mI (260) spi_flash: flash io: dio[0m
+[0;32mI (264) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (270) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (276) main_task: Started on CPU0[0m
+[0;32mI (306) main_task: Calling app_main()[0m
+[1;31mE (306) light_drivers: app_main[0m
+[0;32mI (306) light_drivers: NVS Flash initialization[0m
+[0;32mI (306) light_drivers: Application driver initialization[0m
+[0;32mI (326) light_drivers: [00] Hello world![0m
+[0;32mI (5326) light_drivers: [01] Hello world![0m
+[0;32mI (10326) light_drivers: [02] Hello world![0m
+[0;32mI (15326) light_drivers: [03] Hello world![0m
+[0;32mI (20326) light_drivers: [04] Hello world![0m
+[0;32mI (25326) light_drivers: [05] Hello world![0m
+[0;32mI (30326) light_drivers: [06] Hello world![0m
+[0;32mI (35326) light_drivers: [07] Hello world![0m
+[0;32mI (40326) light_drivers: [08] Hello world![0m
+[0;32mI (45326) light_drivers: [09] Hello world![0m
+[0;32mI (50326) light_drivers: [10] Hello world![0m
+[0;32mI (55326) light_drivers: [11] Hello world![0m
+[0;32mI (60326) light_drivers: [12] Hello world![0m
+[0;32mI (65326) light_drivers: [13] Hello world![0m
+[0;32mI (70326) light_drivers: [14] Hello world![0m
+[0;32mI (75326) light_drivers: [15] Hello world![0m
+[0;32mI (80326) light_drivers: [16] Hello world![0m
+[0;32mI (85326) light_drivers: [17] Hello world![0m
+[0;32mI (90326) light_drivers: [18] Hello world![0m
+[0;32mI (95326) light_drivers: [19] Hello world![0m
+[0;32mI (100326) light_drivers: [20] Hello world![0m
+[0;32mI (105326) light_drivers: [21] Hello world![0m
+[0;32mI (110326) light_drivers: [22] Hello world![0m
+[0;32mI (115326) light_drivers: [23] Hello world![0m
+[0;32mI (120326) light_drivers: [24] Hello world![0m
+[0;32mI (125326) light_drivers: [25] Hello world![0m
+[0;32mI (130326) light_drivers: [26] Hello world![0m
+[0;32mI (135326) light_drivers: [27] Hello world![0m
+[0;32mI (140326) light_drivers: [28] Hello world![0m
+[0;32mI (145326) light_drivers: [29] Hello world![0m
+[0;32mI (150326) light_drivers: [30] Hello world![0m
+[0;32mI (155326) light_drivers: [31] Hello world![0m
+[0;32mI (160326) light_drivers: [32] Hello world![0m
+[0;32mI (165326) light_drivers: [33] Hello world![0m
+[0;32mI (170326) light_drivers: [34] Hello world![0m
+[0;32mI (175326) light_drivers: [35] Hello world![0m
+[0;32mI (180326) light_drivers: [36] Hello world![0m
+[0;32mI (185326) light_drivers: [37] Hello world![0m
+[0;32mI (190326) light_drivers: [38] Hello world![0m
+[0;32mI (195326) light_drivers: [39] Hello world![0m
+[0;32mI (200326) light_drivers: [40] Hello world![0m
+[0;32mI (205326) light_drivers: [41] Hello world![0m
+[0;32mI (210326) light_drivers: [42] Hello world![0m
+[0;32mI (215326) light_drivers: [43] Hello world![0m
+[0;32mI (220326) light_drivers: [44] Hello world![0m
+[0;32mI (225326) light_drivers: [45] Hello world![0m
+[0;32mI (230326) light_drivers: [46] Hello world![0m
+[0;32mI (235326) light_drivers: [47] Hello world![0m
+[0;32mI (240326) light_drivers: [48] Hello world![0m
+[0;32mI (245326) light_drivers: [49] Hello world![0m
+[0;32mI (250326) light_drivers: [50] Hello world![0m
+[0;32mI (255326) light_drivers: [51] Hello world![0m
+[0;32mI (260326) light_drivers: [52] Hello world![0m
+[0;32mI (264636) app_driver: Light OFF[0m
+[0;32mI (265186) app_driver: Light ON[0m
+[0;32mI (265326) light_drivers: [53] Hello world![0m
+[0;32mI (266126) app_driver: Light OFF[0m
+[0;32mI (267216) app_driver: Light ON[0m
+[0;32mI (268126) app_driver: Light OFF[0m
+[0;32mI (269016) app_driver: Light ON[0m
+[0;32mI (270326) light_drivers: [54] Hello world![0m
+[0;32mI (275326) light_drivers: [55] Hello world![0m
+[0;32mI (280326) light_drivers: [56] Hello world![0m
+[0;32mI (285326) light_drivers: [57] Hello world![0m
+[0;32mI (290326) light_drivers: [58] Hello world![0m
+[0;32mI (295326) light_drivers: [59] Hello world![0m
+[0;32mI (300326) light_drivers: [60] Hello world![0m
+[0;32mI (305326) light_drivers: [61] Hello world![0m
+[0;32mI (310326) light_drivers: [62] Hello world![0m
+[0;32mI (315326) light_drivers: [63] Hello world![0m
+[0;32mI (320326) light_drivers: [64] Hello world![0m
+[0;32mI (325326) light_drivers: [65] Hello world![0m
+[0;32mI (330326) light_drivers: [66] Hello world![0m
+[0;32mI (335326) light_drivers: [67] Hello world![0m
+[0;32mI (340326) light_drivers: [68] Hello world![0m
+[0;32mI (345326) light_drivers: [69] Hello world![0m
+[0;32mI (350326) light_drivers: [70] Hello world![0m
+[0;32mI (355326) light_drivers: [71] Hello world![0m
+[0;32mI (360326) light_drivers: [72] Hello world![0m
+[0;32mI (365326) light_drivers: [73] Hello world![0m
+[0;32mI (370326) light_drivers: [74] Hello world![0m
+[0;32mI (375326) light_drivers: [75] Hello world![0m
+[0;32mI (380326) light_drivers: [76] Hello world![0m
+[0;32mI (385326) light_drivers: [77] Hello world![0m
+[0;32mI (390326) light_drivers: [78] Hello world![0m
+[0;32mI (395326) light_drivers: [79] Hello world![0m
+[0;32mI (400326) light_drivers: [80] Hello world![0m
+[0;32mI (405326) light_drivers: [81] Hello world![0m
+[0;32mI (410326) light_drivers: [82] Hello world![0m
+[0;32mI (415326) light_drivers: [83] Hello world![0m
+[0;32mI (420326) light_drivers: [84] Hello world![0m
+[0;32mI (425326) light_drivers: [85] Hello world![0m
+[0;32mI (430326) light_drivers: [86] Hello world![0m
+[0;32mI (435326) light_drivers: [87] Hello world![0m
+[0;32mI (440326) light_drivers: [88] Hello world![0m
+[0;32mI (445326) light_drivers: [89] Hello world![0m
+[0;32mI (450326) light_drivers: [90] Hello world![0m
+[0;32mI (455326) light_drivers: [91] Hello world![0m
+[0;32mI (460326) light_drivers: [92] Hello world![0m
+[0;32mI (465326) light_drivers: [93] Hello world![0m
+[0;32mI (470326) light_drivers: [94] Hello world![0m
+[0;32mI (475326) light_drivers: [95] Hello world![0m
+[0;32mI (480326) light_drivers: [96] Hello world![0m
+[0;32mI (485326) light_drivers: [97] Hello world![0m
+[0;32mI (490326) light_drivers: [98] Hello world![0m
+[0;32mI (495326) light_drivers: [99] Hello world![0m
+[0;32mI (500326) light_drivers: [100] Hello world![0m
+[0;32mI (505326) light_drivers: [101] Hello world![0m
+[0;32mI (510326) light_drivers: [102] Hello world![0m
+[0;32mI (515326) light_drivers: [103] Hello world![0m
+[0;32mI (520326) light_drivers: [104] Hello world![0m
+[0;32mI (525326) light_drivers: [105] Hello world![0m
+[0;32mI (530326) light_drivers: [106] Hello world![0m
+[0;32mI (535326) light_drivers: [107] Hello world![0m
+[0;32mI (540326) light_drivers: [108] Hello world![0m
+[0;32mI (545326) light_drivers: [109] Hello world![0m
+[0;32mI (550326) light_drivers: [110] Hello world![0m
+[0;32mI (555326) light_drivers: [111] Hello world![0m
+[0;32mI (560326) light_drivers: [112] Hello world![0m
+[0;32mI (565326) light_drivers: [113] Hello world![0m
+[0;32mI (570326) light_drivers: [114] Hello world![0m
+[0;32mI (575326) light_drivers: [115] Hello world![0m
+[0;32mI (580326) light_drivers: [116] Hello world![0m
+[0;32mI (585326) light_drivers: [117] Hello world![0m
+[0;32mI (590326) light_drivers: [118] Hello world![0m
+[0;32mI (595326) light_drivers: [119] Hello world![0m
+[0;32mI (600326) light_drivers: [120] Hello world![0m
+[0;32mI (605326) light_drivers: [121] Hello world![0m
+[0;32mI (610326) light_drivers: [122] Hello world![0m
+[0;32mI (615326) light_drivers: [123] Hello world![0m
+[0;32mI (620326) light_drivers: [124] Hello world![0m
+[0;32mI (625326) light_drivers: [125] Hello world![0m
+[0;32mI (630326) light_drivers: [126] Hello world![0m
+[0;32mI (635326) light_drivers: [127] Hello world![0m
+[0;32mI (640326) light_drivers: [128] Hello world![0m
+[0;32mI (645326) light_drivers: [129] Hello world![0m
+[0;32mI (650326) light_drivers: [130] Hello world![0m
+[0;32mI (655326) light_drivers: [131] Hello world![0m
+[0;32mI (660326) light_drivers: [132] Hello world![0m
+[0;32mI (665326) light_drivers: [133] Hello world![0m
+[0;32mI (670326) light_drivers: [134] Hello world![0m
+[0;32mI (675326) light_drivers: [135] Hello world![0m
+[0;32mI (680326) light_drivers: [136] Hello world![0m
+[0;32mI (685326) light_drivers: [137] Hello world![0m
+[0;32mI (690326) light_drivers: [138] Hello world![0m
+[0;32mI (695326) light_drivers: [139] Hello world![0m
+[0;32mI (700326) light_drivers: [140] Hello world![0m
+[0;32mI (705326) light_drivers: [141] Hello world![0m
+[0;32mI (710326) light_drivers: [142] Hello world![0m
+[0;32mI (715326) light_drivers: [143] Hello world![0m
+[0;32mI (720326) light_drivers: [144] Hello world![0m
+[0;32mI (725326) light_drivers: [145] Hello world![0m
+[0;32mI (730326) light_drivers: [146] Hello world![0m
+[0;32mI (735326) light_drivers: [147] Hello world![0m
+[0;32mI (740326) light_drivers: [148] Hello world![0m
+[0;32mI (745326) light_drivers: [149] Hello world![0m
+[0;32mI (750326) light_drivers: [150] Hello world![0m
+[0;32mI (755326) light_drivers: [151] Hello world![0m
+[0;32mI (760326) light_drivers: [152] Hello world![0m
+[0;32mI (765326) light_drivers: [153] Hello world![0m
+[0;32mI (770326) light_drivers: [154] Hello world![0m
+[0;32mI (775326) light_drivers: [155] Hello world![0m
+[0;32mI (780326) light_drivers: [156] Hello world![0m
+[0;32mI (785326) light_drivers: [157] Hello world![0m
+[0;32mI (790326) light_drivers: [158] Hello world![0m
+[0;32mI (795326) light_drivers: [159] Hello world![0m
+[0;32mI (800326) light_drivers: [160] Hello world![0m
+[0;32mI (805326) light_drivers: [161] Hello world![0m
+[0;32mI (810326) light_drivers: [162] Hello world![0m
+[0;32mI (815326) light_drivers: [163] Hello world![0m
+[0;32mI (820326) light_drivers: [164] Hello world![0m
+[0;32mI (825326) light_drivers: [165] Hello world![0m
+[0;32mI (830326) light_drivers: [166] Hello world![0m
+[0;32mI (835326) light_drivers: [167] Hello world![0m
+[0;32mI (840326) light_drivers: [168] Hello world![0m
+[0;32mI (845326) light_drivers: [169] Hello world![0m
+[0;32mI (850326) light_drivers: [170] Hello world![0m
+[0;32mI (855326) light_drivers: [171] Hello world![0m
+[0;32mI (860326) light_drivers: [172] Hello world![0m
+[0;32mI (865326) light_drivers: [173] Hello world![0m
+[0;32mI (870326) light_drivers: [174] Hello world![0m
+[0;32mI (875326) light_drivers: [175] Hello world![0m
+[0;32mI (880326) light_drivers: [176] Hello world![0m
+[0;32mI (885326) light_drivers: [177] Hello world![0m
+[0;32mI (890326) light_drivers: [178] Hello world![0m
+[0;32mI (895326) light_drivers: [179] Hello world![0m
+[0;32mI (900326) light_drivers: [180] Hello world![0m
+[0;32mI (905326) light_drivers: [181] Hello world![0m
+[0;32mI (910326) light_drivers: [182] Hello world![0m
+[0;32mI (915326) light_drivers: [183] Hello world![0m
+[0;32mI (920326) light_drivers: [184] Hello world![0m
+[0;32mI (925326) light_drivers: [185] Hello world![0m
+[0;32mI (930326) light_drivers: [186] Hello world![0m
+[0;32mI (935326) light_drivers: [187] Hello world![0m
+[0;32mI (940326) light_drivers: [188] Hello world![0m
+[0;32mI (945326) light_drivers: [189] Hello world![0m
+[0;32mI (950326) light_drivers: [190] Hello world![0m
+[0;32mI (955326) light_drivers: [191] Hello world![0m
+[0;32mI (960326) light_drivers: [192] Hello world![0m
+[0;32mI (965326) light_drivers: [193] Hello world![0m
+[0;32mI (970326) light_drivers: [194] Hello world![0m
+[0;32mI (975326) light_drivers: [195] Hello world![0m
+[0;32mI (980326) light_drivers: [196] Hello world![0m
+[0;32mI (985326) light_drivers: [197] Hello world![0m
+[0;32mI (990326) light_drivers: [198] Hello world![0m
+[0;32mI (995326) light_drivers: [199] Hello world![0m
+[0;32mI (1000326) light_drivers: [200] Hello world![0m
+[0;32mI (1005326) light_drivers: [201] Hello world![0m
+[0;32mI (1010326) light_drivers: [202] Hello world![0m
+[0;32mI (1015326) light_drivers: [203] Hello world![0m
+[0;32mI (1020326) light_drivers: [204] Hello world![0m
+[0;32mI (1025326) light_drivers: [205] Hello world![0m
+[0;32mI (1030326) light_drivers: [206] Hello world![0m
+[0;32mI (1035326) light_drivers: [207] Hello world![0m
+[0;32mI (1040326) light_drivers: [208] Hello world![0m
+[0;32mI (1045326) light_drivers: [209] Hello world![0m
+[0;32mI (1050326) light_drivers: [210] Hello world![0m
+[0;32mI (1055326) light_drivers: [211] Hello world![0m
+[0;32mI (1060326) light_drivers: [212] Hello world![0m
+[0;32mI (1065326) light_drivers: [213] Hello world![0m
+[0;32mI (1070326) light_drivers: [214] Hello world![0m
+[0;32mI (1075326) light_drivers: [215] Hello world![0m
+[0;32mI (1080326) light_drivers: [216] Hello world![0m
+[0;32mI (1085326) light_drivers: [217] Hello world![0m
+[0;32mI (1090326) light_drivers: [218] Hello world![0m
+[0;32mI (1095326) light_drivers: [219] Hello world![0m
+[0;32mI (1100326) light_drivers: [220] Hello world![0m
+[0;32mI (1105326) light_drivers: [221] Hello world![0m
+[0;32mI (1110326) light_drivers: [222] Hello world![0m
+[0;32mI (1115326) light_drivers: [223] Hello world![0m
+[0;32mI (1120326) light_drivers: [224] Hello world![0m
+[0;32mI (1125326) light_drivers: [225] Hello world![0m
+[0;32mI (1130326) light_drivers: [226] Hello world![0m
+[0;32mI (1135326) light_drivers: [227] Hello world![0m
+[0;32mI (1140326) light_drivers: [228] Hello world![0m
+[0;32mI (1145326) light_drivers: [229] Hello world![0m
+[0;32mI (1150326) light_drivers: [230] Hello world![0m
+[0;32mI (1155326) light_drivers: [231] Hello world![0m
+[0;32mI (1160326) light_drivers: [232] Hello world![0m
+[0;32mI (1165326) light_drivers: [233] Hello world![0m
+[0;32mI (1170326) light_drivers: [234] Hello world![0m
+[0;32mI (1175326) light_drivers: [235] Hello world![0m
+[0;32mI (1180326) light_drivers: [236] Hello world![0m
+[0;32mI (1185326) light_drivers: [237] Hello world![0m
+[0;32mI (1190326) light_drivers: [238] Hello world![0m
+[0;32mI (1195326) light_drivers: [239] Hello world![0m
+[0;32mI (1200326) light_drivers: [240] Hello world![0m
+[0;32mI (1205326) light_drivers: [241] Hello world![0m
+[0;32mI (1210326) light_drivers: [242] Hello world![0m
+[0;32mI (1215326) light_drivers: [243] Hello world![0m
+[0;32mI (1220326) light_drivers: [244] Hello world![0m
+[0;32mI (1225326) light_drivers: [245] Hello world![0m
+[0;32mI (1230326) light_drivers: [246] Hello world![0m
+[0;32mI (1235326) light_drivers: [247] Hello world![0m
+[0;32mI (1240326) light_drivers: [248] Hello world![0m
+[0;32mI (1245326) light_drivers: [249] Hello world![0m
+[0;32mI (1250326) light_drivers: [250] Hello world![0m
+[0;32mI (1255326) light_drivers: [251] Hello world![0m
+[0;32mI (1260326) light_drivers: [252] Hello world![0m
+[0;32mI (1265326) light_drivers: [253] Hello world![0m
+[0;32mI (1270326) light_drivers: [254] Hello world![0m
+[0;32mI (1275326) light_drivers: [255] Hello world![0m
+[0;32mI (1280326) light_drivers: [256] Hello world![0m

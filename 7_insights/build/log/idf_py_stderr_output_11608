@@ -1,0 +1,75 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\7_insights.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\7_insights\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+[0;33m--- esp-idf-monitor 1.8.0 on com14 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4200d7a7: [0;33mapp_main[0m[0m at [0;32mE:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/7_insights/main/app_main.c[0m[0m:[1;31m233[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4038ed14: [0;33mpanic_abort[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m483[0m
+[0m--- 0x4038ec8c: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m42[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\7_insights.elf', '-ex', 'add-symbol-file E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpibyk071j"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf"\r\nE:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpibyk071j\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x4038ee3e: [0;33mesp_restart_noos[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4200d7a7: [0;33mapp_main[0m[0m at [0;32mE:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/7_insights/main/app_main.c[0m[0m:[1;31m233[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4038ed14: [0;33mpanic_abort[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m483[0m
+[0m--- 0x4038ec8c: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m42[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\7_insights.elf', '-ex', 'add-symbol-file E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmp_t1yxoyr"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf"\r\nE:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmp_t1yxoyr\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x4038ee3e: [0;33mesp_restart_noos[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4200d7a7: [0;33mapp_main[0m[0m at [0;32mE:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/7_insights/main/app_main.c[0m[0m:[1;31m233[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4038ed14: [0;33mpanic_abort[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m483[0m
+[0m--- 0x4038ec8c: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m42[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\7_insights.elf', '-ex', 'add-symbol-file E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmp9pvf0xgk"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf"\r\nE:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmp9pvf0xgk\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x4038ee3e: [0;33mesp_restart_noos[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4200d7a7: [0;33mapp_main[0m[0m at [0;32mE:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/7_insights/main/app_main.c[0m[0m:[1;31m233[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4038ed14: [0;33mpanic_abort[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m483[0m
+[0m--- 0x4038ec8c: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m42[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\7_insights.elf', '-ex', 'add-symbol-file E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpanf68mbx"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf"\r\nE:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpanf68mbx\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x4038ee3e: [0;33mesp_restart_noos[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4200d7a7: [0;33mapp_main[0m[0m at [0;32mE:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/7_insights/main/app_main.c[0m[0m:[1;31m233[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x4038ed14: [0;33mpanic_abort[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m483[0m
+[0m--- 0x4038ec8c: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m42[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\7_insights.elf', '-ex', 'add-symbol-file E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\7_insights\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpdqfh1ume"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf"\r\nE:THANHTRAKI_9PBL5book-esp32c3-iot-projects-maindevice_firmware7_insightsbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ADMIN\\.espressif\\python_env\\idf5.5_py3.11_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ADMIN\\AppData\\Local\\Temp\\tmpdqfh1ume\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x4038ee3e: [0;33mesp_restart_noos[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m

@@ -1,0 +1,171 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\3_wifi_connection.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 18 2026 22:11:27[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (65) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (78) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 00190000[0m
+[0;32mI (91) boot:  5 ota_1            OTA app          00 11 001b0000 00190000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 00340000 00006000[0m
+[0;32mI (104) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c0a0020 size=1b418h (111640) map[0m
+[0;32mI (133) esp_image: segment 1: paddr=0003b440 vaddr=3fc95000 size=02e44h ( 11844) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=0003e28c vaddr=40380000 size=01d8ch (  7564) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=9ac54h (633940) map[0m
+[0;32mI (245) esp_image: segment 4: paddr=000dac7c vaddr=40381d8c size=131d4h ( 78292) load[0m
+[0;32mI (260) esp_image: segment 5: paddr=000ede58 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (267) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (267) boot: Disabling RNG early entropy source...[0m
+[0;32mI (277) cpu_start: Unicore app[0m
+[0;32mI (286) cpu_start: Pro cpu start user code[0m
+[0;32mI (286) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (286) app_init: Application information:[0m
+[0;32mI (286) app_init: Project name:     3_wifi_connection[0m
+[0;32mI (291) app_init: App version:      1[0m
+[0;32mI (294) app_init: Compile time:     Sep 18 2026 22:09:57[0m
+[0;32mI (299) app_init: ELF file SHA256:  f314e0b65...[0m
+[0;32mI (304) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (307) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (311) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (315) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (319) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (325) heap_init: At 3FC9C3B0 len 00023C50 (143 KiB): RAM[0m
+[0;32mI (330) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (336) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (343) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (355) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (398) main_task: Calling app_main()[0m
+[1;31mE (398) wifi connection: app_main[0m
+[0;32mI (398) wifi connection: NVS Flash initialization[0m
+[0;32mI (398) wifi connection: Application driver initialization[0m
+[0;32mI (418) wifi connection: Wi-Fi initialization[0m
+[0;32mI (428) pp: pp rom version: 9387209[0m
+[0;32mI (428) net80211: net80211 rom version: 9387209[0m
+[0;32mI (438) wifi:wifi driver task: 3fca5cf8, prio:23, stack:6656, core=0[0m
+[0;32mI (438) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (438) wifi:wifi certification version: v7.0[0m
+[0;32mI (438) wifi:config NVS flash: enabled[0m
+[0;32mI (438) wifi:config nano formatting: disabled[0m
+[0;32mI (448) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (448) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (458) wifi:Init management short buffer num: 32[0m
+[0;32mI (458) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (458) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (468) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (468) wifi:Init static rx buffer num: 10[0m
+[0;32mI (478) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (478) wifi_init: rx ba win: 6[0m
+[0;32mI (478) wifi_init: accept mbox: 6[0m
+[0;32mI (488) wifi_init: tcpip mbox: 32[0m
+[0;32mI (488) wifi_init: udp mbox: 6[0m
+[0;32mI (488) wifi_init: tcp mbox: 6[0m
+[0;32mI (488) wifi_init: tcp tx win: 5760[0m
+[0;32mI (498) wifi_init: tcp rx win: 5760[0m
+[0;32mI (498) wifi_init: tcp mss: 1440[0m
+[0;32mI (498) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (508) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (508) wifi connection: Wi-Fi Station initialization[0m
+[0;32mI (518) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (558) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (558) wifi:enable tsf[0m
+[0;32mI (558) wifi connection: wifi_station_initialize finished.[0m
+[0;32mI (1888) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1888) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1898) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1918) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1968) wifi:connected with Son Tra, aid = 1, channel 11, BW20, bssid = ea:af:d6:c7:ed:e6[0m
+[0;32mI (1968) wifi:security: WPA2-PSK, phy: bgn, rssi: -44[0m
+[0;32mI (1978) wifi:pm start, type: 1[0m
+
+[0;32mI (1978) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1978) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (2058) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (2058) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (3038) esp_netif_handlers: sta ip: 192.168.157.46, mask: 255.255.255.0, gw: 192.168.157.111[0m
+[0;32mI (3038) wifi connection: got ip:192.168.157.46[0m
+[0;32mI (3038) wifi connection: connected to ap SSID:Son Tra password:L02012001[0m
+[0;32mI (3038) wifi connection: [00] Hello world![0m
+[0;32mI (8048) wifi connection: [01] Hello world![0m
+[0;32mI (13048) wifi connection: [02] Hello world![0m
+[0;32mI (18048) wifi connection: [03] Hello world![0m
+[0;32mI (23048) wifi connection: [04] Hello world![0m
+[0;32mI (28048) wifi connection: [05] Hello world![0m
+[0;32mI (33048) wifi connection: [06] Hello world![0m
+[0;32mI (34418) wifi:<ba-add>idx:0 (ifx:0, ea:af:d6:c7:ed:e6), tid:0, ssn:3, winSize:64[0m
+[0;32mI (38048) wifi connection: [07] Hello world![0m
+[0;32mI (43048) wifi connection: [08] Hello world![0m
+[0;32mI (48048) wifi connection: [09] Hello world![0m
+[0;32mI (53048) wifi connection: [10] Hello world![0m
+[0;32mI (58048) wifi connection: [11] Hello world![0m
+[0;32mI (63048) wifi connection: [12] Hello world![0m
+[0;32mI (68048) wifi connection: [13] Hello world![0m
+[0;32mI (73048) wifi connection: [14] Hello world![0m
+[0;32mI (78048) wifi connection: [15] Hello world![0m
+[0;32mI (83048) wifi connection: [16] Hello world![0m
+[0;32mI (88048) wifi connection: [17] Hello world![0m
+[0;32mI (93048) wifi connection: [18] Hello world![0m
+[0;32mI (98048) wifi connection: [19] Hello world![0m
+[0;32mI (103048) wifi connection: [20] Hello world![0m
+[0;32mI (108048) wifi connection: [21] Hello world![0m
+[0;32mI (113048) wifi connection: [22] Hello world![0m
+[0;32mI (118048) wifi connection: [23] Hello world![0m
+[0;32mI (123048) wifi connection: [24] Hello world![0m
+[0;32mI (128048) wifi connection: [25] Hello world![0m
+[0;32mI (133048) wifi connection: [26] Hello world![0m
+[0;32mI (138048) wifi connection: [27] Hello world![0m
+[0;32mI (143048) wifi connection: [28] Hello world![0m
+[0;32mI (148048) wifi connection: [29] Hello world![0m
+[0;32mI (153048) wifi connection: [30] Hello world![0m
+[0;32mI (158048) wifi connection: [31] Hello world![0m
+[0;32mI (163048) wifi connection: [32] Hello world![0m
+[0;32mI (168048) wifi connection: [33] Hello world![0m
+[0;32mI (173048) wifi connection: [34] Hello world![0m
+[0;32mI (178048) wifi connection: [35] Hello world![0m
+[0;32mI (183048) wifi connection: [36] Hello world![0m
+[0;32mI (188048) wifi connection: [37] Hello world![0m
+[0;32mI (193048) wifi connection: [38] Hello world![0m
+[0;32mI (198048) wifi connection: [39] Hello world![0m
+[0;32mI (203048) wifi connection: [40] Hello world![0m
+[0;32mI (208048) wifi connection: [41] Hello world![0m
+[0;32mI (213048) wifi connection: [42] Hello world![0m
+[0;32mI (218048) wifi connection: [43] Hello world![0m
+[0;32mI (223048) wifi connection: [44] Hello world![0m
+[0;32mI (228048) wifi connection: [45] Hello world![0m
+[0;32mI (233048) wifi connection: [46] Hello world![0m
+[0;32mI (238048) wifi connection: [47] Hello world![0m
+[0;32mI (243048) wifi connection: [48] Hello world![0m
+[0;32mI (248048) wifi connection: [49] Hello world![0m
+[0;32mI (253048) wifi connection: [50] Hello world![0m
+[0;32mI (258048) wifi connection: [51] Hello world![0m
+[0;32mI (263048) wifi connection: [52] Hello world![0m
+[0;32mI (268048) wifi connection: [53] Hello world![0m
+[0;32mI (273048) wifi connection: [54] Hello world![0m
+[0;32mI (278048) wifi connection: [55] Hello world![0m
+[0;32mI (283048) wifi connection: [56] Hello world![0m
+[0;32mI (288048) wifi connection: [57] Hello world![0m
+[0;32mI (293048) wifi connection: [58] Hello world![0m
+[0;32mI (298048) wifi connection: [59] Hello world![0m
+[0;32mI (303048) wifi connection: [60] Hello world![0m
+[0;32mI (308048) wifi connection: [61] Hello world![0m

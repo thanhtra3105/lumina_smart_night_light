@@ -1,0 +1,124 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com14 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\3_wifi_connection.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\3_wifi_connection\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com14'
+�x�xxx�x���xxx����ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Sep 18 2026 22:11:27[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (65) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (72) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (78) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (85) boot:  4 ota_0            OTA app          00 10 00020000 00190000[0m
+[0;32mI (91) boot:  5 ota_1            OTA app          00 11 001b0000 00190000[0m
+[0;32mI (98) boot:  6 fctry            WiFi data        01 02 00340000 00006000[0m
+[0;32mI (104) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c0a0020 size=1b754h (112468) map[0m
+[0;32mI (133) esp_image: segment 1: paddr=0003b77c vaddr=3fc95000 size=02e44h ( 11844) load[0m
+[0;32mI (136) esp_image: segment 2: paddr=0003e5c8 vaddr=40380000 size=01a50h (  6736) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=9b668h (636520) map[0m
+[0;32mI (246) esp_image: segment 4: paddr=000db690 vaddr=40381a50 size=13510h ( 79120) load[0m
+[0;32mI (261) esp_image: segment 5: paddr=000eeba8 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (267) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (267) boot: Disabling RNG early entropy source...[0m
+[0;32mI (278) cpu_start: Unicore app[0m
+[0;32mI (286) cpu_start: Pro cpu start user code[0m
+[0;32mI (287) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (287) app_init: Application information:[0m
+[0;32mI (287) app_init: Project name:     3_wifi_connection[0m
+[0;32mI (291) app_init: App version:      1[0m
+[0;32mI (295) app_init: Compile time:     Sep 18 2026 22:09:57[0m
+[0;32mI (300) app_init: ELF file SHA256:  c2555c582...[0m
+[0;32mI (304) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (308) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (312) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (316) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (320) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (326) heap_init: At 3FC9C3B0 len 00023C50 (143 KiB): RAM[0m
+[0;32mI (331) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (337) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (343) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (349) spi_flash: detected chip: generic[0m
+[0;32mI (352) spi_flash: flash io: dio[0m
+[0;32mI (356) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (361) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (368) main_task: Started on CPU0[0m
+[0;32mI (398) main_task: Calling app_main()[0m
+[1;31mE (398) wifi connection: app_main[0m
+[0;32mI (398) wifi connection: NVS Flash initialization[0m
+[0;32mI (408) wifi connection: Application driver initialization[0m
+[0;32mI (428) wifi connection: Wi-Fi initialization[0m
+[0;32mI (428) pp: pp rom version: 9387209[0m
+[0;32mI (428) net80211: net80211 rom version: 9387209[0m
+[0;32mI (438) wifi:wifi driver task: 3fca5d7c, prio:23, stack:6656, core=0[0m
+[0;32mI (438) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (438) wifi:wifi certification version: v7.0[0m
+[0;32mI (438) wifi:config NVS flash: enabled[0m
+[0;32mI (448) wifi:config nano formatting: disabled[0m
+[0;32mI (448) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (448) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (458) wifi:Init management short buffer num: 32[0m
+[0;32mI (458) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (468) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (468) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (468) wifi:Init static rx buffer num: 10[0m
+[0;32mI (478) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (478) wifi_init: rx ba win: 6[0m
+[0;32mI (488) wifi_init: accept mbox: 6[0m
+[0;32mI (488) wifi_init: tcpip mbox: 32[0m
+[0;32mI (488) wifi_init: udp mbox: 6[0m
+[0;32mI (488) wifi_init: tcp mbox: 6[0m
+[0;32mI (498) wifi_init: tcp tx win: 5760[0m
+[0;32mI (498) wifi_init: tcp rx win: 5760[0m
+[0;32mI (498) wifi_init: tcp mss: 1440[0m
+[0;32mI (508) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (508) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (508) wifi connection: Wi-Fi Station initialization[0m
+[0;32mI (528) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (558) wifi:mode : sta (84:f7:03:09:77:30)[0m
+[0;32mI (558) wifi:enable tsf[0m
+[0;32mI (558) wifi connection: wifi Station_initialize finished.[0m
+[0;32mI (2968) wifi connection: retry to connect to the AP[0m
+[0;32mI (2968) wifi connection: connect to the AP fail[0m
+[0;32mI (5378) wifi connection: retry to connect to the AP[0m
+[0;32mI (5378) wifi connection: connect to the AP fail[0m
+[0;32mI (7788) wifi connection: retry to connect to the AP[0m
+[0;32mI (7788) wifi connection: connect to the AP fail[0m
+[0;32mI (10198) wifi connection: retry to connect to the AP[0m
+[0;32mI (10198) wifi connection: connect to the AP fail[0m
+[0;32mI (12608) wifi connection: retry to connect to the AP[0m
+[0;32mI (12608) wifi connection: connect to the AP fail[0m
+[0;32mI (15018) wifi connection: retry to connect to the AP[0m
+[0;32mI (15018) wifi connection: connect to the AP fail[0m
+[0;32mI (17418) wifi connection: retry to connect to the AP[0m
+[0;32mI (17428) wifi connection: connect to the AP fail[0m
+[0;32mI (19828) wifi connection: retry to connect to the AP[0m
+[0;32mI (19828) wifi connection: connect to the AP fail[0m
+[0;32mI (22238) wifi connection: retry to connect to the AP[0m
+[0;32mI (22238) wifi connection: connect to the AP fail[0m
+[0;32mI (24648) wifi connection: retry to connect to the AP[0m
+[0;32mI (24648) wifi connection: connect to the AP fail[0m
+[0;32mI (27058) wifi connection: connect to the AP fail[0m
+[0;32mI (27058) wifi connection: Failed to connect to SSID:Son Tra, password:L02012001[0m
+[0;32mI (27058) wifi connection: Scan wifi.[0m
+[0;32mI (29558) wifi connection: Wifi scan completed.[0m
+[0;32mI (29558) wifi connection: [00] Hello world![0m
+[0;32mI (34558) wifi connection: [01] Hello world![0m
+[0;32mI (39558) wifi connection: [02] Hello world![0m
+[0;32mI (44558) wifi connection: [03] Hello world![0m
+[0;32mI (49558) wifi connection: [04] Hello world![0m
+[0;32mI (54558) wifi connection: [05] Hello world![0m
+[0;32mI (59558) wifi connection: [06] Hello world![0m
