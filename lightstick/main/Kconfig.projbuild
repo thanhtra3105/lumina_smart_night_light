@@ -1,0 +1,53 @@
+menu "Smart Lightstick Configuration"
+
+    config LIGHTSTICK_LED_GPIO
+        int "WS2812 Data GPIO"
+        default 8
+        range 0 21
+        help
+            GPIO connected to WS2812 data line (GPIO8 on ESP32-C3 DevKitC, or GPIO10 via 74AHCT125 for external strip).
+
+    config LIGHTSTICK_LED_COUNT
+        int "Number of WS2812 LEDs"
+        default 16
+        range 1 60
+        help
+            Number of LEDs in the strip (8-12 recommended for MVP).
+
+    config LIGHTSTICK_MAX_BRIGHTNESS_PCT
+        int "Hardware Max Brightness Cap (%)"
+        default 35
+        range 0 100
+        help
+            Safety cap on LED brightness to limit USB/bench current draw during testing.
+
+    config LIGHTSTICK_BUTTON_GPIO
+        int "Mode / Reset Button GPIO"
+        default 9
+        range 0 21
+        help
+            GPIO9 is the BOOT button on ESP32-C3 DevKitC. Single click cycles mode; long press resets Wi-Fi/Factory.
+
+    config LIGHTSTICK_I2S_BCLK_GPIO
+        int "INMP441 I2S BCLK GPIO"
+        default 4
+        range 0 21
+
+    config LIGHTSTICK_I2S_WS_GPIO
+        int "INMP441 I2S WS/LRCLK GPIO"
+        default 5
+        range 0 21
+
+    config LIGHTSTICK_I2S_DIN_GPIO
+        int "INMP441 I2S DIN (SD) GPIO"
+        default 6
+        range 0 21
+
+    config LIGHTSTICK_PROXIMITY_DEFAULT_RSSI
+        int "Default BLE Proximity RSSI Threshold (dBm)"
+        default -40
+        range -95 -30
+        help
+            Default RSSI enter threshold for BLE Proximity Sync.
+
+endmenu
