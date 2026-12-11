@@ -1,0 +1,10 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+[0;33m--- esp-idf-monitor 1.8.0 on com7 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4038a33c: [0;33mrmt_ll_tx_reset_loop_count[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/hal/esp32c3/include/hal/rmt_ll.h[0m[0m:[1;31m318[0m
+[0m--- (inlined by) [0;33mrmt_tx_do_transaction[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_driver_rmt/src/rmt_tx.c[0m[0m:[1;31m709[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mC:/Users/ADMIN/esp/v5.5.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is 5df20627dd4475e928533031d33783dcb5b1a144052535d7c1e885e710d05ba1[0m
+[0m

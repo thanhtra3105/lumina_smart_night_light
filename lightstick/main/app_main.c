@@ -22,6 +22,7 @@
 #include "insights_adapter.h"
 #include "led_strip_driver.h"
 #include "mode_manager.h"
+#include "mpu6050_shake.h"
 #include "rainmaker_adapter.h"
 #include "settings_store.h"
 
@@ -61,32 +62,39 @@ static void allow_ble_proximity_once(void)
 #define WIFI_RESET_BUTTON_TIMEOUT    3
 #define FACTORY_RESET_BUTTON_TIMEOUT 10
 
-static void btn_single_click_cb(void *arg, void *data)
+static void btn_mode_single_click_cb(void *arg, void *data)
 {
     mode_manager_cycle_mode();
 }
 
-static void btn_double_click_cb(void *arg, void *data)
+static void btn_action_single_click_cb(void *arg, void *data)
 {
-    if (mode_manager_get_mode() == LS_MODE_MANUAL) {
-        ls_manual_effect_t cur = mode_manager_get_manual_effect();
-        ls_manual_effect_t next = (cur == LS_MANUAL_MUSIC) ? LS_MANUAL_STATIC : LS_MANUAL_MUSIC;
-        mode_manager_set_manual_effect(next);
-        ESP_LOGI(TAG, "Manual effect toggled -> %s", next == LS_MANUAL_MUSIC ? "MUSIC" : "STATIC");
-    } else {
-        mode_manager_set_power(!mode_manager_get_power());
-    }
+    mode_manager_on_action_button();
 }
 
-static void init_button(void)
+static void btn_action_double_click_cb(void *arg, void *data)
 {
-    button_handle_t btn = app_reset_button_create(CONFIG_LIGHTSTICK_BUTTON_GPIO, 0);
-    if (btn) {
-        iot_button_register_cb(btn, BUTTON_SINGLE_CLICK, NULL, btn_single_click_cb, NULL);
-        iot_button_register_cb(btn, BUTTON_DOUBLE_CLICK, NULL, btn_double_click_cb, NULL);
-        app_reset_button_register(btn, WIFI_RESET_BUTTON_TIMEOUT, FACTORY_RESET_BUTTON_TIMEOUT);
-        ESP_LOGI(TAG, "Button initialized on GPIO%d (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)",
+    mode_manager_set_power(!mode_manager_get_power());
+}
+
+static void init_buttons(void)
+{
+    /* GPIO9: Mode cycle + Wi-Fi/Factory reset */
+    button_handle_t mode_btn = app_reset_button_create(CONFIG_LIGHTSTICK_BUTTON_GPIO, 0);
+    if (mode_btn) {
+        iot_button_register_cb(mode_btn, BUTTON_SINGLE_CLICK, NULL, btn_mode_single_click_cb, NULL);
+        app_reset_button_register(mode_btn, WIFI_RESET_BUTTON_TIMEOUT, FACTORY_RESET_BUTTON_TIMEOUT);
+        ESP_LOGI(TAG, "Mode button GPIO%d ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)",
                  CONFIG_LIGHTSTICK_BUTTON_GPIO);
+    }
+
+    /* GPIO10: Mode Action button (1x: preset color / action, 2x: Power toggle) */
+    button_handle_t action_btn = app_reset_button_create(CONFIG_LIGHTSTICK_ACTION_BUTTON_GPIO, 0);
+    if (action_btn) {
+        iot_button_register_cb(action_btn, BUTTON_SINGLE_CLICK, NULL, btn_action_single_click_cb, NULL);
+        iot_button_register_cb(action_btn, BUTTON_DOUBLE_CLICK, NULL, btn_action_double_click_cb, NULL);
+        ESP_LOGI(TAG, "Action button GPIO%d ready (1x: preset color/action, 2x: Power)",
+                 CONFIG_LIGHTSTICK_ACTION_BUTTON_GPIO);
     }
 }
 
@@ -110,8 +118,9 @@ void app_main(void)
     ESP_ERROR_CHECK(app_pm_init());
     ESP_ERROR_CHECK(led_strip_driver_init());
     audio_i2s_init();
+    mpu6050_shake_init();
     ESP_ERROR_CHECK(mode_manager_init());
-    init_button();
+    init_buttons();
 
     app_wifi_init();
     esp_event_handler_register(IP_EVENT, IP_EVENT_STA_GOT_IP, &on_got_ip, NULL);

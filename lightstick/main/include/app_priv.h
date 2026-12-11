@@ -14,6 +14,7 @@ typedef enum {
     LS_MODE_EVENT = 0,
     LS_MODE_PROXIMITY = 1,
     LS_MODE_MANUAL = 2,
+    LS_MODE_MUSIC = 3,
 } ls_mode_t;
 
 typedef enum {

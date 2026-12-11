@@ -9,12 +9,13 @@ set(srcs
     "rainmaker_adapter.c"
     "insights_adapter.c"
     "event_broadcast.c"
+    "mpu6050_shake.c"
 )
 
 set(include_dirs "include")
 
 idf_component_register(
-    SRCS "event_broadcast.c" "${srcs}"
+    SRCS "mpu6050_shake.c" "event_broadcast.c" "${srcs}"
     INCLUDE_DIRS "${include_dirs}"
 )
 

@@ -120,8 +120,8 @@ esp_err_t rainmaker_adapter_init_and_start(void)
     const char *mode_str = mode_manager_mode_to_str(cfg.control_mode);
     esp_rmaker_param_t *p_mode = esp_rmaker_param_create(
         PARAM_CONTROL_MODE, NULL, esp_rmaker_str(mode_str), PROP_FLAG_READ | PROP_FLAG_WRITE);
-    static const char *valid_modes[] = { "EVENT", "PROXIMITY", "MANUAL" };
-    esp_rmaker_param_add_valid_str_list(p_mode, valid_modes, 3);
+    static const char *valid_modes[] = { "EVENT", "PROXIMITY", "MANUAL", "MUSIC" };
+    esp_rmaker_param_add_valid_str_list(p_mode, valid_modes, 4);
     esp_rmaker_param_add_ui_type(p_mode, ESP_RMAKER_UI_DROPDOWN);
     esp_rmaker_device_add_param(s_device, p_mode);
 

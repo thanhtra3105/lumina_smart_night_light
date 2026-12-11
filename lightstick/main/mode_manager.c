@@ -71,6 +71,12 @@ static void apply_render_locked(void)
         }
         break;
 
+    case LS_MODE_MUSIC:
+        render.hue = s_cfg.personal_color.h;
+        render.saturation = s_cfg.personal_color.s;
+        render.pattern = LED_PATTERN_MUSIC_SYNC;
+        break;
+
     case LS_MODE_MANUAL:
     default:
         render.hue = s_cfg.personal_color.h;
@@ -83,8 +89,9 @@ static void apply_render_locked(void)
 
     led_strip_driver_set_state(&render);
 
-    bool want_audio = s_cfg.power && (s_cfg.control_mode == LS_MODE_MANUAL) &&
-                      (s_cfg.manual_effect == LS_MANUAL_MUSIC);
+    bool want_audio = s_cfg.power &&
+                      ((s_cfg.control_mode == LS_MODE_MUSIC) ||
+                       (s_cfg.control_mode == LS_MODE_MANUAL && s_cfg.manual_effect == LS_MANUAL_MUSIC));
     audio_i2s_set_active(want_audio);
 
     bool want_ble = s_cfg.power && (s_cfg.control_mode == LS_MODE_PROXIMITY) &&
@@ -97,6 +104,7 @@ const char *mode_manager_mode_to_str(ls_mode_t mode)
     switch (mode) {
     case LS_MODE_EVENT:     return "EVENT";
     case LS_MODE_PROXIMITY: return "PROXIMITY";
+    case LS_MODE_MUSIC:     return "MUSIC";
     case LS_MODE_MANUAL:
     default:                return "MANUAL";
     }
@@ -111,6 +119,10 @@ bool mode_manager_str_to_mode(const char *str, ls_mode_t *out)
     }
     if (strcasecmp(str, "PROXIMITY") == 0) {
         *out = LS_MODE_PROXIMITY;
+        return true;
+    }
+    if (strcasecmp(str, "MUSIC") == 0) {
+        *out = LS_MODE_MUSIC;
         return true;
     }
     if (strcasecmp(str, "MANUAL") == 0) {
@@ -168,8 +180,67 @@ void mode_manager_set_mode(ls_mode_t mode)
 void mode_manager_cycle_mode(void)
 {
     ls_mode_t cur = mode_manager_get_mode();
-    ls_mode_t next = (ls_mode_t)((cur + 1) % 3);
+    ls_mode_t next = (ls_mode_t)((cur + 1) % 4);
     mode_manager_set_mode(next);
+}
+
+static const uint16_t PRESET_HUES[5] = { 0, 38, 120, 180, 280 };
+static uint8_t s_preset_idx = 0;
+
+static void cycle_preset_color_locked(void)
+{
+    s_preset_idx = (s_preset_idx + 1) % 5;
+    s_cfg.personal_color.h = PRESET_HUES[s_preset_idx];
+    s_cfg.personal_color.s = 100;
+    ble_proximity_set_preferred_color(s_cfg.personal_color.h, s_cfg.personal_color.s);
+
+    if (s_cfg.control_mode == LS_MODE_MANUAL) {
+        apply_render_locked();
+        ESP_LOGI(TAG, "Manual color -> preset #%u (hue=%u)", s_preset_idx, s_cfg.personal_color.h);
+    } else if (s_cfg.control_mode == LS_MODE_PROXIMITY && s_prox_paired && ble_proximity_is_leader()) {
+        s_prox_color = s_cfg.personal_color;
+        apply_render_locked();
+        ble_proximity_update_leader_color(s_cfg.personal_color.h, s_cfg.personal_color.s);
+        ESP_LOGI(TAG, "Leader broadcast preset #%u (hue=%u)", s_preset_idx, s_cfg.personal_color.h);
+    } else if (s_cfg.control_mode == LS_MODE_PROXIMITY) {
+        apply_render_locked();
+    }
+    settings_store_save(&s_cfg);
+}
+
+void mode_manager_on_action_button(void)
+{
+    bool need_sync = false;
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    if (s_cfg.control_mode == LS_MODE_MANUAL || s_cfg.control_mode == LS_MODE_PROXIMITY) {
+        cycle_preset_color_locked();
+        need_sync = true;
+    } else {
+        s_cfg.power = !s_cfg.power;
+        apply_render_locked();
+        settings_store_save(&s_cfg);
+        need_sync = true;
+    }
+    xSemaphoreGive(s_mutex);
+    if (need_sync) {
+        rainmaker_adapter_sync_status();
+    }
+}
+
+void mode_manager_on_shake(void)
+{
+    bool need_sync = false;
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    if (s_cfg.power &&
+        (s_cfg.control_mode == LS_MODE_MANUAL ||
+         (s_cfg.control_mode == LS_MODE_PROXIMITY && s_prox_paired && ble_proximity_is_leader()))) {
+        cycle_preset_color_locked();
+        need_sync = true;
+    }
+    xSemaphoreGive(s_mutex);
+    if (need_sync) {
+        rainmaker_adapter_sync_status();
+    }
 }
 
 void mode_manager_set_power(bool power)

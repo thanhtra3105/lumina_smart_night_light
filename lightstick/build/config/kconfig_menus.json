@@ -5908,6 +5908,45 @@
             {
                 "children": [],
                 "depends_on": null,
+                "help": "GPIO10 button: single click executes mode action (e.g. cycle 5 preset colors in Manual/Leader); double click toggles Power.",
+                "id": "LIGHTSTICK_ACTION_BUTTON_GPIO",
+                "name": "LIGHTSTICK_ACTION_BUTTON_GPIO",
+                "range": [
+                    0,
+                    21
+                ],
+                "title": "Action Button GPIO (Preset Color / Mode Action)",
+                "type": "int"
+            },
+            {
+                "children": [],
+                "depends_on": null,
+                "help": null,
+                "id": "LIGHTSTICK_I2C_SDA_GPIO",
+                "name": "LIGHTSTICK_I2C_SDA_GPIO",
+                "range": [
+                    0,
+                    21
+                ],
+                "title": "MPU6050 I2C SDA GPIO",
+                "type": "int"
+            },
+            {
+                "children": [],
+                "depends_on": null,
+                "help": null,
+                "id": "LIGHTSTICK_I2C_SCL_GPIO",
+                "name": "LIGHTSTICK_I2C_SCL_GPIO",
+                "range": [
+                    0,
+                    21
+                ],
+                "title": "MPU6050 I2C SCL GPIO",
+                "type": "int"
+            },
+            {
+                "children": [],
+                "depends_on": null,
                 "help": null,
                 "id": "LIGHTSTICK_I2S_BCLK_GPIO",
                 "name": "LIGHTSTICK_I2S_BCLK_GPIO",

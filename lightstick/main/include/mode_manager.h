@@ -18,6 +18,8 @@ bool mode_manager_str_to_mode(const char *str, ls_mode_t *out);
 
 void mode_manager_set_mode(ls_mode_t mode);
 void mode_manager_cycle_mode(void);
+void mode_manager_on_action_button(void);
+void mode_manager_on_shake(void);
 
 void mode_manager_set_power(bool power);
 bool mode_manager_get_power(void);

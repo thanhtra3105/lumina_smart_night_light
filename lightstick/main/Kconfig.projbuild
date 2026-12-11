@@ -28,6 +28,23 @@ menu "Smart Lightstick Configuration"
         help
             GPIO9 is the BOOT button on ESP32-C3 DevKitC. Single click cycles mode; long press resets Wi-Fi/Factory.
 
+    config LIGHTSTICK_ACTION_BUTTON_GPIO
+        int "Action Button GPIO (Preset Color / Mode Action)"
+        default 10
+        range 0 21
+        help
+            GPIO10 button: single click executes mode action (e.g. cycle 5 preset colors in Manual/Leader); double click toggles Power.
+
+    config LIGHTSTICK_I2C_SDA_GPIO
+        int "MPU6050 I2C SDA GPIO"
+        default 1
+        range 0 21
+
+    config LIGHTSTICK_I2C_SCL_GPIO
+        int "MPU6050 I2C SCL GPIO"
+        default 0
+        range 0 21
+
     config LIGHTSTICK_I2S_BCLK_GPIO
         int "INMP441 I2S BCLK GPIO"
         default 4
