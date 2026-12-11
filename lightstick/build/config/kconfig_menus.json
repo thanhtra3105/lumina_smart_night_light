@@ -5886,7 +5886,7 @@
                 "id": "LIGHTSTICK_MAX_BRIGHTNESS_PCT",
                 "name": "LIGHTSTICK_MAX_BRIGHTNESS_PCT",
                 "range": [
-                    10,
+                    0,
                     100
                 ],
                 "title": "Hardware Max Brightness Cap (%)",

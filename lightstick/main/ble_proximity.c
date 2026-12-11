@@ -5,7 +5,6 @@
 #include "freertos/task.h"
 #include "esp_log.h"
 #include "esp_mac.h"
-#include "esp_random.h"
 #include "esp_timer.h"
 
 #include "nimble/nimble_port.h"
@@ -20,12 +19,13 @@
 static const char *TAG = "ble_prox";
 
 #define LS_MFG_MAGIC         0x4C53 /* "LS" */
-#define PROX_HYSTERESIS_DBM  15
+#define MAX_PROX_PEERS       6
+#define PROX_HYSTERESIS_DBM  10
 #define PROX_ENTER_MS        800
 #define PROX_EXIT_MS         2000
 #define PROX_PROPOSE_TO_MS   3000
 #define PROX_COOLDOWN_MS     3000
-#define PROX_PEER_STALE_MS   3000
+#define PROX_PEER_STALE_MS   3500
 
 typedef enum {
     PROX_STATE_IDLE = 0,
@@ -38,28 +38,42 @@ typedef struct __attribute__((packed)) {
     uint32_t node_id;
     uint8_t mode;
     uint8_t state;
-    uint32_t peer_id;
+    uint32_t peer_id; /* PROPOSE: target peer_id; PAIRED: group leader_id */
     uint16_t hue;
     uint8_t sat;
     uint8_t seq;
 } ls_ble_beacon_t;
 
+typedef struct {
+    bool in_use;
+    uint32_t node_id;
+    float ema_rssi;
+    uint8_t last_state;
+    uint32_t last_peer_id;
+    uint16_t last_hue;
+    uint8_t last_sat;
+    uint8_t last_seq;
+    int64_t enter_since_ms;
+    int64_t exit_since_ms;
+    int64_t last_seen_ms;
+    int64_t last_log_ms;
+} prox_peer_t;
+
 static uint32_t s_self_id = 0;
 static uint8_t s_own_addr_type = BLE_OWN_ADDR_PUBLIC;
 static bool s_ble_ready = false;
 static bool s_active = false;
+static bool s_inited = false;
+static bool s_init_allowed = false;
 static int8_t s_enter_thresh = -65;
 
 static prox_proto_state_t s_state = PROX_STATE_IDLE;
-static uint32_t s_peer_id = 0;
-static float s_ema_rssi = -100.0f;
-static bool s_has_peer = false;
-static int64_t s_enter_since_ms = 0;
-static int64_t s_exit_since_ms = 0;
-static int64_t s_last_seen_ms = 0;
+static uint32_t s_target_peer_id = 0;
+static uint32_t s_leader_id = 0;
+static prox_peer_t s_peers[MAX_PROX_PEERS];
+
 static int64_t s_propose_start_ms = 0;
 static int64_t s_cooldown_until_ms = 0;
-static int64_t s_last_rssi_log_ms = 0;
 static uint16_t s_shared_hue = 60;
 static uint8_t s_shared_sat = 100;
 static uint16_t s_pref_hue = 180;
@@ -77,6 +91,15 @@ static volatile bool s_notify_insight_ok = false;
 static volatile int8_t s_notify_insight_rssi = -100;
 static volatile uint32_t s_notify_insight_peer = 0;
 
+static void start_advertising(void);
+static void start_scanning(void);
+static int ble_gap_event_cb(struct ble_gap_event *event, void *arg);
+
+static int64_t now_ms(void)
+{
+    return esp_timer_get_time() / 1000;
+}
+
 static void schedule_pair_notify(bool paired, uint16_t hue, uint8_t sat)
 {
     s_notify_paired = paired;
@@ -93,15 +116,6 @@ static void schedule_insight_notify(bool ok, int8_t rssi, uint32_t peer_id)
     s_notify_insight_pending = true;
 }
 
-static int64_t now_ms(void)
-{
-    return esp_timer_get_time() / 1000;
-}
-
-static void start_advertising(void);
-static void start_scanning(void);
-static int ble_gap_event_cb(struct ble_gap_event *event, void *arg);
-
 static void update_adv_data(void)
 {
     if (!s_ble_ready || !s_active) return;
@@ -111,12 +125,13 @@ static void update_adv_data(void)
         ble_gap_adv_stop();
     }
 
+    uint32_t adv_peer = (s_state == PROX_STATE_PAIRED) ? s_leader_id : s_target_peer_id;
     ls_ble_beacon_t payload = {
         .magic = LS_MFG_MAGIC,
         .node_id = s_self_id,
         .mode = (uint8_t)LS_MODE_PROXIMITY,
         .state = (uint8_t)s_state,
-        .peer_id = s_peer_id,
+        .peer_id = adv_peer,
         .hue = s_shared_hue,
         .sat = s_shared_sat,
         .seq = s_seq,
@@ -149,10 +164,9 @@ static void reset_to_idle(bool with_cooldown)
 {
     bool was_paired = (s_state == PROX_STATE_PAIRED);
     s_state = PROX_STATE_IDLE;
-    s_peer_id = 0;
-    s_has_peer = false;
-    s_enter_since_ms = 0;
-    s_exit_since_ms = 0;
+    s_target_peer_id = 0;
+    s_leader_id = 0;
+    memset(s_peers, 0, sizeof(s_peers));
     if (with_cooldown) {
         s_cooldown_until_ms = now_ms() + PROX_COOLDOWN_MS;
     }
@@ -160,6 +174,32 @@ static void reset_to_idle(bool with_cooldown)
         schedule_pair_notify(false, 0, 0);
     }
     update_adv_data();
+}
+
+static prox_peer_t *find_or_alloc_peer(uint32_t node_id, int8_t rssi, int64_t t)
+{
+    prox_peer_t *free_slot = NULL;
+    prox_peer_t *oldest_slot = &s_peers[0];
+
+    for (int i = 0; i < MAX_PROX_PEERS; i++) {
+        if (s_peers[i].in_use && s_peers[i].node_id == node_id) {
+            return &s_peers[i];
+        }
+        if (!s_peers[i].in_use && !free_slot) {
+            free_slot = &s_peers[i];
+        }
+        if (s_peers[i].last_seen_ms < oldest_slot->last_seen_ms) {
+            oldest_slot = &s_peers[i];
+        }
+    }
+
+    prox_peer_t *slot = free_slot ? free_slot : oldest_slot;
+    memset(slot, 0, sizeof(*slot));
+    slot->in_use = true;
+    slot->node_id = node_id;
+    slot->ema_rssi = (float)rssi;
+    slot->last_seen_ms = t;
+    return slot;
 }
 
 static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
@@ -170,65 +210,105 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
     int64_t t = now_ms();
     if (t < s_cooldown_until_ms) return;
 
-    if (!s_has_peer || s_peer_id != b->node_id) {
-        /* Pick strongest/first valid peer when idle */
-        if (s_state != PROX_STATE_IDLE) return;
-        s_peer_id = b->node_id;
-        s_ema_rssi = (float)rssi;
-        s_has_peer = true;
-        s_enter_since_ms = 0;
-        s_exit_since_ms = 0;
+    prox_peer_t *p = find_or_alloc_peer(b->node_id, rssi, t);
+    p->ema_rssi = 0.7f * p->ema_rssi + 0.3f * (float)rssi;
+    p->last_seen_ms = t;
+    p->last_state = b->state;
+    p->last_peer_id = b->peer_id;
+    p->last_hue = b->hue;
+    p->last_sat = b->sat;
+    p->last_seq = b->seq;
+
+    int8_t filt_rssi = (int8_t)p->ema_rssi;
+    int8_t exit_thresh = s_enter_thresh - PROX_HYSTERESIS_DBM;
+
+    if (filt_rssi >= s_enter_thresh) {
+        if (p->enter_since_ms == 0) p->enter_since_ms = t;
+        p->exit_since_ms = 0;
     } else {
-        s_ema_rssi = 0.7f * s_ema_rssi + 0.3f * (float)rssi;
+        p->enter_since_ms = 0;
+        if (filt_rssi < exit_thresh) {
+            if (p->exit_since_ms == 0) p->exit_since_ms = t;
+        } else {
+            p->exit_since_ms = 0;
+        }
     }
 
-    s_last_seen_ms = t;
-    int8_t filt_rssi = (int8_t)s_ema_rssi;
-
-    if ((t - s_last_rssi_log_ms) >= 400) {
-        s_last_rssi_log_ms = t;
+    if ((t - p->last_log_ms) >= 500) {
+        p->last_log_ms = t;
         const char *st_str = (s_state == PROX_STATE_PAIRED) ? "PAIRED"
                              : (s_state == PROX_STATE_PROPOSE ? "PROPOSE" : "SEARCH");
+        const char *role_str = (s_state == PROX_STATE_PAIRED)
+                               ? ((s_leader_id == s_self_id) ? "Leader" : "Follower")
+                               : ((s_self_id > b->node_id) ? "Leader" : "Follower");
         ESP_LOGI(TAG, "RSSI peer=0x%08lX raw=%d ema=%d dBm (enter>=%d, exit<%d) state=%s role=%s",
                  (unsigned long)b->node_id, (int)rssi, (int)filt_rssi,
-                 (int)s_enter_thresh, (int)(s_enter_thresh - PROX_HYSTERESIS_DBM),
-                 st_str, (s_self_id > b->node_id) ? "Leader" : "Follower");
+                 (int)s_enter_thresh, (int)exit_thresh, st_str, role_str);
     }
 
     if (s_state == PROX_STATE_IDLE) {
-        if (filt_rssi >= s_enter_thresh) {
-            if (s_enter_since_ms == 0) {
-                s_enter_since_ms = t;
-            } else if ((t - s_enter_since_ms) >= PROX_ENTER_MS) {
-                /* Leader election: higher node_id initiates PROPOSE */
-                if (s_self_id > b->node_id) {
-                    s_shared_hue = s_pref_hue;
-                    s_shared_sat = s_pref_sat;
-                    s_state = PROX_STATE_PROPOSE;
-                    s_propose_start_ms = t;
-                    s_seq++;
-                    update_adv_data();
-                    ESP_LOGI(TAG, "Leader PROPOSE -> peer 0x%08lX hue=%u (ema=%d dBm)",
-                             (unsigned long)b->node_id, s_shared_hue, filt_rssi);
-                } else if (b->state == PROX_STATE_PROPOSE && b->peer_id == s_self_id) {
-                    /* Follower accepts Leader's proposal */
-                    s_shared_hue = b->hue;
-                    s_shared_sat = b->sat;
-                    s_state = PROX_STATE_PAIRED;
-                    s_seq++;
-                    update_adv_data();
-                    schedule_pair_notify(true, s_shared_hue, s_shared_sat);
-                    schedule_insight_notify(true, filt_rssi, b->node_id);
-                    ESP_LOGI(TAG, "Follower PAIRED with 0x%08lX hue=%u (ema=%d dBm)",
-                             (unsigned long)b->node_id, s_shared_hue, filt_rssi);
+        bool ready_to_enter = (p->enter_since_ms > 0) && ((t - p->enter_since_ms) >= PROX_ENTER_MS);
+        if (!ready_to_enter) return;
+
+        /* Priority 1: If this nearby peer is ALREADY PAIRED, join its group immediately
+         * (even if our node_id is higher than this peer's node_id). */
+        if (b->state == PROX_STATE_PAIRED) {
+            s_leader_id = (b->peer_id != 0) ? b->peer_id : b->node_id;
+            s_target_peer_id = b->node_id;
+            s_shared_hue = b->hue;
+            s_shared_sat = b->sat;
+            s_state = PROX_STATE_PAIRED;
+            s_seq++;
+            update_adv_data();
+            schedule_pair_notify(true, s_shared_hue, s_shared_sat);
+            schedule_insight_notify(true, filt_rssi, b->node_id);
+            ESP_LOGI(TAG, "Joined PAIRED group (leader=0x%08lX via peer=0x%08lX) hue=%u (ema=%d dBm)",
+                     (unsigned long)s_leader_id, (unsigned long)b->node_id, s_shared_hue, filt_rssi);
+            return;
+        }
+
+        /* Priority 2: Find the highest node_id among all nearby eligible peers */
+        uint32_t max_peer_id = b->node_id;
+        for (int i = 0; i < MAX_PROX_PEERS; i++) {
+            if (s_peers[i].in_use && (t - s_peers[i].last_seen_ms) < PROX_PEER_STALE_MS &&
+                s_peers[i].enter_since_ms > 0 && (t - s_peers[i].enter_since_ms) >= PROX_ENTER_MS) {
+                if (s_peers[i].node_id > max_peer_id) {
+                    max_peer_id = s_peers[i].node_id;
                 }
             }
-        } else {
-            s_enter_since_ms = 0;
+        }
+
+        if (s_self_id > max_peer_id) {
+            /* We have the highest ID in the group -> act as Leader and PROPOSE to highest peer */
+            s_target_peer_id = max_peer_id;
+            s_leader_id = s_self_id;
+            s_shared_hue = s_pref_hue;
+            s_shared_sat = s_pref_sat;
+            s_state = PROX_STATE_PROPOSE;
+            s_propose_start_ms = t;
+            s_seq++;
+            update_adv_data();
+            ESP_LOGI(TAG, "Leader PROPOSE -> peer 0x%08lX hue=%u (ema=%d dBm)",
+                     (unsigned long)s_target_peer_id, s_shared_hue, filt_rssi);
+        } else if (b->node_id == max_peer_id && b->state == PROX_STATE_PROPOSE && b->peer_id == s_self_id) {
+            /* Accept PROPOSE from the highest-ID Leader */
+            s_leader_id = b->node_id;
+            s_target_peer_id = b->node_id;
+            s_shared_hue = b->hue;
+            s_shared_sat = b->sat;
+            s_state = PROX_STATE_PAIRED;
+            s_seq++;
+            update_adv_data();
+            schedule_pair_notify(true, s_shared_hue, s_shared_sat);
+            schedule_insight_notify(true, filt_rssi, b->node_id);
+            ESP_LOGI(TAG, "Follower PAIRED with Leader 0x%08lX hue=%u (ema=%d dBm)",
+                     (unsigned long)s_leader_id, s_shared_hue, filt_rssi);
         }
     } else if (s_state == PROX_STATE_PROPOSE) {
-        if (b->peer_id == s_self_id && b->state == PROX_STATE_PAIRED) {
+        if (b->state == PROX_STATE_PAIRED &&
+            (b->node_id == s_target_peer_id || b->peer_id == s_self_id)) {
             s_state = PROX_STATE_PAIRED;
+            s_leader_id = s_self_id;
             s_seq++;
             update_adv_data();
             schedule_pair_notify(true, s_shared_hue, s_shared_sat);
@@ -237,27 +317,18 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
                      (unsigned long)b->node_id, s_shared_hue, filt_rssi);
         }
     } else if (s_state == PROX_STATE_PAIRED) {
-        /* Follower tracks live color updates from Leader's beacon */
-        if (s_self_id < b->node_id && b->node_id == s_peer_id &&
-            (b->hue != s_shared_hue || b->sat != s_shared_sat)) {
-            s_shared_hue = b->hue;
-            s_shared_sat = b->sat;
-            schedule_pair_notify(true, s_shared_hue, s_shared_sat);
-            ESP_LOGI(TAG, "Follower color updated from Leader -> hue=%u sat=%u",
-                     s_shared_hue, s_shared_sat);
-        }
-
-        int8_t exit_thresh = s_enter_thresh - PROX_HYSTERESIS_DBM;
-        if (filt_rssi < exit_thresh) {
-            if (s_exit_since_ms == 0) {
-                s_exit_since_ms = t;
-            } else if ((t - s_exit_since_ms) >= PROX_EXIT_MS) {
-                ESP_LOGI(TAG, "Peer 0x%08lX moved away (ema=%d < %d), unpairing",
-                         (unsigned long)s_peer_id, filt_rssi, exit_thresh);
-                reset_to_idle(true);
+        /* If we are Follower, track color from Leader directly or relayed by another group member */
+        if (s_leader_id != s_self_id && b->state == PROX_STATE_PAIRED &&
+            (b->node_id == s_leader_id || b->peer_id == s_leader_id)) {
+            if (b->hue != s_shared_hue || b->sat != s_shared_sat) {
+                s_shared_hue = b->hue;
+                s_shared_sat = b->sat;
+                s_seq++;
+                update_adv_data();
+                schedule_pair_notify(true, s_shared_hue, s_shared_sat);
+                ESP_LOGI(TAG, "Follower synced color from group (via 0x%08lX) -> hue=%u sat=%u",
+                         (unsigned long)b->node_id, s_shared_hue, s_shared_sat);
             }
-        } else {
-            s_exit_since_ms = 0;
         }
     }
 }
@@ -311,7 +382,6 @@ static void start_scanning(void)
     memset(&disc_params, 0, sizeof(disc_params));
     disc_params.passive = 1;
     disc_params.filter_duplicates = 0;
-    /* Low-duty scan for Wi-Fi coexistence */
     disc_params.itvl = BLE_GAP_SCAN_ITVL_MS(200);
     disc_params.window = BLE_GAP_SCAN_WIN_MS(50);
 
@@ -372,21 +442,33 @@ static void prox_watchdog_task(void *arg)
         }
         if (s_active && s_ble_ready) {
             int64_t t = now_ms();
+            int active_near_peers = 0;
+
+            for (int i = 0; i < MAX_PROX_PEERS; i++) {
+                if (!s_peers[i].in_use) continue;
+                if ((t - s_peers[i].last_seen_ms) > PROX_PEER_STALE_MS) {
+                    s_peers[i].in_use = false;
+                    continue;
+                }
+                bool exited = (s_peers[i].exit_since_ms > 0) &&
+                              ((t - s_peers[i].exit_since_ms) >= PROX_EXIT_MS);
+                if (!exited) {
+                    active_near_peers++;
+                }
+            }
+
             if (s_state == PROX_STATE_PROPOSE && (t - s_propose_start_ms) > PROX_PROPOSE_TO_MS) {
-                ESP_LOGW(TAG, "PROPOSE timeout for peer 0x%08lX", (unsigned long)s_peer_id);
-                insights_adapter_log_ble_pair_result(false, (int8_t)s_ema_rssi, s_peer_id);
+                ESP_LOGW(TAG, "PROPOSE timeout for peer 0x%08lX", (unsigned long)s_target_peer_id);
+                insights_adapter_log_ble_pair_result(false, -100, s_target_peer_id);
                 reset_to_idle(true);
-            } else if (s_has_peer && (t - s_last_seen_ms) > PROX_PEER_STALE_MS) {
-                ESP_LOGI(TAG, "Peer 0x%08lX stale/lost", (unsigned long)s_peer_id);
-                reset_to_idle(false);
+            } else if (s_state == PROX_STATE_PAIRED && active_near_peers == 0) {
+                ESP_LOGI(TAG, "All paired peers moved away/lost, unpairing");
+                reset_to_idle(true);
             }
         }
         vTaskDelay(pdMS_TO_TICKS(150));
     }
 }
-
-static bool s_inited = false;
-static bool s_init_allowed = false;
 
 void ble_proximity_allow_init(void)
 {
@@ -447,7 +529,7 @@ void ble_proximity_set_preferred_color(uint16_t hue, uint8_t sat)
 
 bool ble_proximity_is_leader(void)
 {
-    return (s_active && s_state == PROX_STATE_PAIRED && s_self_id > s_peer_id);
+    return (s_active && s_state == PROX_STATE_PAIRED && s_leader_id == s_self_id);
 }
 
 void ble_proximity_update_leader_color(uint16_t hue, uint8_t sat)
@@ -455,7 +537,7 @@ void ble_proximity_update_leader_color(uint16_t hue, uint8_t sat)
     s_pref_hue = hue % 360;
     s_pref_sat = (sat > 100) ? 100 : sat;
 
-    if (s_active && s_ble_ready && s_state == PROX_STATE_PAIRED && s_self_id > s_peer_id) {
+    if (s_active && s_ble_ready && s_state == PROX_STATE_PAIRED && s_leader_id == s_self_id) {
         s_shared_hue = s_pref_hue;
         s_shared_sat = s_pref_sat;
         s_seq++;
