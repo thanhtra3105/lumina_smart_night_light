@@ -20,6 +20,10 @@ typedef struct {
 
     /* Cached Event state */
     ls_hsv_t event_color;
+    ls_hsv_t event_colors[LS_EVENT_MAX_COLORS];
+    uint8_t event_color_count;
+    uint32_t event_interval_ms;
+    int64_t event_start_ms;
     ls_event_scene_t event_scene;
     uint32_t event_rev;
 

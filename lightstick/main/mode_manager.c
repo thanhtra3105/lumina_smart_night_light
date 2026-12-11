@@ -50,6 +50,13 @@ static void apply_render_locked(void)
         render.hue = s_cfg.event_color.h;
         render.saturation = s_cfg.event_color.s;
         render.pattern = event_scene_to_pattern(s_cfg.event_scene);
+        render.sequence_count = s_cfg.event_color_count;
+        render.sequence_interval_ms = s_cfg.event_interval_ms;
+        render.sequence_start_ms = s_cfg.event_start_ms;
+        if (s_cfg.event_color_count > 0 && s_cfg.event_color_count <= LS_EVENT_MAX_COLORS) {
+            memcpy(render.sequence_colors, s_cfg.event_colors,
+                   s_cfg.event_color_count * sizeof(ls_hsv_t));
+        }
         break;
 
     case LS_MODE_PROXIMITY:
@@ -289,11 +296,45 @@ void mode_manager_set_event_color_hex(const char *hex)
     xSemaphoreTake(s_mutex, portMAX_DELAY);
     s_cfg.event_color.h = h;
     s_cfg.event_color.s = s;
+    s_cfg.event_colors[0] = s_cfg.event_color;
+    s_cfg.event_color_count = 1;
     if (s_cfg.control_mode == LS_MODE_EVENT) {
         apply_render_locked();
     } else {
         ESP_LOGI(TAG, "Event color %s cached (current mode: %s)",
                  hex, mode_manager_mode_to_str(s_cfg.control_mode));
+        insights_adapter_log_event_ignored(mode_manager_mode_to_str(s_cfg.control_mode));
+    }
+    settings_store_save(&s_cfg);
+    xSemaphoreGive(s_mutex);
+    rainmaker_adapter_sync_status();
+}
+
+void mode_manager_set_event_sequence(const ls_hsv_t *colors, uint8_t count,
+                                     uint32_t interval_ms, int64_t start_ms,
+                                     ls_event_scene_t scene, uint32_t rev)
+{
+    if (!colors || count == 0) return;
+    if (count > LS_EVENT_MAX_COLORS) count = LS_EVENT_MAX_COLORS;
+    if (interval_ms < 200) interval_ms = 200;
+    if (scene >= LS_SCENE_MAX) scene = LS_SCENE_SOLID;
+
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    s_cfg.event_color = colors[0];
+    s_cfg.event_color_count = count;
+    s_cfg.event_interval_ms = interval_ms;
+    s_cfg.event_start_ms = start_ms;
+    s_cfg.event_scene = scene;
+    s_cfg.event_rev = rev;
+    memcpy(s_cfg.event_colors, colors, count * sizeof(ls_hsv_t));
+
+    if (s_cfg.control_mode == LS_MODE_EVENT) {
+        apply_render_locked();
+        ESP_LOGI(TAG, "Applied Event sequence: %u colors, %lu ms, scene=%d, rev=%lu",
+                 count, (unsigned long)interval_ms, (int)scene, (unsigned long)rev);
+    } else {
+        ESP_LOGI(TAG, "Cached Event sequence (%u colors, rev=%lu) while in %s",
+                 count, (unsigned long)rev, mode_manager_mode_to_str(s_cfg.control_mode));
         insights_adapter_log_event_ignored(mode_manager_mode_to_str(s_cfg.control_mode));
     }
     settings_store_save(&s_cfg);

@@ -36,6 +36,9 @@ ls_manual_effect_t mode_manager_get_manual_effect(void);
 void mode_manager_set_event_color_hex(const char *hex);
 void mode_manager_set_event_scene(ls_event_scene_t scene);
 void mode_manager_set_event_rev(uint32_t rev);
+void mode_manager_set_event_sequence(const ls_hsv_t *colors, uint8_t count,
+                                     uint32_t interval_ms, int64_t start_ms,
+                                     ls_event_scene_t scene, uint32_t rev);
 
 /* Proximity controls & callbacks from ble_proximity */
 void mode_manager_set_proximity_enabled(bool enabled);

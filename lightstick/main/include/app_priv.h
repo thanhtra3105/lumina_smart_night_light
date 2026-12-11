@@ -8,6 +8,8 @@
 extern "C" {
 #endif
 
+#define LS_EVENT_MAX_COLORS 8
+
 typedef enum {
     LS_MODE_EVENT = 0,
     LS_MODE_PROXIMITY = 1,

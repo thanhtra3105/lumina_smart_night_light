@@ -1,0 +1,2952 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (354) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (364) button: IoT Button Version: 4.2.3[0m
+[0;32mI (364) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (374) pp: pp rom version: 9387209[0m
+[0;32mI (374) net80211: net80211 rom version: 9387209[0m
+[0;32mI (394) wifi:wifi driver task: 3fcb41a4, prio:23, stack:6656, core=0[0m
+[0;32mI (394) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (394) wifi:wifi certification version: v7.0[0m
+[0;32mI (394) wifi:config NVS flash: enabled[0m
+[0;32mI (404) wifi:config nano formatting: disabled[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (404) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (414) wifi:Init management short buffer num: 32[0m
+[0;32mI (414) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (424) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (424) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (424) wifi:Init static rx buffer num: 3[0m
+[0;32mI (434) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (434) wifi_init: accept mbox: 6[0m
+[0;32mI (444) wifi_init: tcpip mbox: 32[0m
+[0;32mI (444) wifi_init: udp mbox: 6[0m
+[0;32mI (444) wifi_init: tcp mbox: 6[0m
+[0;32mI (444) wifi_init: tcp tx win: 5760[0m
+[0;32mI (454) wifi_init: tcp rx win: 5760[0m
+[0;32mI (454) wifi_init: tcp mss: 1440[0m
+[0;32mI (454) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (464) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (484) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (484) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;33mW (494) esp_claim: Generating ECDSA private key. This may take time.[0m
+[0;32mI (934) esp_rmaker_node: Node ID ----- 48F6EE21345C[0m
+[0;32mI (944) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (954) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (954) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (954) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (954) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (964) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (984) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (984) heap_metrics: free:0x22930 lfb:0x1c000 min_free_ever:0x211ec[0m
+[0;32mI (984) esp_insights: =========================================[0m
+[0;32mI (994) esp_insights: Insights enabled for Node ID 48F6EE21345C[0m
+[0;32mI (994) esp_insights: =========================================[0m
+[1;31mE (1004) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (1014) app_insights: Failed to enabled insights command response[0m
+[0;32mI (1014) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (1024) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (1024) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (1034) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (1044) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (1044) app_wifi: Starting provisioning[0m
+[0;32mI (1064) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (1064) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (1104) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (1114) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (1114) wifi:enable tsf[0m
+[0;32mI (1114) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (1114) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (1114) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (1124) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1134) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (1144) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (1144) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1144) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1154) NimBLE: disc_mode=2[0m
+[0;32mI (1154) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (1164) NimBLE: [0m
+
+[0;32mI (1164) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (1174) app_wifi: Provisioning started[0m
+[0;32mI (1174) esp_rmaker_local: Event 1[0m
+[0;32mI (1174) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (1184) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (1194) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1424) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1444) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (149444) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (151424) esp_rmaker_core: New Node ID ----- EKEMLXzcASjnHwar4LP68C[0m
+[0;32mI (160964) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (160964) NimBLE: disc_mode=2[0m
+[0;32mI (160964) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (160974) NimBLE: [0m
+
+[0;32mI (176404) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (178564) esp_rmaker_core: New Node ID ----- EKEMLXzcASjnHwar4LP68C[0m
+[0;32mI (443) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[1;31mE (443) esp_rmaker_client_data: Failed to get client cert[0m
+[0;32mI (453) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;32mI (463) esp_claim: Private key already exists with matching type. No need to re-initialise it.[0m
+[0;32mI (473) esp_rmaker_node: Node ID ----- EKEMLXzcASjnHwar4LP68C[0m
+[0;32mI (473) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (473) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (483) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (483) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (493) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (493) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) heap_metrics: free:0x22a70 lfb:0x1c000 min_free_ever:0x2012c[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[0;32mI (523) esp_insights: Insights enabled for Node ID EKEMLXzcASjnHwar4LP68C[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[1;31mE (533) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (543) app_insights: Failed to enabled insights command response[0m
+[0;32mI (543) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (553) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (553) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (563) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (573) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (573) app_wifi: Starting provisioning[0m
+[0;32mI (583) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (623) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (623) wifi:enable tsf[0m
+[0;32mI (633) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (633) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (633) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (643) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (643) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (653) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (663) NimBLE: disc_mode=2[0m
+[0;32mI (673) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (673) NimBLE: [0m
+
+[0;32mI (683) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (683) app_wifi: Provisioning started[0m
+[0;32mI (693) esp_rmaker_local: Event 1[0m
+[0;32mI (693) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (703) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (703) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (9573) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (11583) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (12943) esp_rmaker_core: New Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (16353) esp_claim: Storing received MQTT Host: a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (16363) esp_claim: Storing received MQTT Cred Host: c10yordfvrjdjb.credentials.iot.us-east-1.amazonaws.com[0m
+[0;32mI (16373) esp_claim: Assisted Claiming was Successful.[0m
+[0;33mW (16373) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (24183) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (24183) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (24193) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (24423) esp_rmaker_chal_resp: Setting up response with node_id: jdvTCU3Kkaa8mWhrRAXh33, binary signature len: 70[0m
+[0;32mI (24423) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (25773) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (25823) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (31803) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (31803) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (31813) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (31823) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (31923) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (31923) wifi:security: WPA2-PSK, phy: bgn, rssi: -48[0m
+[0;32mI (31943) wifi:pm start, type: 1[0m
+
+[0;32mI (31943) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (31943) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (31953) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (33273) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (33273) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (33273) network_prov_mgr: STA Got IP[0m
+[0;32mI (33273) app_wifi: Provisioning successful[0m
+[0;32mI (33283) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (33283) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (33293) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (33293) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (33303) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (33303) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (33313) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (33323) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (33323) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (33333) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (33343) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (33343) event: handler already registered, overwriting[0m
+[0;33mW (33353) event: handler already registered, overwriting[0m
+[0;32mI (33353) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (33363) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (33363) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (33373) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (33383) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (33383) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (33393) heap_metrics: free:0xd6e0 lfb:0xc800 min_free_ever:0xce40[0m
+[0;32mI (33403) wifi_metrics: rssi:-49 min_rssi_ever:-50[0m
+[0;32mI (33403) esp_insights: Insights metadata changed[0m
+[0;33mW (33403) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (33423) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (33433) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (33453) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (37273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37273) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (37293) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (37303) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (37793) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (39433) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (60523) heap_metrics: free:0x1985c lfb:0xb800 min_free_ever:0xa1fc[0m
+[0;32mI (60523) wifi_metrics: rssi:-49 min_rssi_ever:-50[0m
+[0;32mI (90523) heap_metrics: free:0x1985c lfb:0xb800 min_free_ever:0xa1fc[0m
+[0;32mI (90523) wifi_metrics: rssi:-49 min_rssi_ever:-50[0m
+[0;32mI (93393) esp_insights: Insights metadata changed[0m
+[0;32mI (105053) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (112053) app_reset: Release button to trigger factory reset.[0m
+[0;32mI (114393) wifi:state: run -> init (0x0)[0m
+[0;32mI (114393) wifi:pm stop, total sleep time: 73473075 us / 82447870 us[0m
+
+[0;32mI (114393) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (114433) wifi:flush txq[0m
+[0;32mI (114433) wifi:stop sw txq[0m
+[0;32mI (114433) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038cf30
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5e668h (386664) map[0m
+[0;32mI (177) esp_image: segment 1: paddr=0007e690 vaddr=3fc9b000 size=01988h (  6536) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=12455ch (1197404) map[0m
+[0;32mI (372) esp_image: segment 3: paddr=001a4584 vaddr=3fc9c988 size=01dc4h (  7620) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=001a6350 vaddr=40380000 size=1ae74h (110196) load[0m
+[0;32mI (396) esp_image: segment 5: paddr=001c11cc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (404) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (405) boot: Disabling RNG early entropy source...[0m
+[0;32mI (415) cpu_start: Unicore app[0m
+[0;32mI (423) cpu_start: Pro cpu start user code[0m
+[0;32mI (423) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (423) app_init: Application information:[0m
+[0;32mI (423) app_init: Project name:     lightstick[0m
+[0;32mI (427) app_init: App version:      1.0.0[0m
+[0;32mI (431) app_init: Compile time:     Dec 11 2026 14:57:01[0m
+[0;32mI (436) app_init: ELF file SHA256:  59ab071ab...[0m
+[0;32mI (440) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (445) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (448) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (452) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (456) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (463) heap_init: At 3FCA68F0 len 00019710 (101 KiB): RAM[0m
+[0;32mI (468) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (474) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (480) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;32mI (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (505) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (509) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (527) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (528) coexist: coexist rom version 9387209[0m
+[0;32mI (528) main_task: Started on CPU0[0m
+[0;32mI (528) main_task: Calling app_main()[0m
+[0;32mI (528) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (538) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (548) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (548) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (548) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (558) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (568) button: IoT Button Version: 4.2.3[0m
+[0;32mI (568) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (578) pp: pp rom version: 9387209[0m
+[0;32mI (578) net80211: net80211 rom version: 9387209[0m
+[0;32mI (598) wifi:wifi driver task: 3fcb41a4, prio:23, stack:6656, core=0[0m
+[0;32mI (598) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (598) wifi:wifi certification version: v7.0[0m
+[0;32mI (598) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formatting: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (608) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (618) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (628) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (628) wifi:Init static rx buffer num: 3[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (638) wifi_init: accept mbox: 6[0m
+[0;32mI (638) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp tx win: 5760[0m
+[0;32mI (658) wifi_init: tcp rx win: 5760[0m
+[0;32mI (658) wifi_init: tcp mss: 1440[0m
+[0;32mI (658) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (668) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (678) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (678) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (678) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (688) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (688) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (698) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (708) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (708) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (708) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (718) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (718) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (728) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (738) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (758) heap_metrics: free:0x226e4 lfb:0x1c000 min_free_ever:0x226c8[0m
+[0;32mI (758) esp_insights: =========================================[0m
+[0;32mI (758) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (768) esp_insights: =========================================[0m
+[1;31mE (768) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (778) app_insights: Failed to enabled insights command response[0m
+[0;32mI (788) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (788) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (788) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (798) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (808) app_wifi: Starting provisioning[0m
+[0;32mI (818) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (818) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (858) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (868) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (868) wifi:enable tsf[0m
+[0;32mI (878) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (878) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (878) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (888) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (898) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (898) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (908) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (918) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (918) NimBLE: [0m
+
+[0;32mI (928) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (928) app_wifi: Provisioning started[0m
+[0;32mI (938) esp_rmaker_local: Event 1[0m
+[0;32mI (938) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (948) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (948) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1178) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1198) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (9988) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (19138) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (19138) NimBLE: disc_mode=2[0m
+[0;32mI (19138) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (19148) NimBLE: [0m
+
+[0;32mI (31648) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (40528) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (40528) NimBLE: disc_mode=2[0m
+[0;32mI (40528) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (40528) NimBLE: [0m
+
+[0;32mI (363) wifi:wifi driver task: 3fcb4284, prio:23, stack:6656, core=0[0m
+[0;32mI (363) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (363) wifi:wifi certification version: v7.0[0m
+[0;32mI (373) wifi:config NVS flash: enabled[0m
+[0;32mI (373) wifi:config nano formatting: disabled[0m
+[0;32mI (383) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (383) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (383) wifi:Init management short buffer num: 32[0m
+[0;32mI (393) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (393) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (403) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (403) wifi:Init static rx buffer num: 3[0m
+[0;32mI (403) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (413) wifi_init: accept mbox: 6[0m
+[0;32mI (413) wifi_init: tcpip mbox: 32[0m
+[0;32mI (413) wifi_init: udp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp tx win: 5760[0m
+[0;32mI (423) wifi_init: tcp rx win: 5760[0m
+[0;32mI (433) wifi_init: tcp mss: 1440[0m
+[0;32mI (433) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (433) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (443) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (453) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (453) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (453) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (463) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (463) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (473) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (473) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (483) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (493) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (493) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (503) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) heap_metrics: free:0x226b8 lfb:0x1c000 min_free_ever:0x226b4[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[0;32mI (523) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[1;31mE (533) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (543) app_insights: Failed to enabled insights command response[0m
+[0;32mI (543) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (553) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (553) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (563) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (573) app_wifi: Starting provisioning[0m
+[0;32mI (573) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (623) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (623) wifi:enable tsf[0m
+[0;32mI (633) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (633) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (633) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (633) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (643) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (653) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (653) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (663) NimBLE: disc_mode=2[0m
+[0;32mI (663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (673) NimBLE: [0m
+
+[0;32mI (683) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (683) app_wifi: Provisioning started[0m
+[0;32mI (683) esp_rmaker_local: Event 1[0m
+[0;32mI (693) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (693) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (703) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (10873) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (19543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (19543) NimBLE: disc_mode=2[0m
+[0;32mI (19543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (19553) NimBLE: [0m
+
+[0;32mI (25953) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (32953) app_reset: Release button to trigger factory reset.[0m
+[0;32mI (34113) esp_rmaker_user_mapping: User Node mapping reset detected.[0m
+[0;32mI (34113) esp_rmaker_user_mapping: RainMaker config is not reported, waiting for the event before retrying user mapping.[0m
+[0;32mI (36153) wifi:flush txq[0m
+[0;32mI (36153) wifi:stop sw txq[0m
+[0;32mI (36153) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038cf30
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5e668h (386664) map[0m
+[0;32mI (177) esp_image: segment 1: paddr=0007e690 vaddr=3fc9b000 size=01988h (  6536) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=12455ch (1197404) map[0m
+[0;32mI (372) esp_image: segment 3: paddr=001a4584 vaddr=3fc9c988 size=01dc4h (  7620) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=001a6350 vaddr=40380000 size=1ae74h (110196) load[0m
+[0;32mI (396) esp_image: segment 5: paddr=001c11cc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (405) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (405) boot: Disabling RNG early entropy source...[0m
+[0;32mI (415) cpu_start: Unicore app[0m
+[0;32mI (423) cpu_start: Pro cpu start user code[0m
+[0;32mI (423) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (423) app_init: Application information:[0m
+[0;32mI (423) app_init: Project name:     lightstick[0m
+[0;32mI (427) app_init: App version:      1.0.0[0m
+[0;32mI (431) app_init: Compile time:     Dec 11 2026 14:57:01[0m
+[0;32mI (436) app_init: ELF file SHA256:  59ab071ab...[0m
+[0;32mI (440) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (445) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (448) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (452) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (456) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (463) heap_init: At 3FCA68F0 len 00019710 (101 KiB): RAM[0m
+[0;32mI (468) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (474) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (480) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;32mI (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (505) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (509) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (527) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (528) coexist: coexist rom version 9387209[0m
+[0;32mI (528) main_task: Started on CPU0[0m
+[0;32mI (528) main_task: Calling app_main()[0m
+[0;32mI (528) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (538) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (548) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (548) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (548) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (558) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (568) button: IoT Button Version: 4.2.3[0m
+[0;32mI (568) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (578) pp: pp rom version: 9387209[0m
+[0;32mI (578) net80211: net80211 rom version: 9387209[0m
+[0;32mI (598) wifi:wifi driver task: 3fcb41a4, prio:23, stack:6656, core=0[0m
+[0;32mI (598) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (598) wifi:wifi certification version: v7.0[0m
+[0;32mI (598) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formatting: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (608) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (618) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (628) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (628) wifi:Init static rx buffer num: 3[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (638) wifi_init: accept mbox: 6[0m
+[0;32mI (638) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp tx win: 5760[0m
+[0;32mI (658) wifi_init: tcp rx win: 5760[0m
+[0;32mI (658) wifi_init: tcp mss: 1440[0m
+[0;32mI (658) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (668) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (678) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (678) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (678) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (688) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (688) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (698) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (708) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (708) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (708) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (718) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (718) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (728) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (738) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (758) heap_metrics: free:0x226e4 lfb:0x1c000 min_free_ever:0x226c8[0m
+[0;32mI (758) esp_insights: =========================================[0m
+[0;32mI (758) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (768) esp_insights: =========================================[0m
+[1;31mE (768) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (778) app_insights: Failed to enabled insights command response[0m
+[0;32mI (788) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (788) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (788) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (798) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (808) app_wifi: Starting provisioning[0m
+[0;32mI (818) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (818) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (858) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (868) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (868) wifi:enable tsf[0m
+[0;32mI (878) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (878) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (878) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (888) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (898) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (898) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (908) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (918) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (928) NimBLE: [0m
+
+[0;32mI (928) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (928) app_wifi: Provisioning started[0m
+[0;32mI (938) esp_rmaker_local: Event 1[0m
+[0;32mI (938) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (948) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (948) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1178) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1198) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (13808) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (22658) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (22658) NimBLE: disc_mode=2[0m
+[0;32mI (22658) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (22668) NimBLE: [0m
+
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (363) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (363) wifi:wifi certification version: v7.0[0m
+[0;32mI (373) wifi:config NVS flash: enabled[0m
+[0;32mI (373) wifi:config nano formatting: disabled[0m
+[0;32mI (383) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (383) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (383) wifi:Init management short buffer num: 32[0m
+[0;32mI (393) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (393) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (403) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (403) wifi:Init static rx buffer num: 3[0m
+[0;32mI (403) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (413) wifi_init: accept mbox: 6[0m
+[0;32mI (413) wifi_init: tcpip mbox: 32[0m
+[0;32mI (413) wifi_init: udp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp tx win: 5760[0m
+[0;32mI (423) wifi_init: tcp rx win: 5760[0m
+[0;32mI (433) wifi_init: tcp mss: 1440[0m
+[0;32mI (433) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (433) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (443) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (453) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (453) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (453) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (463) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (463) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (473) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (473) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (483) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (493) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (493) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (503) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) heap_metrics: free:0x226b8 lfb:0x1c000 min_free_ever:0x226b4[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[0;32mI (523) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[1;31mE (533) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (543) app_insights: Failed to enabled insights command response[0m
+[0;32mI (543) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (553) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (553) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (563) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (573) app_wifi: Starting provisioning[0m
+[0;32mI (573) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (623) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (623) wifi:enable tsf[0m
+[0;32mI (623) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (623) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (623) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (633) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (643) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (653) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (653) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (653) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (663) NimBLE: disc_mode=2[0m
+[0;32mI (663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (673) NimBLE: [0m
+
+[0;32mI (673) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (683) app_wifi: Provisioning started[0m
+[0;32mI (683) esp_rmaker_local: Event 1[0m
+[0;32mI (683) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (693) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (703) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (10853) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (20823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (20823) NimBLE: disc_mode=2[0m
+[0;32mI (20823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (20823) NimBLE: [0m
+
+[0;32mI (73253) mode_mgr: Mode change: MANUAL -> EVENT[0m
+[0;32mI (73253) lightstick: Mode changed to EVENT[0m
+[0;32mI (73253) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"EVENT","personal_color":"#00FFFF","active_color":"#AA00FF"}}[0m
+[0;33mW (73263) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (77993) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (77993) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (78003) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (78003) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;33mW (78013) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (423) wifi_init: accept mbox: 6[0m
+[0;32mI (423) wifi_init: tcpip mbox: 32[0m
+[0;32mI (423) wifi_init: udp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp tx win: 5760[0m
+[0;32mI (433) wifi_init: tcp rx win: 5760[0m
+[0;32mI (433) wifi_init: tcp mss: 1440[0m
+[0;32mI (433) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (443) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (453) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (453) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (463) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (463) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (463) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (473) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (483) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (483) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (483) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (493) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (493) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (503) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) heap_metrics: free:0x22698 lfb:0x1c000 min_free_ever:0x22694[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[0;32mI (523) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[1;31mE (533) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (543) app_insights: Failed to enabled insights command response[0m
+[0;32mI (553) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (553) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (563) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (563) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (573) app_wifi: Starting provisioning[0m
+[0;32mI (583) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (623) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (623) wifi:enable tsf[0m
+[0;32mI (633) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (633) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (633) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (633) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (643) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (653) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (663) NimBLE: disc_mode=2[0m
+[0;32mI (663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (673) NimBLE: [0m
+
+[0;32mI (683) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (683) app_wifi: Provisioning started[0m
+[0;32mI (693) esp_rmaker_local: Event 1[0m
+[0;32mI (693) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (703) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (703) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (343) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (353) pp: pp rom version: 9387209[0m
+[0;32mI (363) net80211: net80211 rom version: 9387209[0m
+[0;32mI (373) wifi:wifi driver task: 3fcb42a4, prio:23, stack:6656, core=0[0m
+[0;32mI (373) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (373) wifi:wifi certification version: v7.0[0m
+[0;32mI (373) wifi:config NVS flash: enabled[0m
+[0;32mI (383) wifi:config nano formatting: disabled[0m
+[0;32mI (383) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (393) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (393) wifi:Init management short buffer num: 32[0m
+[0;32mI (393) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (403) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (403) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (413) wifi:Init static rx buffer num: 3[0m
+[0;32mI (413) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi_init: accept mbox: 6[0m
+[0;32mI (423) wifi_init: tcpip mbox: 32[0m
+[0;32mI (423) wifi_init: udp mbox: 6[0m
+[0;32mI (423) wifi_init: tcp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp tx win: 5760[0m
+[0;32mI (433) wifi_init: tcp rx win: 5760[0m
+[0;32mI (433) wifi_init: tcp mss: 1440[0m
+[0;32mI (433) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (443) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (453) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (453) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (463) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (463) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (463) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (473) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (483) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (483) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (483) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (493) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (493) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (503) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) heap_metrics: free:0x22698 lfb:0x1c000 min_free_ever:0x22694[0m
+[0;32mI (523) esp_insights: =========================================[0m
+[0;32mI (523) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[1;31mE (533) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (543) app_insights: Failed to enabled insights command response[0m
+[0;32mI (553) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (553) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (563) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (563) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (573) app_wifi: Starting provisioning[0m
+[0;32mI (583) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (623) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (623) wifi:enable tsf[0m
+[0;32mI (633) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (633) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (633) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (643) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (643) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (653) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (663) NimBLE: disc_mode=2[0m
+[0;32mI (663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (673) NimBLE: [0m
+
+[0;32mI (683) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (683) app_wifi: Provisioning started[0m
+[0;32mI (693) esp_rmaker_local: Event 1[0m
+[0;32mI (693) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (703) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (703) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (933) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (953) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (3973) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (3973) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (3983) lightstick: Mode changed to MANUAL[0m
+[0;32mI (3983) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;33mW (3993) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (178043) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (196613) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (196613) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (196623) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (196853) esp_rmaker_chal_resp: Setting up response with node_id: jdvTCU3Kkaa8mWhrRAXh33, binary signature len: 70[0m
+[0;32mI (196853) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;32mI (200803) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (200803) NimBLE: disc_mode=2[0m
+[0;32mI (200803) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (200803) NimBLE: [0m
+
+[0;32mI (208373) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;33mW (211833) mqtt_client: Client asked to stop, but was not started[0m
+[1;31mE (211833) esp_mqtt_glue: Failed to disconnect from MQTT[0m
+[0;32mI (213833) wifi:flush txq[0m
+[0;32mI (213833) wifi:stop sw txq[0m
+[0;32mI (213833) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038cf30
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5e668h (386664) map[0m
+[0;32mI (177) esp_image: segment 1: paddr=0007e690 vaddr=3fc9b000 size=01988h (  6536) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=12455ch (1197404) map[0m
+[0;32mI (372) esp_image: segment 3: paddr=001a4584 vaddr=3fc9c988 size=01dc4h (  7620) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=001a6350 vaddr=40380000 size=1ae74h (110196) load[0m
+[0;32mI (396) esp_image: segment 5: paddr=001c11cc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (404) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (405) boot: Disabling RNG early entropy source...[0m
+[0;32mI (415) cpu_start: Unicore app[0m
+[0;32mI (423) cpu_start: Pro cpu start user code[0m
+[0;32mI (423) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (423) app_init: Application information:[0m
+[0;32mI (423) app_init: Project name:     lightstick[0m
+[0;32mI (427) app_init: App version:      1.0.0[0m
+[0;32mI (431) app_init: Compile time:     Dec 11 2026 14:57:01[0m
+[0;32mI (436) app_init: ELF file SHA256:  59ab071ab...[0m
+[0;32mI (440) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (445) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (448) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (452) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (456) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (463) heap_init: At 3FCA68F0 len 00019710 (101 KiB): RAM[0m
+[0;32mI (468) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (474) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (480) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;32mI (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (505) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (509) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (527) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (528) coexist: coexist rom version 9387209[0m
+[0;32mI (528) main_task: Started on CPU0[0m
+[0;32mI (528) main_task: Calling app_main()[0m
+[0;32mI (528) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (548) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (558) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (558) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (558) settings_store: Loaded settings: mode=2 power=1 bright=25[0m
+[0;32mI (568) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (578) button: IoT Button Version: 4.2.3[0m
+[0;32mI (578) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (588) pp: pp rom version: 9387209[0m
+[0;32mI (588) net80211: net80211 rom version: 9387209[0m
+[0;32mI (608) wifi:wifi driver task: 3fcb44b4, prio:23, stack:6656, core=0[0m
+[0;32mI (618) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (618) wifi:wifi certification version: v7.0[0m
+[0;32mI (618) wifi:config NVS flash: enabled[0m
+[0;32mI (618) wifi:config nano formatting: disabled[0m
+[0;32mI (628) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (628) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (638) wifi:Init management short buffer num: 32[0m
+[0;32mI (638) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (638) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (648) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (648) wifi:Init static rx buffer num: 3[0m
+[0;32mI (658) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (658) wifi_init: accept mbox: 6[0m
+[0;32mI (658) wifi_init: tcpip mbox: 32[0m
+[0;32mI (668) wifi_init: udp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp tx win: 5760[0m
+[0;32mI (678) wifi_init: tcp rx win: 5760[0m
+[0;32mI (678) wifi_init: tcp mss: 1440[0m
+[0;32mI (678) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (678) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (688) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (698) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (698) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (708) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (708) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (718) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (718) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (728) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (728) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (738) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (738) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (748) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (768) heap_metrics: free:0x22488 lfb:0x1c000 min_free_ever:0x22484[0m
+[0;32mI (768) esp_insights: =========================================[0m
+[0;32mI (768) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (778) esp_insights: =========================================[0m
+[1;31mE (778) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (788) app_insights: Failed to enabled insights command response[0m
+[0;32mI (798) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (798) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (798) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (808) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (818) app_wifi: Starting provisioning[0m
+[0;32mI (828) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (868) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (868) wifi:enable tsf[0m
+[0;32mI (868) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (868) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (878) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (878) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (888) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (898) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (898) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (908) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (918) NimBLE: [0m
+
+[0;32mI (918) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (928) app_wifi: Provisioning started[0m
+[0;32mI (928) esp_rmaker_local: Event 1[0m
+[0;32mI (938) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (938) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (948) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1188) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1208) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (21638) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (32198) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (32198) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (32208) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (32438) esp_rmaker_chal_resp: Setting up response with node_id: jdvTCU3Kkaa8mWhrRAXh33, binary signature len: 70[0m
+[0;32mI (32438) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (34948) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (34998) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (40978) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (40978) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (40988) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (40998) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (41108) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (41108) wifi:security: WPA2-PSK, phy: bgn, rssi: -60[0m
+[0;32mI (41118) wifi:pm start, type: 1[0m
+
+[0;32mI (41118) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (41128) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (41138) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (41138) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (42158) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (42158) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (42158) network_prov_mgr: STA Got IP[0m
+[0;32mI (42158) app_wifi: Provisioning successful[0m
+[0;32mI (42168) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (42168) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (42178) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (42178) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (42188) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (42198) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (42208) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (42208) event: handler already registered, overwriting[0m
+[0;33mW (42218) event: handler already registered, overwriting[0m
+[0;32mI (42218) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (42228) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (42228) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (42238) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (42248) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (42248) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (42258) heap_metrics: free:0xd74c lfb:0xd000 min_free_ever:0xd5e8[0m
+[0;32mI (42258) wifi_metrics: rssi:-57 min_rssi_ever:-59[0m
+[0;32mI (42268) esp_insights: Insights metadata changed[0m
+[0;33mW (42268) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (42288) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (42298) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (42308) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (43418) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (43418) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (43418) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (43448) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (43458) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (43808) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (46988) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (60768) heap_metrics: free:0x198ac lfb:0xc000 min_free_ever:0xa680[0m
+[0;32mI (60768) wifi_metrics: rssi:-57 min_rssi_ever:-59[0m
+[0;32mI (90768) heap_metrics: free:0x198b4 lfb:0xc000 min_free_ever:0xa680[0m
+[0;32mI (90768) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (90768) wifi_metrics: rssi:-61 min_rssi_ever:-61[0m
+[0;32mI (91788) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (98788) app_reset: Release button to trigger factory reset.[0m
+[0;32mI (102258) esp_insights: Insights metadata changed[0m
+[0;32mI (106998) wifi:state: run -> init (0x0)[0m
+[0;32mI (106998) wifi:pm stop, total sleep time: 59707309 us / 65873991 us[0m
+
+[0;32mI (106998) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (107038) wifi:flush txq[0m
+[0;32mI (107038) wifi:stop sw txq[0m
+[0;32mI (107038) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038cf30
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5e668h (386664) map[0m
+[0;32mI (177) esp_image: segment 1: paddr=0007e690 vaddr=3fc9b000 size=01988h (  6536) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=12455ch (1197404) map[0m
+[0;32mI (372) esp_image: segment 3: paddr=001a4584 vaddr=3fc9c988 size=01dc4h (  7620) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=001a6350 vaddr=40380000 size=1ae74h (110196) load[0m
+[0;32mI (396) esp_image: segment 5: paddr=001c11cc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (404) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (405) boot: Disabling RNG early entropy source...[0m
+[0;32mI (415) cpu_start: Unicore app[0m
+[0;32mI (423) cpu_start: Pro cpu start user code[0m
+[0;32mI (423) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (423) app_init: Application information:[0m
+[0;32mI (423) app_init: Project name:     lightstick[0m
+[0;32mI (427) app_init: App version:      1.0.0[0m
+[0;32mI (431) app_init: Compile time:     Dec 11 2026 14:57:01[0m
+[0;32mI (436) app_init: ELF file SHA256:  59ab071ab...[0m
+[0;32mI (440) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (445) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (448) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (452) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (456) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (463) heap_init: At 3FCA68F0 len 00019710 (101 KiB): RAM[0m
+[0;32mI (468) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (474) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (480) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;32mI (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (505) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (509) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (527) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (528) coexist: coexist rom version 9387209[0m
+[0;32mI (528) main_task: Started on CPU0[0m
+[0;32mI (528) main_task: Calling app_main()[0m
+[0;32mI (528) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (538) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (548) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (548) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (548) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (558) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (568) button: IoT Button Version: 4.2.3[0m
+[0;32mI (568) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (578) pp: pp rom version: 9387209[0m
+[0;32mI (578) net80211: net80211 rom version: 9387209[0m
+[0;32mI (598) wifi:wifi driver task: 3fcb41a4, prio:23, stack:6656, core=0[0m
+[0;32mI (598) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (598) wifi:wifi certification version: v7.0[0m
+[0;32mI (598) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formatting: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (608) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (618) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (628) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (628) wifi:Init static rx buffer num: 3[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (638) wifi_init: accept mbox: 6[0m
+[0;32mI (638) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp mbox: 6[0m
+[0;32mI (648) wifi_init: tcp tx win: 5760[0m
+[0;32mI (658) wifi_init: tcp rx win: 5760[0m
+[0;32mI (658) wifi_init: tcp mss: 1440[0m
+[0;32mI (658) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (668) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (678) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (678) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (678) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (688) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (688) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (698) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (708) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (708) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (708) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (718) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (718) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (728) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (738) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (758) heap_metrics: free:0x226e4 lfb:0x1c000 min_free_ever:0x226c8[0m
+[0;32mI (758) esp_insights: =========================================[0m
+[0;32mI (758) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (768) esp_insights: =========================================[0m
+[1;31mE (768) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (778) app_insights: Failed to enabled insights command response[0m
+[0;32mI (788) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (788) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (788) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (798) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (808) app_wifi: Starting provisioning[0m
+[0;32mI (818) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (818) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (858) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (868) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (868) wifi:enable tsf[0m
+[0;32mI (878) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (878) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (878) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (888) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (898) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (898) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (908) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (918) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (928) NimBLE: [0m
+
+[0;32mI (928) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (928) app_wifi: Provisioning started[0m
+[0;32mI (938) esp_rmaker_local: Event 1[0m
+[0;32mI (938) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (948) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (948) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1178) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1198) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (50338) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (59798) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (59798) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (59798) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (60038) esp_rmaker_chal_resp: Setting up response with node_id: jdvTCU3Kkaa8mWhrRAXh33, binary signature len: 71[0m
+[0;32mI (60038) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (61558) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (61578) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (67568) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (67568) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (67578) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (67588) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (67698) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (67698) wifi:security: WPA2-PSK, phy: bgn, rssi: -57[0m
+[0;32mI (67708) wifi:pm start, type: 1[0m
+
+[0;32mI (67708) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (67708) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (67778) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (67778) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (68738) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (68738) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (68738) network_prov_mgr: STA Got IP[0m
+[0;32mI (68738) app_wifi: Provisioning successful[0m
+[0;32mI (68748) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (68748) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (68758) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (68758) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (68768) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (68778) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (68788) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (68788) event: handler already registered, overwriting[0m
+[0;33mW (68798) event: handler already registered, overwriting[0m
+[0;32mI (68798) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (68808) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (68808) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (68818) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (68828) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (68828) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (68838) heap_metrics: free:0xd920 lfb:0xd000 min_free_ever:0xd080[0m
+[0;32mI (68838) wifi_metrics: rssi:-57 min_rssi_ever:-57[0m
+[0;32mI (68848) heap_metrics: free:0xd920 lfb:0xd000 min_free_ever:0xd080[0m
+[0;32mI (68848) wifi_metrics: rssi:-57 min_rssi_ever:-57[0m
+[0;32mI (68858) esp_insights: Insights metadata changed[0m
+[0;33mW (68858) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (68878) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (68888) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (68908) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (70068) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70068) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70068) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (70098) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (70108) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (73418) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (86418) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (90758) heap_metrics: free:0x19a54 lfb:0xc000 min_free_ever:0xa7d4[0m
+[0;32mI (90758) wifi_metrics: Wi-Fi RSSI crossed threshold -67[0m
+[0;32mI (90758) wifi_metrics: rssi:-67 min_rssi_ever:-67[0m
+[0;32mI (120758) heap_metrics: free:0x19a60 lfb:0xc000 min_free_ever:0xa7d4[0m
+[0;32mI (120758) wifi_metrics: rssi:-54 min_rssi_ever:-67[0m
+[0;32mI (128838) esp_insights: Insights metadata changed[0m
+[0;32mI (150758) heap_metrics: free:0x19904 lfb:0xc000 min_free_ever:0xa7d4[0m
+[0;32mI (150758) wifi_metrics: rssi:-54 min_rssi_ever:-67[0m
+[0;32mI (180758) heap_metrics: free:0x198f0 lfb:0xc000 min_free_ever:0xa7d4[0m
+[0;32mI (180758) wifi_metrics: rssi:-56 min_rssi_ever:-67[0m
+[0;32mI (188858) esp_insights: Insights metadata changed[0m
+[0;32mI (207028) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (210758) heap_metrics: free:0x19870 lfb:0xc000 min_free_ever:0xa7d4[0m
+[0;32mI (210758) wifi_metrics: rssi:-56 min_rssi_ever:-67[0m
+[0;32mI (212518) wifi:state: run -> init (0x0)[0m
+[0;32mI (212528) wifi:pm stop, total sleep time: 129777177 us / 144814228 us[0m
+
+[0;32mI (212528) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (212558) wifi:flush txq[0m
+[0;32mI (212558) wifi:stop sw txq[0m
+[0;32mI (212558) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038cf30
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5e668h (386664) map[0m
+[0;32mI (177) esp_image: segment 1: paddr=0007e690 vaddr=3fc9b000 size=01988h (  6536) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=12455ch (1197404) map[0m
+[0;32mI (372) esp_image: segment 3: paddr=001a4584 vaddr=3fc9c988 size=01dc4h (  7620) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=001a6350 vaddr=40380000 size=1ae74h (110196) load[0m
+[0;32mI (396) esp_image: segment 5: paddr=001c11cc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (404) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (405) boot: Disabling RNG early entropy source...[0m
+[0;32mI (415) cpu_start: Unicore app[0m
+[0;32mI (423) cpu_start: Pro cpu start user code[0m
+[0;32mI (423) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (423) app_init: Application information:[0m
+[0;32mI (423) app_init: Project name:     lightstick[0m
+[0;32mI (427) app_init: App version:      1.0.0[0m
+[0;32mI (431) app_init: Compile time:     Dec 11 2026 14:57:01[0m
+[0;32mI (436) app_init: ELF file SHA256:  59ab071ab...[0m
+[0;32mI (440) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (445) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (448) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (452) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (456) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (463) heap_init: At 3FCA68F0 len 00019710 (101 KiB): RAM[0m
+[0;32mI (468) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (474) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (480) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (489) spi_flash: flash io: dio[0m
+[0;32mI (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (505) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (509) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (527) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (528) coexist: coexist rom version 9387209[0m
+[0;32mI (528) main_task: Started on CPU0[0m
+[0;32mI (528) main_task: Calling app_main()[0m
+[0;32mI (528) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (548) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (558) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (558) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (558) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (568) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (568) button: IoT Button Version: 4.2.3[0m
+[0;32mI (578) lightstick_main: Button initialized on GPIO9 (1x: cycle mode, 2x: music/power, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (588) pp: pp rom version: 9387209[0m
+[0;32mI (588) net80211: net80211 rom version: 9387209[0m
+[0;32mI (608) wifi:wifi driver task: 3fcb4538, prio:23, stack:6656, core=0[0m
+[0;32mI (618) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (618) wifi:wifi certification version: v7.0[0m
+[0;32mI (618) wifi:config NVS flash: enabled[0m
+[0;32mI (618) wifi:config nano formatting: disabled[0m
+[0;32mI (628) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (628) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (638) wifi:Init management short buffer num: 32[0m
+[0;32mI (638) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (648) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (648) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (648) wifi:Init static rx buffer num: 3[0m
+[0;32mI (658) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (658) wifi_init: accept mbox: 6[0m
+[0;32mI (658) wifi_init: tcpip mbox: 32[0m
+[0;32mI (668) wifi_init: udp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp tx win: 5760[0m
+[0;32mI (678) wifi_init: tcp rx win: 5760[0m
+[0;32mI (678) wifi_init: tcp mss: 1440[0m
+[0;32mI (678) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (688) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (688) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (698) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (698) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (708) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (708) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (718) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (718) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (728) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (728) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (738) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (738) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (748) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (768) heap_metrics: free:0x22404 lfb:0x1c000 min_free_ever:0x22400[0m
+[0;32mI (768) esp_insights: =========================================[0m
+[0;32mI (768) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (778) esp_insights: =========================================[0m
+[1;31mE (778) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (788) app_insights: Failed to enabled insights command response[0m
+[0;32mI (798) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (798) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (798) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (808) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (818) app_wifi: Starting provisioning[0m
+[0;32mI (828) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (868) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (868) wifi:enable tsf[0m
+[0;32mI (878) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (878) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (878) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (878) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (888) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (898) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (898) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (908) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (918) NimBLE: [0m
+
+[0;32mI (928) network_prov_mgr: Provisioning started with service name : PROV_ed5c3d [0m
+[0;32mI (928) app_wifi: Provisioning started[0m
+[0;32mI (928) esp_rmaker_local: Event 1[0m
+[0;32mI (938) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (938) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (948) QRCODE: {"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀    ▀ ▀█ ▀ ▀██▀ █▀▀▀▀▀█   
+  █ ███ █ █▄ █▀█ ██▄█ ▄ ▄ █ █ ███ █   
+  █ ▀▀▀ █ ▀█▀▀▄ ▀▀▀▀██▀▄▄ █ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀▄▀▄▀ █▄█▄▀ █ █▄█ ▀▀▀▀▀▀▀   
+  ▀▀▀▀  ▀ ▀▄   ▄▄▀█▀██▀██▄ ▀▄ ▀▀█▄█   
+  ▄█▄█▀ ▀▀█  ▄▄█▀ ▄▀█  ▀ ██▀ ▀▄▀▀▀▀   
+  █▄█▀ █▀█▀▀▄█ ▀▄██▀█▄█ ▀█▄▀ █▀▄ ▀    
+   █▄█▄ ▀█  ▄ █      █ ▄ ▄ ▄  ▄ █ ▄   
+  ▀ █ █ ▀█ ▀█▀▄█ ▄▀ ▄ ▀▀▄▀█▄█▄█ █▀█   
+  ▄ ▄▀█ ▀   ▄▀█▀▄█▄█ ▄▄   ▄  ▀▀▄ ▀    
+  ▄▀▀ ▀█▀█▄▀▀▀█▄▀▀█▀▄▄▀▀▀▀ █▄▄  █▀▄   
+   ▄▀▀  ▀  ▀█▀▀▄  █   ▀ ██ ▄▄▄ █▀ █   
+  ▀  ▀▀▀▀ █  ▄█▀██▄▀▀▄▄   █▀▀▀█▀ ▄▀   
+  █▀▀▀▀▀█  ▄▄█ ▀█ ▀ █▀ █▀▄█ ▀ █ █     
+  █ ███ █ ▄██  █▀▄▀   ▄▀▀▀▀█▀▀▀ ▀█▀   
+  █ ▀▀▀ █ █▄█▄▄▀▄▀▄█▀▄▀▀  ▀ █▀▄█▀▀▄   
+  ▀▀▀▀▀▀▀ ▀▀ ▀▀ ▀  ▀▀  ▀ ▀ ▀▀ ▀ ▀     
+                                      
+
+[0;32mI (1178) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_ed5c3d","pop":"30394e96","transport":"ble"}
+[0;32mI (1198) app_wifi: Provisioning Started. Name : PROV_ed5c3d, POP : 30394e96[0m
+[0;32mI (43058) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (52588) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (52588) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (52598) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (52828) esp_rmaker_chal_resp: Setting up response with node_id: jdvTCU3Kkaa8mWhrRAXh33, binary signature len: 71[0m
+[0;32mI (52828) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (54348) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (54398) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (60378) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (60388) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (60388) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (60398) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (60498) wifi:connected with IMC Lab, aid = 7, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (60508) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (60518) wifi:pm start, type: 1[0m
+
+[0;32mI (60518) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (60528) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (60548) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (60548) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (61558) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (61558) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (61558) network_prov_mgr: STA Got IP[0m
+[0;32mI (61558) app_wifi: Provisioning successful[0m
+[0;32mI (61568) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (61568) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (61578) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (61578) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (61588) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (61598) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (61608) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (61608) event: handler already registered, overwriting[0m
+[0;33mW (61618) event: handler already registered, overwriting[0m
+[0;32mI (61618) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (61628) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (61628) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (61638) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (61638) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (61648) heap_metrics: free:0xd6bc lfb:0xd000 min_free_ever:0xd678[0m
+[0;32mI (61658) wifi_metrics: rssi:-59 min_rssi_ever:-59[0m
+[0;32mI (61658) heap_metrics: free:0xd6bc lfb:0xd000 min_free_ever:0xd678[0m
+[0;32mI (61668) wifi_metrics: rssi:-59 min_rssi_ever:-59[0m
+[0;32mI (61668) esp_insights: Insights metadata changed[0m
+[0;33mW (61678) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (61688) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (61698) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (61718) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (62768) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62768) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62768) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (62848) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (62858) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (63318) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (66408) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (90768) heap_metrics: free:0x19844 lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (90768) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (90768) wifi_metrics: rssi:-61 min_rssi_ever:-61[0m
+[0;32mI (120768) heap_metrics: free:0x19844 lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (120768) wifi_metrics: rssi:-57 min_rssi_ever:-61[0m
+[0;32mI (121648) esp_insights: Insights metadata changed[0m
+[0;32mI (150768) heap_metrics: free:0x1971c lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (150768) wifi_metrics: rssi:-56 min_rssi_ever:-61[0m
+[0;32mI (180768) heap_metrics: free:0x196f4 lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (180768) wifi_metrics: rssi:-52 min_rssi_ever:-61[0m
+[0;32mI (181668) esp_insights: Insights metadata changed[0m
+[0;32mI (210768) heap_metrics: free:0x196b0 lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (210768) wifi_metrics: rssi:-60 min_rssi_ever:-61[0m
+[0;32mI (240768) heap_metrics: free:0x196e8 lfb:0xc000 min_free_ever:0x8354[0m
+[0;32mI (240768) wifi_metrics: rssi:-53 min_rssi_ever:-61[0m
+[0;32mI (241688) esp_insights: Insights metadata changed[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (383) wifi:wifi certification version: v7.0[0m
+[0;32mI (383) wifi:config NVS flash: enabled[0m
+[0;32mI (383) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (393) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (413) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi_init: accept mbox: 6[0m
+[0;32mI (423) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (463) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (463) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (483) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x22380 lfb:0x1c000 min_free_ever:0x2237c[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (563) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (583) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (633) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (663) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (663) wifi:enable tsf[0m
+[0;32mI (3073) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3073) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3083) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3093) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3203) wifi:connected with IMC Lab, aid = 7, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3203) wifi:security: WPA2-PSK, phy: bgn, rssi: -54[0m
+[0;32mI (3203) wifi:pm start, type: 1[0m
+
+[0;32mI (3203) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3213) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3233) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3233) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (4243) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4243) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4243) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4243) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4263) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4273) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4283) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4283) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4293) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4303) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4303) esp_https_server: Starting server[0m
+[0;32mI (4313) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4313) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4323) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4333) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4333) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4343) esp_insights: Insights metadata changed[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4363) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4373) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5413) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10203) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (10203) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (10203) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (10213) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (10523) lightstick: Boot complete, Wi-Fi connected, free heap=79416[0m
+[0;32mI (10523) esp_insights: Sending data to cloud[0m
+[0;32mI (10533) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (10533) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (10543) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#AA00FF","event_scene":0,"event_rev":0,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (10583) esp_insights: Insights metadata changed[0m
+[0;32mI (10583) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=71684 min_heap=65992[0m
+[0;32mI (10593) esp_insights: Sending data to cloud[0m
+[0;32mI (10943) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (11433) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (11663) evt_bcast: Received event broadcast (100 bytes)[0m
+[0;32mI (11663) mode_mgr: Cached Event sequence (5 colors, rev=6) while in MANUAL[0m
+[0;33mW (11663) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (11673) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (11683) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (13513) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (16253) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (18083) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (18083) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (18093) rmaker_adp: Write via Local: Power[0m
+[0;32mI (18103) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (20133) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (20133) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (20133) rmaker_adp: Write via Local: Power[0m
+[0;32mI (20153) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (20593) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=75584 min_heap=57076[0m
+[0;32mI (21053) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (21053) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (21053) rmaker_adp: Write via Local: Power[0m
+[0;32mI (21073) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (22173) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (22793) wifi_metrics: Wi-Fi RSSI crossed threshold -56[0m
+[0;32mI (23513) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (23813) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (29243) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (29253) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (29253) rmaker_adp: Write via Local: Power[0m
+[0;32mI (29263) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (30173) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (30173) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (30173) rmaker_adp: Write via Local: Power[0m
+[0;32mI (30183) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (30533) heap_metrics: free:0x12570 lfb:0x10000 min_free_ever:0xdef4[0m
+[0;32mI (30533) wifi_metrics: rssi:-56 min_rssi_ever:-58[0m
+[0;32mI (30593) lightstick_main: Status: mode=MANUAL color=#000000 free_heap=75120 min_heap=57076[0m
+[0;32mI (30683) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (30683) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (30683) rmaker_adp: Write via Local: Power[0m
+[0;32mI (30703) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (31193) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (31193) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (31193) rmaker_adp: Write via Local: Power[0m
+[0;32mI (31213) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (31663) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (31663) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (31663) rmaker_adp: Write via Local: Power[0m
+[0;32mI (31683) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (32133) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (32133) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (32133) rmaker_adp: Write via Local: Power[0m
+[0;32mI (32143) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (34263) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (34263) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (34273) rmaker_adp: Write via Local: Power[0m
+[0;32mI (34273) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (34883) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (34883) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (34883) rmaker_adp: Write via Local: Power[0m
+[0;32mI (34893) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (35903) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (37543) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (37543) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (37543) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (37563) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (37653) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":37}}[0m
+[0;32mI (37653) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (37663) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (37673) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":37}}[0m
+[0;32mI (37873) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":67}}[0m
+[0;32mI (37873) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (37873) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (37893) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":67}}[0m
+[0;32mI (38063) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":75}}[0m
+[0;32mI (38063) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38063) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38083) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":75}}[0m
+[0;32mI (38143) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":79}}[0m
+[0;32mI (38143) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38153) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38163) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":79}}[0m
+[0;32mI (38263) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":86}}[0m
+[0;32mI (38263) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38273) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38283) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":86}}[0m
+[0;32mI (38363) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":95}}[0m
+[0;32mI (38373) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38373) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38383) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":95}}[0m
+[0;32mI (38463) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":97}}[0m
+[0;32mI (38463) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38463) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38483) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":97}}[0m
+[0;32mI (38543) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":98}}[0m
+[0;32mI (38543) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38553) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38563) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":98}}[0m
+[0;32mI (38683) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (38683) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38683) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38703) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (38763) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (38763) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38773) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (38783) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (40003) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":98}}[0m
+[0;32mI (40003) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40003) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40013) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":98}}[0m
+[0;32mI (40033) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":81}}[0m
+[0;32mI (40033) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40043) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40053) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":81}}[0m
+[0;32mI (40313) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":59}}[0m
+[0;32mI (40313) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40313) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40333) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":59}}[0m
+[0;32mI (40403) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":45}}[0m
+[0;32mI (40403) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40403) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40423) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":45}}[0m
+[0;32mI (40493) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":33}}[0m
+[0;32mI (40493) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40493) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40513) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":33}}[0m
+[0;32mI (40573) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":24}}[0m
+[0;32mI (40573) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40573) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40623) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":24}}[0m
+[0;32mI (40633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=75948 min_heap=57076[0m
+[0;32mI (40693) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":6}}[0m
+[0;32mI (40693) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40693) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40703) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":6}}[0m
+[0;32mI (40823) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":2}}[0m
+[0;32mI (40823) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40833) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40843) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":2}}[0m
+[0;32mI (40913) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (40913) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (40913) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (40933) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (41003) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":0}}[0m
+[0;32mI (41003) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41003) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41023) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":0}}[0m
+[0;32mI (41133) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (41133) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41143) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41153) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (41173) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":6}}[0m
+[0;32mI (41173) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41183) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41193) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":6}}[0m
+[0;32mI (41263) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":17}}[0m
+[0;32mI (41263) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41263) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41273) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":17}}[0m
+[0;32mI (41333) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (41333) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41343) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41353) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (41413) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":28}}[0m
+[0;32mI (41423) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41423) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41443) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":28}}[0m
+[0;32mI (41513) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":31}}[0m
+[0;32mI (41513) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41513) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41523) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":31}}[0m
+[0;32mI (41583) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":35}}[0m
+[0;32mI (41583) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41593) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41603) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":35}}[0m
+[0;32mI (41663) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":41}}[0m
+[0;32mI (41663) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41673) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41693) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":41}}[0m
+[0;32mI (41753) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":64}}[0m
+[0;32mI (41753) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41763) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41773) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":64}}[0m
+[0;32mI (41833) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":74}}[0m
+[0;32mI (41833) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41833) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41853) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":74}}[0m
+[0;32mI (41913) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":80}}[0m
+[0;32mI (41913) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41913) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (41933) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":80}}[0m
+[0;32mI (41993) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":87}}[0m
+[0;32mI (41993) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42003) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42013) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":87}}[0m
+[0;32mI (42073) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":92}}[0m
+[0;32mI (42073) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42083) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42093) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":92}}[0m
+[0;32mI (42153) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":95}}[0m
+[0;32mI (42153) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42153) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42173) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":95}}[0m
+[0;32mI (42233) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (42233) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42243) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42253) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (42323) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":86}}[0m
+[0;32mI (42323) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42323) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42343) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":86}}[0m
+[0;32mI (42403) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":64}}[0m
+[0;32mI (42403) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42413) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42423) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":64}}[0m
+[0;32mI (42483) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":46}}[0m
+[0;32mI (42483) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42483) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42503) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":46}}[0m
+[0;32mI (42563) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":22}}[0m
+[0;32mI (42573) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42573) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42583) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":22}}[0m
+[0;32mI (42653) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":9}}[0m
+[0;32mI (42653) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42653) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42693) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":9}}[0m
+[0;32mI (42873) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":5}}[0m
+[0;32mI (42873) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42883) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42893) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":5}}[0m
+[0;32mI (42963) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":3}}[0m
+[0;32mI (42963) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42963) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (42973) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":3}}[0m
+[0;32mI (43033) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (43033) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43043) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43053) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":1}}[0m
+[0;32mI (43113) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":0}}[0m
+[0;32mI (43123) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43123) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43133) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":0}}[0m
+[0;32mI (43193) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":21}}[0m
+[0;32mI (43193) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43193) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43213) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":21}}[0m
+[0;32mI (43273) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":41}}[0m
+[0;32mI (43273) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43283) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43293) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":41}}[0m
+[0;32mI (43353) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":56}}[0m
+[0;32mI (43353) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43353) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43373) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":56}}[0m
+[0;32mI (43443) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":69}}[0m
+[0;32mI (43443) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43443) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43453) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":69}}[0m
+[0;32mI (43513) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":83}}[0m
+[0;32mI (43513) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43523) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43533) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":83}}[0m
+[0;32mI (43603) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":89}}[0m
+[0;32mI (43603) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43603) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43613) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":89}}[0m
+[0;32mI (43673) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":96}}[0m
+[0;32mI (43673) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43683) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43693) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":96}}[0m
+[0;32mI (43753) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (43763) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43763) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43773) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":99}}[0m
+[0;32mI (43833) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (43833) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43833) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43853) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (43943) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (43943) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (43943) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (43953) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (45323) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":97}}[0m
+[0;32mI (45323) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45323) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45343) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":97}}[0m
+[0;32mI (45373) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":93}}[0m
+[0;32mI (45373) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45373) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45383) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":93}}[0m
+[0;32mI (45453) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":47}}[0m
+[0;32mI (45453) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45453) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45463) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":47}}[0m
+[0;32mI (45523) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":22}}[0m
+[0;32mI (45523) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45523) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45543) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":22}}[0m
+[0;32mI (45613) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":11}}[0m
+[0;32mI (45613) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45613) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45633) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":11}}[0m
+[0;32mI (45703) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":3}}[0m
+[0;32mI (45703) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (45703) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (45723) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":3}}[0m
+[0;32mI (46463) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":12}}[0m
+[0;32mI (46463) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (46463) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (46473) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":12}}[0m
+[0;32mI (46493) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":15}}[0m
+[0;32mI (46493) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (46503) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (46513) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":15}}[0m
+[0;32mI (46573) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":19}}[0m
+[0;32mI (46573) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (46583) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (46593) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":19}}[0m
+[0;32mI (46653) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (46653) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (46653) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (46673) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":26}}[0m
+[0;32mI (46743) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":59}}[0m
+[0;32mI (46743) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (46743) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (46783) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":59}}[0m
+[0;32mI (47023) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":82}}[0m
+[0;32mI (47023) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (47023) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (47033) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":82}}[0m
+[0;32mI (47173) esp_rmaker_param: Received params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (47173) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (47173) rmaker_adp: Write via Local: Brightness[0m
+[0;32mI (47193) esp_rmaker_param: Reporting params: {"Lightstick":{"Brightness":100}}[0m
+[0;32mI (50633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82840 min_heap=57076[0m
+[0;32mI (53823) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (53823) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (53823) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (53833) mode_mgr: Mode change: MANUAL -> PROXIMITY[0m
+[0;32mI (53833) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (53843) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (53843) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (53853) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (53863) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (53873) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (53873) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (53883) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (53883) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (53893) NimBLE: disc_mode=2[0m
+[0;32mI (53893) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (53903) NimBLE: [0m
+
+[0;32mI (53903) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (53903) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (53913) NimBLE: duration=forever[0m
+[0;32mI (53913) NimBLE: [0m
+
+[0;32mI (53923) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (53933) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (53933) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (54973) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54973) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54973) NimBLE: disc_mode=2[0m
+[0;32mI (54973) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54983) NimBLE: [0m
+
+[0;32mI (56033) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (56033) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (56033) NimBLE: disc_mode=2[0m
+[0;32mI (56033) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (56043) NimBLE: [0m
+
+[0;32mI (57093) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (57093) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (57093) NimBLE: disc_mode=2[0m
+[0;32mI (57093) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (57103) NimBLE: [0m
+
+[0;32mI (58153) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (58153) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (58153) NimBLE: disc_mode=2[0m
+[0;32mI (58153) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (58163) NimBLE: [0m
+
+[0;32mI (59213) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (59213) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (59213) NimBLE: disc_mode=2[0m
+[0;32mI (59213) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (59223) NimBLE: [0m
+
+[0;32mI (60273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (60273) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (60273) NimBLE: disc_mode=2[0m
+[0;32mI (60273) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (60283) NimBLE: [0m
+
+[0;32mI (60533) heap_metrics: free:0x51c8 lfb:0x4800 min_free_ever:0x2f90[0m
+[0;32mI (60533) wifi_metrics: rssi:-54 min_rssi_ever:-58[0m
+[0;32mI (60633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20936 min_heap=12176[0m
+[0;32mI (61333) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (61333) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (61333) NimBLE: disc_mode=2[0m
+[0;32mI (61333) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (61343) NimBLE: [0m
+
+[0;32mI (62393) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62393) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (62393) NimBLE: disc_mode=2[0m
+[0;32mI (62393) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (62403) NimBLE: [0m
+
+[0;32mI (63453) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (63453) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (63453) NimBLE: disc_mode=2[0m
+[0;32mI (63453) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63463) NimBLE: [0m
+
+[0;32mI (64513) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64513) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64513) NimBLE: disc_mode=2[0m
+[0;32mI (64513) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64523) NimBLE: [0m
+
+[0;32mI (64803) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (65573) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (65573) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (65573) NimBLE: disc_mode=2[0m
+[0;32mI (65573) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (65583) NimBLE: [0m
+
+[0;32mI (66633) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66633) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (66633) NimBLE: disc_mode=2[0m
+[0;32mI (66633) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (66643) NimBLE: [0m
+
+[0;32mI (67693) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (67693) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (67693) NimBLE: disc_mode=2[0m
+[0;32mI (67693) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (67703) NimBLE: [0m
+
+[0;32mI (67853) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (68763) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68763) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (68763) NimBLE: disc_mode=2[0m
+[0;32mI (68763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (68773) NimBLE: [0m
+
+[0;32mI (69823) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (69823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (69823) NimBLE: disc_mode=2[0m
+[0;32mI (69823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (69833) NimBLE: [0m
+
+[0;32mI (70633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20832 min_heap=7184[0m
+[0;32mI (70633) esp_insights: Sending data to cloud[0m
+[0;32mI (70883) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70883) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (70883) NimBLE: disc_mode=2[0m
+[0;32mI (70883) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (70893) NimBLE: [0m
+
+[0;32mI (71943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (71943) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (71943) NimBLE: disc_mode=2[0m
+[0;32mI (71943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (71953) NimBLE: [0m
+
+[0;32mI (73003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (73003) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (73003) NimBLE: disc_mode=2[0m
+[0;32mI (73003) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (73013) NimBLE: [0m
+
+[0;32mI (73993) esp_rmaker_param: Received params: {"Lightstick":{"Name":"mini"}}[0m
+[0;32mI (73993) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (74013) esp_rmaker_param: Reporting params: {"Lightstick":{"Name":"mini"}}[0m
+[0;32mI (74063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (74063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (74063) NimBLE: disc_mode=2[0m
+[0;32mI (74063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (74073) NimBLE: [0m
+
+[0;32mI (75123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (75123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (75123) NimBLE: disc_mode=2[0m
+[0;32mI (75123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (75133) NimBLE: [0m
+
+[0;32mI (76183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (76183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (76183) NimBLE: disc_mode=2[0m
+[0;32mI (76183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (76193) NimBLE: [0m
+
+[0;32mI (77243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (77243) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (77243) NimBLE: disc_mode=2[0m
+[0;32mI (77243) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (77253) NimBLE: [0m
+
+[0;32mI (78023) ble_prox: RSSI peer=0x4E504084 raw=-44 ema=-44 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=24.1s/0.0s[0m
+[0;32mI (78303) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (78303) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (78303) NimBLE: disc_mode=2[0m
+[0;32mI (78303) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (78313) NimBLE: [0m
+
+[0;32mI (79363) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (79363) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (79363) NimBLE: disc_mode=2[0m
+[0;32mI (79363) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (79373) NimBLE: [0m
+
+[0;32mI (80223) ble_prox: RSSI peer=0x4E504084 raw=-50 ema=-45 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=26.3s/2.2s[0m
+[0;32mI (80423) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (80423) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (80423) NimBLE: disc_mode=2[0m
+[0;32mI (80423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (80433) NimBLE: [0m
+
+[0;32mI (80633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20596 min_heap=7184[0m
+[0;32mI (81483) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (81483) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (81483) NimBLE: disc_mode=2[0m
+[0;32mI (81483) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (81493) NimBLE: [0m
+
+[0;32mI (81653) ble_prox: RSSI peer=0x4E504084 raw=-43 ema=-44 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=27.7s/3.2s[0m
+[0;32mI (82543) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (82543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (82543) NimBLE: disc_mode=2[0m
+[0;32mI (82543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (82553) NimBLE: [0m
+
+[0;32mI (83603) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (83603) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (83603) NimBLE: disc_mode=2[0m
+[0;32mI (83603) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (83613) NimBLE: [0m
+
+[0;32mI (84463) ble_prox: RSSI peer=0x4E504084 raw=-47 ema=-46 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=30.5s/6.4s[0m
+[0;32mI (84663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (84663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (84663) NimBLE: disc_mode=2[0m
+[0;32mI (84663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (84673) NimBLE: [0m
+
+[0;32mI (85723) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (85723) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (85723) NimBLE: disc_mode=2[0m
+[0;32mI (85723) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (85733) NimBLE: [0m
+
+[0;32mI (86073) ble_prox: RSSI peer=0x4E504084 raw=-45 ema=-47 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=32.1s/7.5s[0m
+[0;32mI (86783) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (86783) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (86783) NimBLE: disc_mode=2[0m
+[0;32mI (86783) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (86793) NimBLE: [0m
+
+[0;32mI (87643) ble_prox: RSSI peer=0x4E504084 raw=-59 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=33.7s/9.6s[0m
+[0;32mI (87843) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (87843) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (87843) NimBLE: disc_mode=2[0m
+[0;32mI (87843) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (87853) NimBLE: [0m
+
+[0;32mI (88903) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (88903) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (88903) NimBLE: disc_mode=2[0m
+[0;32mI (88903) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (88913) NimBLE: [0m
+
+[0;32mI (89073) ble_prox: RSSI peer=0x4E504084 raw=-45 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=35.1s/10.6s[0m
+[0;32mI (89963) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (89963) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (89963) NimBLE: disc_mode=2[0m
+[0;32mI (89963) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (89973) NimBLE: [0m
+
+[0;32mI (90533) heap_metrics: free:0x5074 lfb:0x4400 min_free_ever:0x1c10[0m
+[0;32mI (90533) wifi_metrics: Wi-Fi RSSI crossed threshold -62[0m
+[0;32mI (90533) wifi_metrics: rssi:-62 min_rssi_ever:-62[0m
+[0;32mI (90633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20596 min_heap=7184[0m
+[0;32mI (91023) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (91023) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (91023) NimBLE: disc_mode=2[0m
+[0;32mI (91023) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (91033) NimBLE: [0m
+
+[0;32mI (92063) ble_prox: RSSI peer=0x4E504084 raw=-48 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=38.1s/13.8s[0m
+[0;32mI (92083) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (92083) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (92083) NimBLE: disc_mode=2[0m
+[0;32mI (92083) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (92093) NimBLE: [0m
+
+[0;32mI (93143) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (93143) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (93143) NimBLE: disc_mode=2[0m
+[0;32mI (93143) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (93153) NimBLE: [0m
+
+[0;32mI (93503) ble_prox: RSSI peer=0x4E504084 raw=-44 ema=-48 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=39.6s/14.9s[0m
+[0;32mI (94203) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (94203) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (94203) NimBLE: disc_mode=2[0m
+[0;32mI (94203) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (94213) NimBLE: [0m
+
+[0;32mI (95063) ble_prox: RSSI peer=0x4E504084 raw=-48 ema=-49 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=41.1s/17.0s[0m
+[0;32mI (95263) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (95263) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (95263) NimBLE: disc_mode=2[0m
+[0;32mI (95263) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (95273) NimBLE: [0m
+
+[0;32mI (96303) ble_prox: RSSI peer=0x4E504084 raw=-44 ema=-46 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=42.4s/18.1s[0m
+[0;32mI (96323) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (96323) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (96323) NimBLE: disc_mode=2[0m
+[0;32mI (96323) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (96333) NimBLE: [0m
+
+[0;32mI (97383) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (97383) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (97383) NimBLE: disc_mode=2[0m
+[0;32mI (97383) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (97393) NimBLE: [0m
+
+[0;32mI (97913) ble_prox: RSSI peer=0x4E504084 raw=-62 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=44.0s/19.1s[0m
+[0;32mI (98443) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (98443) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (98443) NimBLE: disc_mode=2[0m
+[0;32mI (98443) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (98453) NimBLE: [0m
+
+[0;32mI (99303) ble_prox: RSSI peer=0x4E504084 raw=-44 ema=-49 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=45.4s/21.2s[0m
+[0;32mI (99503) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (99503) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (99503) NimBLE: disc_mode=2[0m
+[0;32mI (99503) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (99513) NimBLE: [0m
+
+[0;32mI (100563) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (100563) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (100563) NimBLE: disc_mode=2[0m
+[0;32mI (100563) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (100573) NimBLE: [0m
+
+[0;32mI (100633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20596 min_heap=7184[0m
+[0;32mI (100733) ble_prox: RSSI peer=0x4E504084 raw=-43 ema=-46 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=46.8s/22.3s[0m
+[0;32mI (101293) ble_prox: RSSI peer=0x4E504084 raw=-49 ema=-47 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=47.4s/22.3s[0m
+[0;32mI (101623) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (101623) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (101623) NimBLE: disc_mode=2[0m
+[0;32mI (101623) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (101633) NimBLE: [0m
+
+[0;32mI (102333) ble_prox: RSSI peer=0x4E504084 raw=-58 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=48.4s/23.4s[0m
+[0;32mI (102683) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (102683) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (102683) NimBLE: disc_mode=2[0m
+[0;32mI (102683) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (102693) NimBLE: [0m
+
+[0;32mI (103743) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (103743) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (103743) NimBLE: disc_mode=2[0m
+[0;32mI (103743) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (103753) NimBLE: [0m
+
+[0;32mI (104803) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (104803) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (104803) NimBLE: disc_mode=2[0m
+[0;32mI (104803) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (104813) NimBLE: [0m
+
+[0;32mI (105863) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (105863) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (105863) NimBLE: disc_mode=2[0m
+[0;32mI (105863) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (105873) NimBLE: [0m
+
+[0;32mI (106923) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (106923) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (106923) NimBLE: disc_mode=2[0m
+[0;32mI (106923) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (106933) NimBLE: [0m
+
+[0;32mI (107983) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (107983) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (107983) NimBLE: disc_mode=2[0m
+[0;32mI (107983) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (107993) NimBLE: [0m
+
+[0;32mI (109043) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (109043) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (109043) NimBLE: disc_mode=2[0m
+[0;32mI (109043) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (109053) NimBLE: [0m
+
+[0;32mI (110103) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (110103) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (110103) NimBLE: disc_mode=2[0m
+[0;32mI (110103) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (110113) NimBLE: [0m
+
+[0;32mI (110633) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20596 min_heap=7184[0m
+[0;32mI (111163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (111163) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (111163) NimBLE: disc_mode=2[0m
+[0;32mI (111163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (111173) NimBLE: [0m
+
+[0;32mI (112223) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (112223) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (112223) NimBLE: disc_mode=2[0m
+[0;32mI (112223) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (112233) NimBLE: [0m
+
+[0;32mI (113153) ble_prox: RSSI peer=0x4E504084 raw=-60 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=59.2s/0.0s[0m
+[0;32mI (113283) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (113283) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (113283) NimBLE: disc_mode=2[0m
+[0;32mI (113283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (113293) NimBLE: [0m
+
+[0;32mI (114343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (114343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (114343) NimBLE: disc_mode=2[0m
+[0;32mI (114343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (114353) NimBLE: [0m
+
+[0;32mI (114733) ble_prox: RSSI peer=0x4E504084 raw=-48 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=60.8s/2.1s[0m
+[0;32mI (115063) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (115403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (115403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (115403) NimBLE: disc_mode=2[0m
+[0;32mI (115403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (115413) NimBLE: [0m
+
+[0;32mI (116353) ble_prox: RSSI peer=0x4E504084 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=62.4s/3.2s[0m
+[0;32mI (116463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (116463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (116463) NimBLE: disc_mode=2[0m
+[0;32mI (116463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (116473) NimBLE: [0m
+
+[0;32mI (117523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (117523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (117523) NimBLE: disc_mode=2[0m
+[0;32mI (117523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (117533) NimBLE: [0m
+
+[0;32mI (117743) ble_prox: RSSI peer=0x4E504084 raw=-56 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=63.8s/5.3s[0m
+[0;32mI (117933) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (117933) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (117933) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (117933) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (117943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (117943) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (117963) lightstick: Mode changed to MANUAL[0m
+[0;32mI (117963) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (119973) esp_rmaker_param: Received params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (119973) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (119973) rmaker_adp: Write via Local: manual_effect[0m
+[0;32mI (119993) esp_rmaker_param: Reporting params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (120533) heap_metrics: free:0x5070 lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (120533) wifi_metrics: rssi:-51 min_rssi_ever:-62[0m
+[0;32mI (120633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20592 min_heap=6892[0m
+[0;32mI (125513) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (130633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20620 min_heap=6892[0m
+[0;32mI (130633) esp_insights: Sending data to cloud[0m
+[0;32mI (140633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20632 min_heap=6892[0m
+[0;32mI (150533) heap_metrics: free:0x5098 lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (150533) wifi_metrics: rssi:-49 min_rssi_ever:-62[0m
+[0;32mI (150633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20632 min_heap=6892[0m
+[0;32mI (160633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (170633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (180533) heap_metrics: free:0x50ac lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (180533) wifi_metrics: rssi:-55 min_rssi_ever:-62[0m
+[0;32mI (180633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (190633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (190633) esp_insights: Sending data to cloud[0m
+[0;32mI (200633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (210533) heap_metrics: free:0x50ac lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (210533) wifi_metrics: rssi:-57 min_rssi_ever:-62[0m
+[0;32mI (210633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (220633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (230633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (240533) heap_metrics: free:0x50ac lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (240533) wifi_metrics: Wi-Fi RSSI crossed threshold -69[0m
+[0;32mI (240533) wifi_metrics: rssi:-69 min_rssi_ever:-69[0m
+[0;32mI (240633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (250633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (250633) esp_insights: Sending data to cloud[0m
+[0;32mI (260633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (270533) heap_metrics: free:0x50ac lfb:0x4400 min_free_ever:0x1aec[0m
+[0;32mI (270533) wifi_metrics: rssi:-61 min_rssi_ever:-69[0m
+[0;32mI (270633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (280633) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=20652 min_heap=6892[0m
+[0;32mI (3052) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3052) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3062) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3072) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3182) wifi:connected with IMC Lab, aid = 7, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3182) wifi:security: WPA2-PSK, phy: bgn, rssi: -58[0m
+[0;32mI (3182) wifi:pm start, type: 1[0m
+
+[0;32mI (3182) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3192) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3202) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3212) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (4232) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4232) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4232) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4232) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4242) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4252) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4252) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4262) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4272) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4272) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4282) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4302) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4312) esp_https_server: Starting server[0m
+[0;32mI (4312) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4312) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4322) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4322) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4332) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4342) esp_insights: Insights metadata changed[0m
+[0;33mW (4342) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4352) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4372) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5982) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6682) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (6892) wifi_metrics: Wi-Fi RSSI crossed threshold -60[0m
+[0;32mI (7652) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7662) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7662) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7672) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (7812) lightstick: Boot complete, Wi-Fi connected, free heap=78968[0m
+[0;32mI (7812) esp_insights: Sending data to cloud[0m
+[0;32mI (7812) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=71984 min_heap=71232[0m
+[0;32mI (7822) esp_insights: Sending data to cloud[0m
+[0;32mI (7942) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7952) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7952) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#9A7CFF","event_scene":0,"event_rev":6,"manual_effect":"MUSIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (8002) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (8842) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (9152) evt_bcast: Received event broadcast (100 bytes)[0m
+[0;32mI (9152) mode_mgr: Cached Event sequence (5 colors, rev=6) while in MANUAL[0m
+[0;33mW (9152) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (9162) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (9172) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (13002) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (17822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83372 min_heap=67164[0m
+[0;32mI (23582) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (25732) wifi_metrics: Wi-Fi RSSI crossed threshold -64[0m
+[0;32mI (26862) wifi_metrics: Wi-Fi RSSI crossed threshold -65[0m
+[0;32mI (27472) wifi_metrics: Wi-Fi RSSI crossed threshold -67[0m
+[0;32mI (27682) wifi_metrics: Wi-Fi RSSI crossed threshold -68[0m
+[0;32mI (27822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83328 min_heap=67164[0m
+[0;32mI (30532) heap_metrics: free:0x145ac lfb:0x11000 min_free_ever:0x1065c[0m
+[0;32mI (30532) wifi_metrics: Wi-Fi RSSI crossed threshold -72[0m
+[0;32mI (30532) wifi_metrics: rssi:-72 min_rssi_ever:-72[0m
+[0;32mI (37822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83368 min_heap=67164[0m
+[0;32mI (46702) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (47822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82880 min_heap=67164[0m
+[0;32mI (57822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82884 min_heap=67164[0m
+[0;32mI (60532) heap_metrics: free:0x143c4 lfb:0x11000 min_free_ever:0x1065c[0m
+[0;32mI (60532) wifi_metrics: rssi:-65 min_rssi_ever:-72[0m
+[0;32mI (67822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=81196 min_heap=67164[0m
+[0;32mI (67822) esp_insights: Sending data to cloud[0m
+[0;32mI (77822) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82804 min_heap=67164[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (383) wifi:wifi certification version: v7.0[0m
+[0;32mI (383) wifi:config NVS flash: enabled[0m
+[0;32mI (383) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (393) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (413) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi_init: accept mbox: 6[0m
+[0;32mI (423) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (463) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (463) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x222bc lfb:0x1c000 min_free_ever:0x222b8[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (583) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (633) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3053) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3053) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3063) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3073) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3183) wifi:connected with IMC Lab, aid = 7, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3183) wifi:security: WPA2-PSK, phy: bgn, rssi: -60[0m
+[0;32mI (3183) wifi:pm start, type: 1[0m
+
+[0;32mI (3183) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3193) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3203) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3213) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (4233) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4233) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4233) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4233) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4243) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4253) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4273) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4273) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4283) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4303) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4313) esp_https_server: Starting server[0m
+[0;32mI (4313) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4313) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4323) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4323) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4333) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4343) esp_insights: Insights metadata changed[0m
+[0;33mW (4343) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4373) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (6083) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (13163) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (13163) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (13163) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (13173) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (13443) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (13453) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (13453) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#9A7CFF","event_scene":0,"event_rev":6,"manual_effect":"MUSIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (13493) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (13693) lightstick: Boot complete, Wi-Fi connected, free heap=83672[0m
+[0;32mI (13693) esp_insights: Sending data to cloud[0m
+[0;32mI (13703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=74128 min_heap=73780[0m
+[0;32mI (13703) esp_insights: Sending data to cloud[0m
+[0;32mI (14673) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (14943) evt_bcast: Received event broadcast (100 bytes)[0m
+[0;32mI (14943) mode_mgr: Cached Event sequence (5 colors, rev=6) while in MANUAL[0m
+[0;33mW (14943) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (14953) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (14963) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (18493) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (23703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83356 min_heap=63708[0m
+[0;32mI (30533) heap_metrics: free:0x1459c lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (30533) wifi_metrics: rssi:-57 min_rssi_ever:-59[0m
+[0;32mI (33703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83356 min_heap=63708[0m
+[0;32mI (43703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83356 min_heap=63708[0m
+[0;32mI (53703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83356 min_heap=63708[0m
+[0;32mI (60533) heap_metrics: free:0x1459c lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (60533) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (60533) wifi_metrics: rssi:-61 min_rssi_ever:-61[0m
+[0;32mI (63703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83356 min_heap=63708[0m
+[0;32mI (73703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (73703) esp_insights: Sending data to cloud[0m
+[0;32mI (83703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83256 min_heap=63708[0m
+[0;32mI (90533) heap_metrics: free:0x14538 lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (90533) wifi_metrics: rssi:-50 min_rssi_ever:-61[0m
+[0;32mI (93703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83256 min_heap=63708[0m
+[0;32mI (103703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83256 min_heap=63708[0m
+[0;32mI (113703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83256 min_heap=63708[0m
+[0;32mI (120533) heap_metrics: free:0x14538 lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (120533) wifi_metrics: rssi:-58 min_rssi_ever:-61[0m
+[0;32mI (123703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (133703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (133703) esp_insights: Sending data to cloud[0m
+[0;32mI (143703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (150533) heap_metrics: free:0x1454c lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (150533) wifi_metrics: rssi:-54 min_rssi_ever:-61[0m
+[0;32mI (153703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (163703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (173703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83276 min_heap=63708[0m
+[0;32mI (180533) heap_metrics: free:0x1454c lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (180533) wifi_metrics: rssi:-44 min_rssi_ever:-61[0m
+[0;32mI (183703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83296 min_heap=63708[0m
+[0;32mI (193703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83296 min_heap=63708[0m
+[0;32mI (193703) esp_insights: Sending data to cloud[0m
+[0;32mI (203703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=83260 min_heap=63708[0m
+[0;32mI (210533) heap_metrics: free:0x14560 lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (210533) wifi_metrics: rssi:-51 min_rssi_ever:-61[0m
+[0;32mI (213703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82872 min_heap=63708[0m
+[0;32mI (214983) esp_rmaker_node_config: Generated Node config of length 3047[0m
+[0;32mI (223703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (233703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82788 min_heap=63708[0m
+[0;32mI (240533) heap_metrics: free:0x14388 lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (240533) wifi_metrics: rssi:-51 min_rssi_ever:-61[0m
+[0;32mI (243703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (253703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (253703) esp_insights: Sending data to cloud[0m
+[0;32mI (263703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (270533) heap_metrics: free:0x14388 lfb:0x11000 min_free_ever:0xf8dc[0m
+[0;32mI (270533) wifi_metrics: rssi:-51 min_rssi_ever:-61[0m
+[0;32mI (273703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (283703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82824 min_heap=63708[0m
+[0;32mI (293703) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82804 min_heap=63708[0m

@@ -7,6 +7,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/time.h>
 
 #include "freertos/FreeRTOS.h"
 #include "freertos/semphr.h"
@@ -143,19 +144,42 @@ static void render_frame(const led_render_state_t *st, uint32_t tick)
     uint8_t capped_v = apply_brightness_cap(st->brightness);
     uint8_t r = 0, g = 0, b = 0;
 
+    uint16_t active_hue = st->hue;
+    uint8_t active_sat = st->saturation;
+    uint32_t anim_ms = tick * 33U;
+
+    bool is_event_pattern = (st->pattern == LED_PATTERN_SOLID || st->pattern == LED_PATTERN_BREATHE ||
+                             st->pattern == LED_PATTERN_RAINBOW || st->pattern == LED_PATTERN_PULSE);
+    if (is_event_pattern && st->sequence_start_ms > 0) {
+        struct timeval tv;
+        gettimeofday(&tv, NULL);
+        if (tv.tv_sec > 1700000000L) {
+            int64_t now_epoch_ms = (int64_t)tv.tv_sec * 1000LL + (tv.tv_usec / 1000LL);
+            int64_t elapsed_ms = now_epoch_ms - st->sequence_start_ms;
+            if (elapsed_ms < 0) elapsed_ms = 0;
+            anim_ms = (uint32_t)(elapsed_ms % 86400000LL);
+        }
+    }
+
+    if (st->sequence_count > 1 && st->sequence_interval_ms >= 200 && is_event_pattern) {
+        uint32_t idx = (anim_ms / st->sequence_interval_ms) % st->sequence_count;
+        active_hue = st->sequence_colors[idx].h;
+        active_sat = st->sequence_colors[idx].s;
+    }
+
     switch (st->pattern) {
     case LED_PATTERN_SOLID:
-        ls_hsv_to_rgb(st->hue, st->saturation, capped_v, &r, &g, &b);
+        ls_hsv_to_rgb(active_hue, active_sat, capped_v, &r, &g, &b);
         for (int i = 0; i < CONFIG_LIGHTSTICK_LED_COUNT; i++) {
             led_strip_set_pixel(s_strip, i, r, g, b);
         }
         break;
 
     case LED_PATTERN_BREATHE: {
-        float phase = (tick % 80) / 80.0f;
+        float phase = (anim_ms % 2640U) / 2640.0f;
         float wave = 0.25f + 0.75f * (0.5f - 0.5f * cosf(phase * 2.0f * (float)M_PI));
         uint8_t v = (uint8_t)(capped_v * wave);
-        ls_hsv_to_rgb(st->hue, st->saturation, v, &r, &g, &b);
+        ls_hsv_to_rgb(active_hue, active_sat, v, &r, &g, &b);
         for (int i = 0; i < CONFIG_LIGHTSTICK_LED_COUNT; i++) {
             led_strip_set_pixel(s_strip, i, r, g, b);
         }
@@ -163,19 +187,19 @@ static void render_frame(const led_render_state_t *st, uint32_t tick)
     }
 
     case LED_PATTERN_RAINBOW: {
-        uint16_t base_hue = (tick * 4) % 360;
+        uint16_t base_hue = (uint16_t)((anim_ms / 8U) % 360U);
         for (int i = 0; i < CONFIG_LIGHTSTICK_LED_COUNT; i++) {
             uint16_t led_h = (base_hue + (360 * i) / CONFIG_LIGHTSTICK_LED_COUNT) % 360;
-            ls_hsv_to_rgb(led_h, st->saturation, capped_v, &r, &g, &b);
+            ls_hsv_to_rgb(led_h, active_sat, capped_v, &r, &g, &b);
             led_strip_set_pixel(s_strip, i, r, g, b);
         }
         break;
     }
 
     case LED_PATTERN_PULSE: {
-        uint32_t step = tick % 30;
+        uint32_t step = (anim_ms / 33U) % 30U;
         uint8_t v = (step < 6) ? capped_v : (uint8_t)(capped_v * 0.15f);
-        ls_hsv_to_rgb(st->hue, st->saturation, v, &r, &g, &b);
+        ls_hsv_to_rgb(active_hue, active_sat, v, &r, &g, &b);
         for (int i = 0; i < CONFIG_LIGHTSTICK_LED_COUNT; i++) {
             led_strip_set_pixel(s_strip, i, r, g, b);
         }

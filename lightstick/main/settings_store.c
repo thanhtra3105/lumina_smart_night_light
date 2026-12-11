@@ -21,6 +21,9 @@ void settings_store_get_defaults(ls_settings_t *out)
     out->manual_effect = LS_MANUAL_STATIC;
 
     out->event_color = (ls_hsv_t){ .h = 280, .s = 100, .v = 100 };
+    out->event_colors[0] = out->event_color;
+    out->event_color_count = 1;
+    out->event_interval_ms = 2000;
     out->event_scene = LS_SCENE_SOLID;
     out->event_rev = 0;
 

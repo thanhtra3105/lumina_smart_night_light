@@ -8,12 +8,13 @@ set(srcs
     "ble_proximity.c"
     "rainmaker_adapter.c"
     "insights_adapter.c"
+    "event_broadcast.c"
 )
 
 set(include_dirs "include")
 
 idf_component_register(
-    SRCS "${srcs}"
+    SRCS "event_broadcast.c" "${srcs}"
     INCLUDE_DIRS "${include_dirs}"
 )
 

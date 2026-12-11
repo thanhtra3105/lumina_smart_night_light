@@ -38,10 +38,11 @@ typedef struct __attribute__((packed)) {
     uint32_t node_id;
     uint8_t mode;
     uint8_t state;
-    uint32_t peer_id; /* PROPOSE: target peer_id; PAIRED: group leader_id */
+    uint32_t peer_id;      /* PROPOSE: target peer_id; PAIRED: group leader_id */
     uint16_t hue;
     uint8_t sat;
     uint8_t seq;
+    uint16_t prox_age_100ms; /* Time spent in PROXIMITY mode (100ms units, capped at 65535) */
 } ls_ble_beacon_t;
 
 typedef struct {
@@ -53,6 +54,7 @@ typedef struct {
     uint16_t last_hue;
     uint8_t last_sat;
     uint8_t last_seq;
+    uint16_t last_prox_age;
     int64_t enter_since_ms;
     int64_t exit_since_ms;
     int64_t last_seen_ms;
@@ -72,8 +74,10 @@ static uint32_t s_target_peer_id = 0;
 static uint32_t s_leader_id = 0;
 static prox_peer_t s_peers[MAX_PROX_PEERS];
 
+static int64_t s_prox_entered_ms = 0;
 static int64_t s_propose_start_ms = 0;
 static int64_t s_cooldown_until_ms = 0;
+static int64_t s_last_adv_refresh_ms = 0;
 static uint16_t s_shared_hue = 60;
 static uint8_t s_shared_sat = 100;
 static uint16_t s_pref_hue = 180;
@@ -116,6 +120,25 @@ static void schedule_insight_notify(bool ok, int8_t rssi, uint32_t peer_id)
     s_notify_insight_pending = true;
 }
 
+static uint16_t get_prox_age_100ms(void)
+{
+    if (s_prox_entered_ms <= 0) return 0;
+    int64_t diff_100ms = (now_ms() - s_prox_entered_ms) / 100;
+    if (diff_100ms < 0) return 0;
+    if (diff_100ms > 65535) return 65535;
+    return (uint16_t)diff_100ms;
+}
+
+static bool is_self_higher_priority(uint16_t my_age, uint16_t peer_age, uint32_t peer_id)
+{
+    /* Stick that entered PROXIMITY earlier (larger age by > 500ms) becomes Leader.
+     * If entered within ~500ms of each other, break tie using node_id. */
+    int32_t diff = (int32_t)my_age - (int32_t)peer_age;
+    if (diff > 5) return true;
+    if (diff < -5) return false;
+    return s_self_id > peer_id;
+}
+
 static void update_adv_data(void)
 {
     if (!s_ble_ready || !s_active) return;
@@ -135,6 +158,7 @@ static void update_adv_data(void)
         .hue = s_shared_hue,
         .sat = s_shared_sat,
         .seq = s_seq,
+        .prox_age_100ms = get_prox_age_100ms(),
     };
 
     struct ble_hs_adv_fields fields;
@@ -218,6 +242,7 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
     p->last_hue = b->hue;
     p->last_sat = b->sat;
     p->last_seq = b->seq;
+    p->last_prox_age = b->prox_age_100ms;
 
     int8_t filt_rssi = (int8_t)p->ema_rssi;
     int8_t exit_thresh = s_enter_thresh - PROX_HYSTERESIS_DBM;
@@ -234,16 +259,18 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
         }
     }
 
+    uint16_t my_age = get_prox_age_100ms();
     if ((t - p->last_log_ms) >= 500) {
         p->last_log_ms = t;
         const char *st_str = (s_state == PROX_STATE_PAIRED) ? "PAIRED"
                              : (s_state == PROX_STATE_PROPOSE ? "PROPOSE" : "SEARCH");
         const char *role_str = (s_state == PROX_STATE_PAIRED)
                                ? ((s_leader_id == s_self_id) ? "Leader" : "Follower")
-                               : ((s_self_id > b->node_id) ? "Leader" : "Follower");
-        ESP_LOGI(TAG, "RSSI peer=0x%08lX raw=%d ema=%d dBm (enter>=%d, exit<%d) state=%s role=%s",
+                               : (is_self_higher_priority(my_age, b->prox_age_100ms, b->node_id) ? "Leader" : "Follower");
+        ESP_LOGI(TAG, "RSSI peer=0x%08lX raw=%d ema=%d dBm (enter>=%d, exit<%d) state=%s role=%s age=%.1fs/%.1fs",
                  (unsigned long)b->node_id, (int)rssi, (int)filt_rssi,
-                 (int)s_enter_thresh, (int)exit_thresh, st_str, role_str);
+                 (int)s_enter_thresh, (int)exit_thresh, st_str, role_str,
+                 my_age / 10.0f, b->prox_age_100ms / 10.0f);
     }
 
     if (s_state == PROX_STATE_IDLE) {
@@ -267,20 +294,22 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
             return;
         }
 
-        /* Priority 2: Find the highest node_id among all nearby eligible peers */
-        uint32_t max_peer_id = b->node_id;
+        /* Priority 2: Elect Leader by who entered PROXIMITY earlier (largest prox_age_100ms),
+         * with node_id as tie-breaker if entered simultaneously. */
+        prox_peer_t *best_peer = p;
         for (int i = 0; i < MAX_PROX_PEERS; i++) {
             if (s_peers[i].in_use && (t - s_peers[i].last_seen_ms) < PROX_PEER_STALE_MS &&
                 s_peers[i].enter_since_ms > 0 && (t - s_peers[i].enter_since_ms) >= PROX_ENTER_MS) {
-                if (s_peers[i].node_id > max_peer_id) {
-                    max_peer_id = s_peers[i].node_id;
+                int32_t age_diff = (int32_t)s_peers[i].last_prox_age - (int32_t)best_peer->last_prox_age;
+                if (age_diff > 5 || (age_diff >= -5 && s_peers[i].node_id > best_peer->node_id)) {
+                    best_peer = &s_peers[i];
                 }
             }
         }
 
-        if (s_self_id > max_peer_id) {
-            /* We have the highest ID in the group -> act as Leader and PROPOSE to highest peer */
-            s_target_peer_id = max_peer_id;
+        if (is_self_higher_priority(my_age, best_peer->last_prox_age, best_peer->node_id)) {
+            /* We entered PROXIMITY earliest -> act as Leader and PROPOSE */
+            s_target_peer_id = best_peer->node_id;
             s_leader_id = s_self_id;
             s_shared_hue = s_pref_hue;
             s_shared_sat = s_pref_sat;
@@ -288,9 +317,10 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi)
             s_propose_start_ms = t;
             s_seq++;
             update_adv_data();
-            ESP_LOGI(TAG, "Leader PROPOSE -> peer 0x%08lX hue=%u (ema=%d dBm)",
-                     (unsigned long)s_target_peer_id, s_shared_hue, filt_rssi);
-        } else if (b->node_id == max_peer_id && b->state == PROX_STATE_PROPOSE && b->peer_id == s_self_id) {
+            ESP_LOGI(TAG, "Leader PROPOSE -> peer 0x%08lX hue=%u (my_age=%.1fs > peer_age=%.1fs)",
+                     (unsigned long)s_target_peer_id, s_shared_hue,
+                     my_age / 10.0f, best_peer->last_prox_age / 10.0f);
+        } else if (b->node_id == best_peer->node_id && b->state == PROX_STATE_PROPOSE && b->peer_id == s_self_id) {
             /* Accept PROPOSE from the highest-ID Leader */
             s_leader_id = b->node_id;
             s_target_peer_id = b->node_id;
@@ -457,6 +487,10 @@ static void prox_watchdog_task(void *arg)
                 }
             }
 
+            if (s_state == PROX_STATE_IDLE && (t - s_last_adv_refresh_ms) >= 1000) {
+                s_last_adv_refresh_ms = t;
+                update_adv_data();
+            }
             if (s_state == PROX_STATE_PROPOSE && (t - s_propose_start_ms) > PROX_PROPOSE_TO_MS) {
                 ESP_LOGW(TAG, "PROPOSE timeout for peer 0x%08lX", (unsigned long)s_target_peer_id);
                 insights_adapter_log_ble_pair_result(false, -100, s_target_peer_id);
@@ -508,6 +542,8 @@ void ble_proximity_set_active(bool active, int8_t rssi_threshold_dbm)
 
     s_active = active;
     if (active) {
+        s_prox_entered_ms = now_ms();
+        s_last_adv_refresh_ms = s_prox_entered_ms;
         reset_to_idle(false);
         if (s_ble_ready) {
             start_advertising();

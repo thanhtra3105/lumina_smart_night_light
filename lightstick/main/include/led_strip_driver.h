@@ -26,6 +26,10 @@ typedef struct {
     uint8_t brightness;  /* 0..100 (capped by CONFIG_LIGHTSTICK_MAX_BRIGHTNESS_PCT) */
     led_pattern_t pattern;
     uint8_t audio_level; /* 0..100 for MUSIC_SYNC */
+    ls_hsv_t sequence_colors[LS_EVENT_MAX_COLORS];
+    uint8_t sequence_count;
+    uint32_t sequence_interval_ms;
+    int64_t sequence_start_ms;
 } led_render_state_t;
 
 esp_err_t led_strip_driver_init(void);

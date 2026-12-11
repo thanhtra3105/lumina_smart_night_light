@@ -18,6 +18,7 @@
 #include "app_wifi.h"
 #include "audio_i2s.h"
 #include "ble_proximity.h"
+#include "event_broadcast.h"
 #include "insights_adapter.h"
 #include "led_strip_driver.h"
 #include "mode_manager.h"
@@ -131,6 +132,7 @@ void app_main(void)
         }
         insights_adapter_on_wifi_ready();
         s_insights_wifi_notified = true;
+        event_broadcast_start();
         allow_ble_proximity_once();
     }
 
@@ -140,6 +142,7 @@ void app_main(void)
     while (1) {
         if (s_wifi_got_ip && !s_insights_wifi_notified) {
             insights_adapter_on_wifi_ready();
+            event_broadcast_start();
             s_insights_wifi_notified = true;
         }
         char active_hex[8];
