@@ -9,6 +9,7 @@
 #include "esp_timer.h"
 #include "sdkconfig.h"
 
+#include "app_priv.h"
 #include "mode_manager.h"
 
 static const char *TAG = "mpu6050";
@@ -20,11 +21,20 @@ static const char *TAG = "mpu6050";
 #define MPU_REG_ACCEL_XOUT  0x3B
 #define MPU_REG_WHO_AM_I    0x75
 
-#define SHAKE_DELTA_G       1.35f
-#define SHAKE_PEAK_G        2.30f
+#define SHAKE_DELTA_G       0.80f
+#define SHAKE_PEAK_G        1.75f
 #define SHAKE_COOLDOWN_MS   700
 
+#define MOTION_WAKE_DELTA_G 0.12f
+#define INACTIVITY_SLEEP_MS 60000
+
 static i2c_master_dev_handle_t s_mpu_dev = NULL;
+static volatile int64_t s_last_activity_ms = 0;
+
+void mpu6050_reset_inactivity(void)
+{
+    s_last_activity_ms = esp_timer_get_time() / 1000;
+}
 
 static esp_err_t mpu_write_reg(uint8_t reg, uint8_t val)
 {
@@ -41,10 +51,15 @@ static void mpu_task(void *arg)
 {
     float prev_mag = 1.0f;
     int64_t last_shake_ms = 0;
+    int64_t last_err_ms = 0;
+    s_last_activity_ms = esp_timer_get_time() / 1000;
 
     while (1) {
         uint8_t raw[6] = {0};
-        if (mpu_read_regs(MPU_REG_ACCEL_XOUT, raw, sizeof(raw)) == ESP_OK) {
+        esp_err_t err = mpu_read_regs(MPU_REG_ACCEL_XOUT, raw, sizeof(raw));
+        int64_t now_ms = esp_timer_get_time() / 1000;
+
+        if (err == ESP_OK) {
             int16_t ax = (int16_t)((raw[0] << 8) | raw[1]);
             int16_t ay = (int16_t)((raw[2] << 8) | raw[3]);
             int16_t az = (int16_t)((raw[4] << 8) | raw[5]);
@@ -57,13 +72,28 @@ static void mpu_task(void *arg)
             float delta = fabsf(mag - prev_mag);
             prev_mag = 0.6f * prev_mag + 0.4f * mag;
 
-            int64_t now_ms = esp_timer_get_time() / 1000;
+            if (delta > MOTION_WAKE_DELTA_G) {
+                s_last_activity_ms = now_ms;
+            }
+
             if ((delta > SHAKE_DELTA_G || mag > SHAKE_PEAK_G) &&
                 (now_ms - last_shake_ms) > SHAKE_COOLDOWN_MS) {
                 last_shake_ms = now_ms;
-                ESP_LOGI(TAG, "Shake detected! (mag=%.2fg, delta=%.2fg)", mag, delta);
+                s_last_activity_ms = now_ms;
+                ESP_LOGI(TAG, ">>> SHAKE DETECTED! (mag=%.2fg, delta=%.2fg)", mag, delta);
                 mode_manager_on_shake();
             }
+
+            if ((now_ms - s_last_activity_ms) >= INACTIVITY_SLEEP_MS) {
+                ESP_LOGI(TAG, "No motion for %d s -> entering Light Sleep",
+                         INACTIVITY_SLEEP_MS / 1000);
+                app_pm_enter_light_sleep();
+                s_last_activity_ms = esp_timer_get_time() / 1000;
+                prev_mag = 1.0f;
+            }
+        } else if ((now_ms - last_err_ms) >= 2000) {
+            last_err_ms = now_ms;
+            ESP_LOGW(TAG, "MPU6050 I2C read failed: %s", esp_err_to_name(err));
         }
         vTaskDelay(pdMS_TO_TICKS(40)); /* 25 Hz polling */
     }

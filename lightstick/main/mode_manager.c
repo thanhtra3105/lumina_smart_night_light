@@ -18,6 +18,7 @@ static const char *TAG = "mode_mgr";
 static SemaphoreHandle_t s_mutex = NULL;
 static ls_settings_t s_cfg;
 static bool s_prox_paired = false;
+static bool s_sleeping = false;
 static ls_hsv_t s_prox_color = { .h = 60, .s = 100, .v = 100 };
 
 static led_pattern_t event_scene_to_pattern(ls_event_scene_t scene)
@@ -33,6 +34,19 @@ static led_pattern_t event_scene_to_pattern(ls_event_scene_t scene)
 
 static void apply_render_locked(void)
 {
+    if (s_sleeping) {
+        led_render_state_t off_render = {
+            .power = false,
+            .brightness = 0,
+            .audio_level = 0,
+        };
+        led_strip_driver_set_state(&off_render);
+        audio_i2s_set_active(false);
+        ble_proximity_set_active(false, s_cfg.proximity_threshold);
+        app_pm_lock_release();
+        return;
+    }
+
     led_render_state_t render = {
         .power = s_cfg.power,
         .brightness = s_cfg.brightness,
@@ -81,17 +95,13 @@ static void apply_render_locked(void)
     default:
         render.hue = s_cfg.personal_color.h;
         render.saturation = s_cfg.personal_color.s;
-        render.pattern = (s_cfg.manual_effect == LS_MANUAL_MUSIC)
-                             ? LED_PATTERN_MUSIC_SYNC
-                             : LED_PATTERN_SOLID;
+        render.pattern = LED_PATTERN_SOLID;
         break;
     }
 
     led_strip_driver_set_state(&render);
 
-    bool want_audio = s_cfg.power &&
-                      ((s_cfg.control_mode == LS_MODE_MUSIC) ||
-                       (s_cfg.control_mode == LS_MODE_MANUAL && s_cfg.manual_effect == LS_MANUAL_MUSIC));
+    bool want_audio = s_cfg.power && (s_cfg.control_mode == LS_MODE_MUSIC);
     audio_i2s_set_active(want_audio);
 
     bool want_ble = s_cfg.power && (s_cfg.control_mode == LS_MODE_PROXIMITY) &&
@@ -260,6 +270,16 @@ bool mode_manager_get_power(void)
     p = s_cfg.power;
     xSemaphoreGive(s_mutex);
     return p;
+}
+
+void mode_manager_set_sleeping(bool sleeping)
+{
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    if (s_sleeping != sleeping) {
+        s_sleeping = sleeping;
+        apply_render_locked();
+    }
+    xSemaphoreGive(s_mutex);
 }
 
 void mode_manager_set_brightness(uint8_t brightness)

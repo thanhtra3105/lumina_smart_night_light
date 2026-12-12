@@ -1,0 +1,648 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (374) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=100[0m
+[0;32mI (374) button: IoT Button Version: 4.2.3[0m
+[0;32mI (384) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (384) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (394) pp: pp rom version: 9387209[0m
+[0;32mI (404) net80211: net80211 rom version: 9387209[0m
+[0;32mI (404) mpu6050: gx=0.10 gy=-0.17 gz=1.00 | mag=1.02g delta=1.38g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (424) wifi:wifi driver task: 3fcb5acc, prio:23, stack:6656, core=0[0m
+[0;32mI (434) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (434) wifi:wifi certification version: v7.0[0m
+[0;32mI (434) wifi:config NVS flash: enabled[0m
+[0;32mI (434) wifi:config nano formatting: disabled[0m
+[0;32mI (444) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (444) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (454) wifi:Init management short buffer num: 32[0m
+[0;32mI (454) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (464) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (464) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (464) wifi:Init static rx buffer num: 3[0m
+[0;32mI (474) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (474) mpu6050: gx=0.11 gy=-0.15 gz=1.00 | mag=1.02g delta=0.83g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (484) wifi_init: accept mbox: 6[0m
+[0;32mI (484) wifi_init: tcpip mbox: 32[0m
+[0;32mI (494) wifi_init: udp mbox: 6[0m
+[0;32mI (494) wifi_init: tcp mbox: 6[0m
+[0;32mI (494) wifi_init: tcp tx win: 5760[0m
+[0;32mI (494) wifi_init: tcp rx win: 5760[0m
+[0;32mI (504) wifi_init: tcp mss: 1440[0m
+[0;32mI (504) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (504) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (514) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (524) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (524) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (524) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (534) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (544) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (544) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (554) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (554) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (564) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (564) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (574) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (594) heap_metrics: free:0x20e70 lfb:0x1c000 min_free_ever:0x20e6c[0m
+[0;32mI (594) esp_insights: =========================================[0m
+[0;32mI (594) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (594) esp_insights: =========================================[0m
+[1;31mE (604) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (614) app_insights: Failed to enabled insights command response[0m
+[0;32mI (614) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (624) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (624) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (634) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (644) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (644) esp_rmaker_local: Event 7[0m
+[0;32mI (654) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (694) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (694) wifi:enable tsf[0m
+[0;32mI (904) mpu6050: gx=0.11 gy=-0.15 gz=1.01 | mag=1.03g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (1304) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (1704) mpu6050: gx=0.10 gy=-0.16 gz=1.00 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (2104) mpu6050: gx=0.10 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (2504) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (2904) mpu6050: gx=0.10 gy=-0.16 gz=1.01 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (3114) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3114) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3124) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3134) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3244) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3244) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (3244) wifi:pm start, type: 1[0m
+
+[0;32mI (3254) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3254) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3314) mpu6050: gx=0.11 gy=-0.16 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (3334) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3334) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (3714) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (4114) mpu6050: gx=0.10 gy=-0.17 gz=1.00 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (4294) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4294) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4294) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4294) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4304) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4314) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4314) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4324) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4334) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4334) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4344) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4364) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4374) esp_https_server: Starting server[0m
+[0;32mI (4374) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4374) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4384) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4384) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4394) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4404) esp_insights: Insights metadata changed[0m
+[0;33mW (4404) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4414) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4434) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (4534) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (4564) wifi_metrics: Wi-Fi RSSI crossed threshold -60[0m
+[0;32mI (4934) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (5334) mpu6050: gx=0.11 gy=-0.16 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (6014) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6834) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (7234) mpu6050: gx=0.10 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (7634) mpu6050: gx=0.10 gy=-0.16 gz=1.01 | mag=1.03g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (7704) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7714) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7714) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7724) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7834) lightstick: Boot complete, Wi-Fi connected, free heap=73696[0m
+[0;32mI (7834) esp_insights: Sending data to cloud[0m
+[0;32mI (7834) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=66472 min_heap=66344[0m
+[0;32mI (7844) esp_insights: Sending data to cloud[0m
+[0;32mI (8054) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (8064) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (8064) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","event_color":"#91FF00","event_scene":3,"event_rev":3,"manual_effect":"MUSIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#FFA100"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (8094) esp_insights: Insights metadata changed[0m
+[0;32mI (8114) mpu6050: gx=0.11 gy=-0.16 gz=1.01 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (8364) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (8554) mpu6050: gx=0.11 gy=-0.16 gz=1.01 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (8564) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8874) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8874) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MANUAL[0m
+[0;33mW (8874) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8884) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8884) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (8964) mpu6050: gx=0.11 gy=-0.16 gz=1.02 | mag=1.04g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (9394) mpu6050: gx=0.10 gy=-0.16 gz=0.99 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (9794) mpu6050: gx=0.10 gy=-0.16 gz=1.01 | mag=1.03g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (10194) mpu6050: gx=0.11 gy=-0.16 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (10594) mpu6050: gx=0.11 gy=-0.17 gz=1.00 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (10994) mpu6050: gx=0.10 gy=-0.16 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (11394) mpu6050: gx=0.11 gy=-0.17 gz=1.00 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (11794) mpu6050: gx=0.10 gy=-0.16 gz=1.00 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (12194) mpu6050: gx=0.02 gy=-0.20 gz=1.55 | mag=1.56g delta=0.56g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (12594) mpu6050: gx=-0.17 gy=0.81 gz=0.56 | mag=1.00g delta=0.17g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (12994) mpu6050: gx=-0.33 gy=1.00 gz=-0.07 | mag=1.06g delta=0.08g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (13374) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (13394) mpu6050: gx=-0.55 gy=-0.33 gz=0.52 | mag=0.83g delta=0.20g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (13794) mpu6050: gx=-0.41 gy=0.90 gz=-0.24 | mag=1.01g delta=0.06g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (13954) mpu6050: gx=-0.68 gy=0.69 gz=1.17 | mag=1.52g delta=0.59g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (14394) mpu6050: gx=-0.42 gy=0.67 gz=-0.60 | mag=0.99g delta=0.14g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (14794) mpu6050: gx=-0.51 gy=0.78 gz=-0.59 | mag=1.10g delta=0.21g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (15194) mpu6050: gx=-0.61 gy=0.59 gz=-0.07 | mag=0.85g delta=0.10g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (15594) mpu6050: gx=-0.65 gy=0.39 gz=0.45 | mag=0.88g delta=0.06g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (15994) mpu6050: gx=-0.60 gy=0.44 gz=0.62 | mag=0.97g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (16394) mpu6050: gx=-0.61 gy=0.45 gz=0.62 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (16794) mpu6050: gx=-0.68 gy=0.27 gz=0.62 | mag=0.96g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (17194) mpu6050: gx=-0.55 gy=0.33 gz=0.81 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (17594) mpu6050: gx=-0.21 gy=0.11 gz=0.84 | mag=0.87g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (17844) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=78092 min_heap=59216[0m
+[0;32mI (17994) mpu6050: gx=0.22 gy=0.13 gz=1.03 | mag=1.07g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (18434) mpu6050: gx=0.14 gy=0.19 gz=1.02 | mag=1.05g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (18834) mpu6050: gx=0.12 gy=0.20 gz=0.99 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (19234) mpu6050: gx=-0.49 gy=0.15 gz=0.97 | mag=1.09g delta=0.11g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (19634) mpu6050: gx=-0.37 gy=0.20 gz=0.92 | mag=1.01g delta=0.07g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (20034) mpu6050: gx=-0.33 gy=0.35 gz=0.85 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (20434) mpu6050: gx=0.35 gy=0.20 gz=0.96 | mag=1.05g delta=0.17g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (20834) mpu6050: gx=-0.24 gy=0.68 gz=0.57 | mag=0.92g delta=0.15g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (21234) mpu6050: gx=-0.18 gy=0.82 gz=0.61 | mag=1.03g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (21634) mpu6050: gx=-0.17 gy=0.77 gz=0.61 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (22034) mpu6050: gx=-0.17 gy=0.78 gz=0.61 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (22474) mpu6050: gx=-0.18 gy=0.77 gz=0.62 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (22874) mpu6050: gx=-0.15 gy=0.75 gz=0.62 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (23274) mpu6050: gx=-0.17 gy=0.76 gz=0.61 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (23674) mpu6050: gx=-0.14 gy=0.79 gz=0.59 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (24074) mpu6050: gx=-0.15 gy=0.79 gz=0.59 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (24474) mpu6050: gx=-0.15 gy=0.78 gz=0.59 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (24874) mpu6050: gx=-0.14 gy=0.79 gz=0.58 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (25274) mpu6050: gx=-0.15 gy=0.78 gz=0.60 | mag=1.00g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (25674) mpu6050: gx=-0.15 gy=0.79 gz=0.57 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (26074) mpu6050: gx=-0.14 gy=0.79 gz=0.57 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (26514) mpu6050: gx=-0.15 gy=0.80 gz=0.58 | mag=1.00g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (26914) mpu6050: gx=-0.15 gy=0.80 gz=0.57 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (27314) mpu6050: gx=-0.14 gy=0.80 gz=0.58 | mag=1.00g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (27714) mpu6050: gx=-0.14 gy=0.80 gz=0.58 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (27844) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=78092 min_heap=59216[0m
+[0;32mI (28114) mpu6050: gx=-0.15 gy=0.80 gz=0.59 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (28514) mpu6050: gx=-0.13 gy=0.81 gz=0.58 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (28914) mpu6050: gx=-0.16 gy=0.78 gz=0.59 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29114) mpu6050: gx=0.10 gy=1.38 gz=0.61 | mag=1.51g delta=0.54g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29154) mpu6050: gx=-1.09 gy=2.08 gz=-0.05 | mag=2.35g delta=1.16g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29154) mpu6050: >>> SHAKE DETECTED! (mag=2.35g, delta=1.16g)[0m
+[0;32mI (29154) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (29164) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (29214) mpu6050: gx=0.46 gy=-2.16 gz=1.30 | mag=2.56g delta=0.91g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29254) mpu6050: gx=0.05 gy=0.04 gz=1.08 | mag=1.08g delta=0.94g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29294) mpu6050: gx=-0.11 gy=0.28 gz=0.46 | mag=0.55g delta=1.09g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29414) mpu6050: gx=-1.59 gy=1.73 gz=0.01 | mag=2.35g delta=1.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29454) mpu6050: gx=-0.42 gy=0.11 gz=0.55 | mag=0.71g delta=1.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (29614) mpu6050: gx=-0.33 gy=1.43 gz=0.78 | mag=1.67g delta=0.55g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (30014) mpu6050: gx=-0.23 gy=0.99 gz=0.70 | mag=1.23g delta=0.27g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (30414) mpu6050: gx=-0.27 gy=0.66 gz=0.67 | mag=0.98g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (30594) heap_metrics: free:0x13064 lfb:0xf800 min_free_ever:0xe750[0m
+[0;32mI (30594) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (30594) wifi_metrics: rssi:-61 min_rssi_ever:-61[0m
+[0;32mI (30814) mpu6050: gx=-0.30 gy=0.69 gz=0.63 | mag=0.98g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (30944) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (30944) esp_rmaker_time: The current time is: Sat Dec 12 10:45:20 2026 +0800[CST], DST: No.[0m
+[0;32mI (31014) mpu6050: gx=-1.31 gy=2.39 gz=0.04 | mag=2.73g delta=1.68g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31014) mpu6050: >>> SHAKE DETECTED! (mag=2.73g, delta=1.68g)[0m
+[0;32mI (31014) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (31034) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (31084) mpu6050: gx=0.15 gy=-1.61 gz=1.72 | mag=2.36g delta=0.64g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31124) mpu6050: gx=-0.30 gy=0.45 gz=0.48 | mag=0.72g delta=1.25g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31324) mpu6050: gx=-0.10 gy=0.91 gz=0.52 | mag=1.05g delta=0.56g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31364) mpu6050: gx=-0.69 gy=2.45 gz=1.02 | mag=2.74g delta=1.35g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31404) mpu6050: gx=-1.32 gy=0.39 gz=0.18 | mag=1.39g delta=0.54g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31484) mpu6050: gx=-0.40 gy=0.74 gz=0.35 | mag=0.91g delta=0.77g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (31604) mpu6050: gx=-0.26 gy=0.18 gz=0.79 | mag=0.85g delta=0.53g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (32004) mpu6050: gx=-0.41 gy=0.67 gz=0.64 | mag=1.01g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (32404) mpu6050: gx=-0.56 gy=0.50 gz=0.61 | mag=0.97g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (32844) mpu6050: gx=-0.80 gy=0.12 gz=0.47 | mag=0.93g delta=0.16g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33084) mpu6050: gx=-1.37 gy=1.21 gz=0.10 | mag=1.83g delta=0.60g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33204) mpu6050: gx=-1.41 gy=-2.90 gz=0.62 | mag=3.28g delta=1.90g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33204) mpu6050: >>> SHAKE DETECTED! (mag=3.28g, delta=1.90g)[0m
+[0;32mI (33204) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (33224) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (33354) mpu6050: gx=-0.66 gy=-3.96 gz=1.98 | mag=4.48g delta=2.45g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33394) mpu6050: gx=-1.16 gy=0.99 gz=0.18 | mag=1.54g delta=1.47g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33554) mpu6050: gx=-1.42 gy=0.95 gz=-0.01 | mag=1.71g delta=0.83g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33634) mpu6050: gx=-1.44 gy=-2.88 gz=-0.61 | mag=3.28g delta=1.22g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33674) mpu6050: gx=-0.69 gy=1.19 gz=0.47 | mag=1.46g delta=1.09g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33714) mpu6050: gx=-0.98 gy=2.53 gz=0.31 | mag=2.73g delta=0.62g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33754) mpu6050: gx=-2.71 gy=-1.17 gz=-0.05 | mag=2.95g delta=0.59g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33794) mpu6050: gx=-0.02 gy=-0.17 gz=0.73 | mag=0.75g delta=1.85g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33914) mpu6050: gx=-0.63 gy=-2.76 gz=0.44 | mag=2.86g delta=1.11g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (33914) mpu6050: >>> SHAKE DETECTED! (mag=2.86g, delta=1.11g)[0m
+[0;32mI (33914) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (33934) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (34064) mpu6050: gx=0.26 gy=-1.26 gz=1.05 | mag=1.66g delta=0.60g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (34104) mpu6050: gx=-1.14 gy=0.84 gz=0.12 | mag=1.43g delta=0.59g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (34184) mpu6050: gx=-0.70 gy=-2.38 gz=0.65 | mag=2.56g delta=0.85g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (34224) mpu6050: gx=-0.92 gy=0.99 gz=0.15 | mag=1.36g delta=0.69g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (34344) mpu6050: gx=-0.46 gy=0.19 gz=0.67 | mag=0.84g delta=0.84g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (34744) mpu6050: gx=-0.73 gy=0.37 gz=0.54 | mag=0.98g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (35144) mpu6050: gx=-0.68 gy=0.37 gz=0.57 | mag=0.96g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (35544) mpu6050: gx=-0.66 gy=0.41 gz=0.56 | mag=0.96g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (35944) mpu6050: gx=-0.69 gy=0.40 gz=0.55 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (36344) mpu6050: gx=-0.69 gy=0.43 gz=0.54 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (36744) mpu6050: gx=-0.70 gy=0.41 gz=0.54 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (37144) mpu6050: gx=-0.69 gy=0.41 gz=0.55 | mag=0.97g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (37544) mpu6050: gx=-0.69 gy=0.38 gz=0.55 | mag=0.96g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (37844) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=77888 min_heap=59216[0m
+[0;32mI (37944) mpu6050: gx=-0.68 gy=0.39 gz=0.56 | mag=0.96g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (38344) mpu6050: gx=-0.69 gy=0.41 gz=0.56 | mag=0.98g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (38744) mpu6050: gx=-0.69 gy=0.40 gz=0.56 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (39144) mpu6050: gx=-0.68 gy=0.39 gz=0.56 | mag=0.96g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (39544) mpu6050: gx=-0.66 gy=0.41 gz=0.58 | mag=0.97g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (39944) mpu6050: gx=-0.65 gy=0.33 gz=0.64 | mag=0.97g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (40344) mpu6050: gx=-0.68 gy=0.56 gz=0.67 | mag=1.10g delta=0.13g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (40744) mpu6050: gx=-0.95 gy=1.07 gz=0.64 | mag=1.57g delta=0.57g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (40944) mpu6050: gx=-0.65 gy=1.85 gz=0.85 | mag=2.14g delta=1.10g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (41104) mpu6050: gx=-0.79 gy=2.06 gz=0.65 | mag=2.30g delta=1.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (41224) mpu6050: gx=-0.63 gy=0.85 gz=0.36 | mag=1.12g delta=0.62g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (41264) mpu6050: gx=-0.71 gy=2.12 gz=0.61 | mag=2.31g delta=0.82g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (41264) mpu6050: >>> SHAKE DETECTED! (mag=2.31g, delta=0.82g)[0m
+[0;32mI (41264) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (41284) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (41454) mpu6050: gx=-0.85 gy=0.02 gz=0.55 | mag=1.01g delta=0.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (41854) mpu6050: gx=-0.79 gy=0.47 gz=0.30 | mag=0.97g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (42254) mpu6050: gx=-0.78 gy=0.55 gz=0.35 | mag=1.01g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (42654) mpu6050: gx=-0.61 gy=0.63 gz=0.41 | mag=0.97g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (43054) mpu6050: gx=-0.51 gy=0.61 gz=0.33 | mag=0.86g delta=0.11g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (43284) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (43294) lightstick: Mode changed to MUSIC[0m
+[0;32mI (43294) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (43474) mpu6050: gx=-0.58 gy=0.67 gz=0.46 | mag=1.00g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (43874) mpu6050: gx=-0.46 gy=0.68 gz=0.54 | mag=0.98g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (44274) mpu6050: gx=-0.50 gy=0.80 gz=0.48 | mag=1.06g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (44674) mpu6050: gx=-0.46 gy=0.60 gz=0.62 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (45074) mpu6050: gx=-0.43 gy=0.59 gz=0.63 | mag=0.96g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (45474) mpu6050: gx=-0.41 gy=0.64 gz=0.63 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (45874) mpu6050: gx=-0.34 gy=0.69 gz=0.63 | mag=0.99g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (46274) mpu6050: gx=-0.32 gy=0.62 gz=0.68 | mag=0.98g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (46714) mpu6050: gx=-0.40 gy=0.62 gz=0.65 | mag=0.98g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (47154) mpu6050: gx=-0.60 gy=0.48 gz=0.61 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (47554) mpu6050: gx=-0.48 gy=0.50 gz=0.71 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (47774) wifi_metrics: Wi-Fi RSSI crossed threshold -62[0m
+[0;32mI (47844) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77788 min_heap=59216[0m
+[0;32mI (47884) wifi_metrics: Wi-Fi RSSI crossed threshold -63[0m
+[0;32mI (47954) mpu6050: gx=-0.48 gy=0.52 gz=0.64 | mag=0.96g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (48054) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (48064) lightstick: Mode changed to EVENT[0m
+[0;32mI (48064) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"EVENT","personal_color":"#FF0000","active_color":"#91FF00"}}[0m
+[0;32mI (48364) mpu6050: gx=-0.50 gy=0.55 gz=0.66 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (48764) mpu6050: gx=-0.49 gy=0.53 gz=0.62 | mag=0.95g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (49164) mpu6050: gx=-0.40 gy=0.63 gz=0.60 | mag=0.96g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (49564) mpu6050: gx=-0.22 gy=0.64 gz=0.75 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (49964) mpu6050: gx=-0.22 gy=0.62 gz=0.76 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (50364) mpu6050: gx=-0.20 gy=0.62 gz=0.78 | mag=1.02g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (50764) mpu6050: gx=-0.24 gy=0.55 gz=0.68 | mag=0.91g delta=0.12g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (50904) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (50904) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (50904) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (50904) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (50914) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (50924) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (50924) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (50934) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50934) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (50944) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (50944) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (50964) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (50964) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50974) NimBLE: disc_mode=2[0m
+[0;32mI (50974) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50984) NimBLE: [0m
+
+[0;32mI (50984) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (50994) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (50994) NimBLE: duration=forever[0m
+[0;32mI (51004) NimBLE: [0m
+
+[0;32mI (51164) mpu6050: gx=-0.25 gy=0.60 gz=0.76 | mag=1.00g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (51564) mpu6050: gx=-0.26 gy=0.60 gz=0.76 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (51964) mpu6050: gx=-0.25 gy=0.60 gz=0.74 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (52054) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (52054) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (52054) NimBLE: disc_mode=2[0m
+[0;32mI (52054) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (52064) NimBLE: [0m
+
+[0;32mI (52364) mpu6050: gx=-0.25 gy=0.61 gz=0.75 | mag=1.00g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (52764) mpu6050: gx=-0.25 gy=0.60 gz=0.74 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (53114) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (53114) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (53114) NimBLE: disc_mode=2[0m
+[0;32mI (53114) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (53124) NimBLE: [0m
+
+[0;32mI (53164) mpu6050: gx=-0.26 gy=0.60 gz=0.75 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (53564) mpu6050: gx=-0.25 gy=0.61 gz=0.73 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (53964) mpu6050: gx=-0.25 gy=0.60 gz=0.75 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (54174) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54174) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54174) NimBLE: disc_mode=2[0m
+[0;32mI (54174) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54184) NimBLE: [0m
+
+[0;32mI (54364) mpu6050: gx=-0.30 gy=0.56 gz=0.98 | mag=1.17g delta=0.17g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (54694) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (54694) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54694) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (54714) lightstick: Mode changed to MANUAL[0m
+[0;32mI (54714) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (54774) mpu6050: gx=-0.28 gy=0.61 gz=0.75 | mag=1.01g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (55174) mpu6050: gx=-0.27 gy=0.61 gz=0.74 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (55574) mpu6050: gx=-0.28 gy=0.60 gz=0.73 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (55974) mpu6050: gx=-0.28 gy=0.60 gz=0.73 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (56374) mpu6050: gx=-0.29 gy=0.60 gz=0.73 | mag=0.99g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (56814) mpu6050: gx=-0.27 gy=0.60 gz=0.73 | mag=0.99g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (57214) mpu6050: gx=-0.30 gy=0.63 gz=0.74 | mag=1.02g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (57614) mpu6050: gx=-0.85 gy=0.20 gz=0.07 | mag=0.88g delta=0.24g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (57844) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=15788 min_heap=8976[0m
+[0;32mI (57894) mpu6050: gx=-1.40 gy=1.02 gz=0.62 | mag=1.84g delta=0.51g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (58094) mpu6050: gx=-0.66 gy=1.02 gz=1.30 | mag=1.78g delta=0.58g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (58494) mpu6050: gx=-0.89 gy=-0.01 gz=0.28 | mag=0.94g delta=0.20g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (58894) mpu6050: gx=-1.76 gy=-0.38 gz=-0.58 | mag=1.89g delta=0.85g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (59174) mpu6050: gx=-0.50 gy=-0.11 gz=0.39 | mag=0.64g delta=0.66g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (59574) mpu6050: gx=-0.69 gy=0.56 gz=0.26 | mag=0.93g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (59974) mpu6050: gx=-0.36 gy=1.04 gz=0.43 | mag=1.18g delta=0.05g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (60374) mpu6050: gx=0.62 gy=0.10 gz=0.78 | mag=1.00g delta=0.18g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (60594) heap_metrics: free:0x3dac lfb:0x3600 min_free_ever:0x2310[0m
+[0;32mI (60594) wifi_metrics: Wi-Fi RSSI crossed threshold -64[0m
+[0;32mI (60594) wifi_metrics: rssi:-64 min_rssi_ever:-64[0m
+[0;32mI (60774) mpu6050: gx=-0.86 gy=0.14 gz=0.39 | mag=0.96g delta=0.19g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (61174) mpu6050: gx=0.12 gy=0.42 gz=0.90 | mag=0.99g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (61574) mpu6050: gx=-0.97 gy=0.33 gz=0.58 | mag=1.18g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (61974) mpu6050: gx=-0.08 gy=-0.63 gz=1.00 | mag=1.18g delta=0.13g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62054) mpu6050: gx=-0.44 gy=-0.19 gz=0.50 | mag=0.69g delta=0.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62094) mpu6050: gx=-1.13 gy=1.28 gz=0.55 | mag=1.79g delta=0.79g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62174) mpu6050: gx=-0.78 gy=-0.46 gz=0.38 | mag=0.98g delta=0.54g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62574) mpu6050: gx=-2.45 gy=2.11 gz=-0.11 | mag=3.23g delta=1.96g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62574) mpu6050: >>> SHAKE DETECTED! (mag=3.23g, delta=1.96g)[0m
+[0;32mI (62574) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (62604) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (62644) mpu6050: gx=-1.05 gy=-0.06 gz=0.21 | mag=1.07g delta=0.98g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62764) mpu6050: gx=-0.81 gy=-0.00 gz=-0.26 | mag=0.85g delta=0.78g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (62804) mpu6050: gx=-0.58 gy=-0.30 gz=0.38 | mag=0.76g delta=0.57g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63004) mpu6050: gx=-1.28 gy=1.81 gz=0.58 | mag=2.29g delta=1.16g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63044) mpu6050: gx=-0.52 gy=0.35 gz=0.78 | mag=1.00g delta=0.59g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63124) mpu6050: gx=-1.72 gy=1.02 gz=-0.02 | mag=2.00g delta=0.69g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63244) mpu6050: gx=-0.31 gy=-0.19 gz=0.65 | mag=0.74g delta=0.58g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63404) mpu6050: gx=-0.78 gy=1.60 gz=1.34 | mag=2.22g delta=1.15g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63444) mpu6050: gx=-0.69 gy=0.01 gz=0.67 | mag=0.96g delta=0.57g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (63884) mpu6050: gx=-0.67 gy=0.36 gz=0.40 | mag=0.86g delta=0.46g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64284) mpu6050: gx=0.89 gy=1.11 gz=2.30 | mag=2.70g delta=1.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64284) mpu6050: >>> SHAKE DETECTED! (mag=2.70g, delta=1.52g)[0m
+[0;32mI (64284) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (64314) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (64354) mpu6050: gx=0.04 gy=0.30 gz=0.82 | mag=0.87g delta=0.92g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64394) mpu6050: gx=-0.25 gy=0.29 gz=0.54 | mag=0.67g delta=0.75g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64634) mpu6050: gx=-0.21 gy=0.67 gz=1.32 | mag=1.49g delta=0.55g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64794) mpu6050: gx=0.12 gy=0.24 gz=0.28 | mag=0.39g delta=0.74g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (64834) mpu6050: gx=-0.10 gy=0.47 gz=1.51 | mag=1.58g delta=0.75g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (65234) mpu6050: gx=-0.19 gy=0.40 gz=0.95 | mag=1.05g delta=0.07g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (65514) mpu6050: gx=0.13 gy=0.17 gz=5.64 | mag=5.65g delta=4.71g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (65514) mpu6050: >>> SHAKE DETECTED! (mag=5.65g, delta=4.71g)[0m
+[0;32mI (65514) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (65544) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (65584) mpu6050: gx=-0.04 gy=0.10 gz=0.93 | mag=0.93g delta=1.89g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (65624) mpu6050: gx=-0.01 gy=0.12 gz=0.90 | mag=0.90g delta=1.16g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (65664) mpu6050: gx=0.02 gy=0.18 gz=1.01 | mag=1.02g delta=0.58g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (66064) mpu6050: gx=-0.03 gy=0.15 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (66464) mpu6050: gx=0.07 gy=0.17 gz=1.38 | mag=1.40g delta=0.09g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (66584) mpu6050: gx=0.11 gy=-0.29 gz=0.73 | mag=0.80g delta=0.57g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (66624) mpu6050: gx=0.33 gy=-0.86 gz=1.39 | mag=1.66g delta=0.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (66664) mpu6050: gx=0.07 gy=-0.14 gz=0.14 | mag=0.21g delta=1.14g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (67064) mpu6050: gx=0.06 gy=-0.23 gz=-0.79 | mag=0.82g delta=0.26g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (67224) mpu6050: gx=-0.65 gy=-0.84 gz=1.24 | mag=1.63g delta=0.68g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (67584) mpu6050: gx=-0.08 gy=0.04 gz=0.86 | mag=0.86g delta=0.66g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (67704) mpu6050: gx=0.02 gy=-0.50 gz=0.15 | mag=0.53g delta=0.73g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (67844) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (67844) esp_insights: Sending data to cloud[0m
+[0;32mI (68104) mpu6050: gx=0.12 gy=-0.66 gz=-0.74 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (68504) mpu6050: gx=0.19 gy=-0.91 gz=-0.53 | mag=1.07g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (68944) mpu6050: gx=-1.05 gy=0.33 gz=0.82 | mag=1.37g delta=0.48g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (69344) mpu6050: gx=-0.23 gy=-0.77 gz=0.57 | mag=0.99g delta=0.24g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (69744) mpu6050: gx=-0.96 gy=-0.10 gz=0.79 | mag=1.25g delta=0.41g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70144) mpu6050: gx=-0.61 gy=-0.64 gz=1.05 | mag=1.37g delta=0.15g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70224) mpu6050: gx=0.11 gy=-1.28 gz=1.30 | mag=1.83g delta=0.56g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70264) mpu6050: gx=-0.48 gy=0.29 gz=-0.40 | mag=0.69g delta=0.80g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70304) mpu6050: gx=0.33 gy=-0.41 gz=-0.37 | mag=0.64g delta=0.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70544) mpu6050: gx=-1.50 gy=0.60 gz=1.02 | mag=1.91g delta=1.11g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70584) mpu6050: gx=-1.94 gy=0.21 gz=0.93 | mag=2.16g delta=0.92g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (70984) mpu6050: gx=-0.58 gy=-0.03 gz=1.03 | mag=1.19g delta=0.18g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71144) mpu6050: gx=-0.15 gy=-0.20 gz=0.62 | mag=0.67g delta=0.69g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71224) mpu6050: gx=-0.50 gy=0.09 gz=0.06 | mag=0.52g delta=0.61g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71264) mpu6050: gx=0.26 gy=-0.00 gz=-0.00 | mag=0.26g delta=0.63g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71344) mpu6050: gx=1.12 gy=-0.47 gz=1.16 | mag=1.68g delta=1.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71584) mpu6050: gx=-0.07 gy=0.08 gz=0.72 | mag=0.73g delta=0.51g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (71744) mpu6050: gx=-0.31 gy=-0.33 gz=1.91 | mag=1.96g delta=0.84g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (72144) mpu6050: gx=0.04 gy=0.02 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (72544) mpu6050: gx=0.05 gy=0.01 gz=1.04 | mag=1.04g delta=0.03g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (72944) mpu6050: gx=0.05 gy=0.01 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (73344) mpu6050: gx=0.06 gy=0.01 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (73744) mpu6050: gx=0.05 gy=-0.00 gz=1.03 | mag=1.03g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (74144) mpu6050: gx=0.05 gy=-0.01 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (74544) mpu6050: gx=0.06 gy=-0.01 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (74944) mpu6050: gx=0.05 gy=-0.00 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (75344) mpu6050: gx=0.05 gy=-0.01 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (75744) mpu6050: gx=0.05 gy=-0.01 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (76144) mpu6050: gx=0.05 gy=-0.01 gz=1.04 | mag=1.04g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (76544) mpu6050: gx=0.05 gy=-0.01 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (76984) mpu6050: gx=0.04 gy=-0.02 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (77384) mpu6050: gx=0.04 gy=-0.02 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (77784) mpu6050: gx=0.05 gy=-0.02 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (77854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (78184) mpu6050: gx=0.06 gy=-0.02 gz=1.01 | mag=1.01g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (78584) mpu6050: gx=0.05 gy=-0.02 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (78984) mpu6050: gx=0.05 gy=-0.02 gz=1.00 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (79384) mpu6050: gx=0.05 gy=-0.00 gz=1.05 | mag=1.06g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (79784) mpu6050: gx=0.04 gy=-0.02 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (80184) mpu6050: gx=0.05 gy=-0.03 gz=1.00 | mag=1.00g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (80584) mpu6050: gx=0.05 gy=-0.03 gz=1.01 | mag=1.01g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (81024) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (81424) mpu6050: gx=0.05 gy=-0.02 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (81824) mpu6050: gx=0.05 gy=-0.01 gz=1.02 | mag=1.02g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (82224) mpu6050: gx=0.04 gy=-0.02 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (82624) mpu6050: gx=0.05 gy=-0.02 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (83024) mpu6050: gx=0.05 gy=-0.03 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (83424) mpu6050: gx=0.05 gy=-0.02 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (83824) mpu6050: gx=0.04 gy=-0.03 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (84224) mpu6050: gx=0.03 gy=-0.02 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (84624) mpu6050: gx=0.05 gy=-0.03 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (85064) mpu6050: gx=0.06 gy=-0.01 gz=1.06 | mag=1.07g delta=0.05g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (85504) mpu6050: gx=0.05 gy=-0.02 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (85904) mpu6050: gx=0.04 gy=-0.02 gz=1.03 | mag=1.03g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (86304) mpu6050: gx=0.05 gy=-0.02 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (86704) mpu6050: gx=0.05 gy=-0.03 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (87104) mpu6050: gx=0.05 gy=-0.03 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (87504) mpu6050: gx=0.05 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (87854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (87904) mpu6050: gx=0.04 gy=-0.03 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (88304) mpu6050: gx=0.04 gy=-0.02 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (88704) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (89104) mpu6050: gx=0.05 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (89504) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (89904) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (90304) mpu6050: gx=0.04 gy=-0.03 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (90594) heap_metrics: free:0x3d54 lfb:0x3400 min_free_ever:0x18a0[0m
+[0;32mI (90594) wifi_metrics: rssi:-55 min_rssi_ever:-64[0m
+[0;32mI (90704) mpu6050: gx=0.04 gy=-0.03 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (91144) mpu6050: gx=0.05 gy=-0.04 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (91544) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (91944) mpu6050: gx=0.05 gy=-0.03 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (92344) mpu6050: gx=0.04 gy=-0.03 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (92744) mpu6050: gx=0.04 gy=-0.03 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (93144) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.03g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (93544) mpu6050: gx=0.03 gy=-0.04 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (93944) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (94344) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (94744) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (95144) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (95544) mpu6050: gx=0.03 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (95944) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (96344) mpu6050: gx=0.03 gy=-0.03 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (96744) mpu6050: gx=0.04 gy=-0.04 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (97184) mpu6050: gx=0.03 gy=-0.03 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (97584) mpu6050: gx=0.03 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (97854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (97984) mpu6050: gx=0.04 gy=-0.03 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (98384) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (98784) mpu6050: gx=0.04 gy=-0.04 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (99184) mpu6050: gx=0.03 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (99584) mpu6050: gx=0.03 gy=-0.03 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (99984) mpu6050: gx=0.03 gy=-0.03 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (100384) mpu6050: gx=0.04 gy=-0.04 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (100784) mpu6050: gx=0.03 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (101224) mpu6050: gx=0.03 gy=-0.04 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (101624) mpu6050: gx=0.04 gy=-0.03 gz=1.03 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (102024) mpu6050: gx=0.04 gy=-0.04 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (102424) mpu6050: gx=0.04 gy=-0.03 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (102824) mpu6050: gx=0.03 gy=-0.04 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (103224) mpu6050: gx=0.03 gy=-0.03 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (103624) mpu6050: gx=0.04 gy=-0.04 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (104024) mpu6050: gx=-0.47 gy=0.75 gz=1.32 | mag=1.59g delta=0.52g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (104104) mpu6050: gx=-0.05 gy=0.45 gz=0.49 | mag=0.67g delta=0.51g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (104504) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (104904) mpu6050: gx=0.05 gy=0.13 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (105304) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (105704) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (106104) mpu6050: gx=0.03 gy=0.11 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (106504) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (106904) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (107304) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (107704) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (107854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (108104) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (108504) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (108904) mpu6050: gx=0.04 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (109304) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (109704) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (110104) mpu6050: gx=0.04 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (110504) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (110904) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (111304) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (111704) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (112104) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (112504) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (112904) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (113344) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (113744) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (114144) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (114544) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (114944) mpu6050: gx=0.05 gy=0.12 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (115344) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (115744) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (116144) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (116544) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (116944) mpu6050: gx=0.05 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (117384) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (117784) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (117854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15700 min_heap=6304[0m
+[0;32mI (118184) mpu6050: gx=0.05 gy=0.11 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (118584) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (118984) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (119384) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (119784) mpu6050: gx=0.05 gy=0.11 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (120184) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (120584) mpu6050: gx=0.05 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (120594) heap_metrics: free:0x3d54 lfb:0x3400 min_free_ever:0x18a0[0m
+[0;32mI (120594) wifi_metrics: Wi-Fi RSSI crossed threshold -67[0m
+[0;32mI (120594) wifi_metrics: rssi:-67 min_rssi_ever:-67[0m
+[0;32mI (120984) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (121424) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (121824) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (122224) mpu6050: gx=0.05 gy=0.11 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (122624) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (123024) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (123424) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (123824) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (124224) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (124624) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (125024) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (125464) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (125864) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (126264) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (126664) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (127064) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (127464) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (127854) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15720 min_heap=6304[0m
+[0;32mI (127854) esp_insights: Sending data to cloud[0m
+[0;32mI (127864) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (128264) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (128704) mpu6050: gx=0.04 gy=0.11 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (129104) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (129504) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (129944) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (130344) mpu6050: gx=0.05 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (130744) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (131144) mpu6050: gx=0.04 gy=0.11 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (131544) mpu6050: gx=0.04 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (131944) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (132344) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (132744) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (133184) mpu6050: gx=0.04 gy=0.11 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (133624) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (134024) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (134424) mpu6050: gx=0.04 gy=0.11 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (134824) mpu6050: gx=0.05 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (135224) mpu6050: gx=0.04 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (135624) mpu6050: gx=0.05 gy=0.11 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (136024) mpu6050: gx=0.04 gy=0.12 gz=1.02 | mag=1.03g delta=0.02g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (136424) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (136824) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (137224) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (137624) mpu6050: gx=0.04 gy=0.12 gz=1.02 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (137864) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=15720 min_heap=5848[0m
+[0;32mI (138024) mpu6050: gx=0.03 gy=0.12 gz=1.00 | mag=1.00g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (138424) mpu6050: gx=0.03 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (138824) mpu6050: gx=0.03 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (139224) mpu6050: gx=0.03 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (139624) mpu6050: gx=0.04 gy=0.12 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (140024) mpu6050: gx=0.03 gy=0.12 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (140424) mpu6050: gx=0.03 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (140824) mpu6050: gx=0.03 gy=0.13 gz=1.01 | mag=1.02g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (141264) mpu6050: gx=0.02 gy=0.12 gz=1.00 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (141664) mpu6050: gx=0.03 gy=0.13 gz=0.97 | mag=0.98g delta=0.04g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (142064) mpu6050: gx=0.02 gy=0.11 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (142464) mpu6050: gx=0.03 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (142864) mpu6050: gx=0.02 gy=0.12 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (143264) mpu6050: gx=0.02 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (143664) mpu6050: gx=0.02 gy=0.12 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (144064) mpu6050: gx=0.02 gy=0.12 gz=1.01 | mag=1.01g delta=0.00g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (144464) mpu6050: gx=0.02 gy=0.12 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (144864) mpu6050: gx=0.02 gy=0.13 gz=1.01 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (145304) mpu6050: gx=0.02 gy=0.13 gz=1.00 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (145704) mpu6050: gx=0.01 gy=0.12 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (146104) mpu6050: gx=0.01 gy=0.12 gz=1.02 | mag=1.02g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (146504) mpu6050: gx=0.01 gy=0.12 gz=1.01 | mag=1.01g delta=0.01g (thr: d>1.35 or m>2.30)[0m
+[0;32mI (146944) mpu6050: gx=0.01 gy=0.13 gz=1.02 | mag=1.03g delta=0.01g (thr: d>1.35 or m>2.30)[0m

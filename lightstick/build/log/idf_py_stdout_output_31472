@@ -1,0 +1,2726 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+[0;32mI (67395) lightstick_main: Status: mode=MUSIC color=#00FF00 freeESP-ROM:esp32c3-api1-20210207[0m
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038a5e6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (25) boot: efuse block revision: v1.3[0m
+[0;32mI (29) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (60) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (73) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (86) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (109) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5f7e8h (391144) map[0m
+[0;32mI (179) esp_image: segment 1: paddr=0007f810 vaddr=3fc9b200 size=00808h (  2056) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=127ae8h (1211112) map[0m
+[0;32mI (375) esp_image: segment 3: paddr=001a7b10 vaddr=3fc9ba08 size=02f44h ( 12100) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=001aaa5c vaddr=40380000 size=1b158h (110936) load[0m
+[0;32mI (399) esp_image: segment 5: paddr=001c5bbc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (408) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (408) boot: Disabling RNG early entropy source...[0m
+[0;32mI (418) cpu_start: Unicore app[0m
+[0;32mI (427) cpu_start: Pro cpu start user code[0m
+[0;32mI (427) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (427) app_init: Application information:[0m
+[0;32mI (427) app_init: Project name:     lightstick[0m
+[0;32mI (431) app_init: App version:      1.0.0[0m
+[0;32mI (435) app_init: Compile time:     Dec 11 2026 20:03:45[0m
+[0;32mI (440) app_init: ELF file SHA256:  052fc0268...[0m
+[0;32mI (444) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (448) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (452) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (456) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (460) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (466) heap_init: At 3FCA6B10 len 000194F0 (101 KiB): RAM[0m
+[0;32mI (471) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (477) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (483) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (490) spi_flash: detected chip: generic[0m
+[0;32mI (492) spi_flash: flash io: dio[0m
+[0;32mI (496) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (502) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (508) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (513) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (531) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (532) coexist: coexist rom version 9387209[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (532) main_task: Calling app_main()[0m
+[0;32mI (532) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (552) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (552) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (562) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (582) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (582) settings_store: Loaded settings: mode=3 power=1 bright=100[0m
+[0;32mI (582) mode_mgr: Mode manager ready: mode=MUSIC power=1 bright=100[0m
+[0;32mI (582) button: IoT Button Version: 4.2.3[0m
+[0;32mI (592) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (602) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (612) pp: pp rom version: 9387209[0m
+[0;32mI (612) net80211: net80211 rom version: 9387209[0m
+[0;32mI (622) wifi:wifi driver task: 3fcb59f0, prio:23, stack:6656, core=0[0m
+[0;32mI (642) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (642) wifi:wifi certification version: v7.0[0m
+[0;32mI (642) wifi:config NVS flash: enabled[0m
+[0;32mI (642) wifi:config nano formatting: disabled[0m
+[0;32mI (642) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (652) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (652) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (662) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (672) wifi:Init static rx buffer num: 3[0m
+[0;32mI (672) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (682) wifi_init: accept mbox: 6[0m
+[0;32mI (682) wifi_init: tcpip mbox: 32[0m
+[0;32mI (682) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp tx win: 5760[0m
+[0;32mI (692) wifi_init: tcp rx win: 5760[0m
+[0;32mI (692) wifi_init: tcp mss: 1440[0m
+[0;32mI (692) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (702) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (712) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (712) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (722) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (722) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (722) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (732) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (742) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (742) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (742) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (752) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (752) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (762) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (782) heap_metrics: free:0x20f4c lfb:0x1c000 min_free_ever:0x20f48[0m
+[0;32mI (782) esp_insights: =========================================[0m
+[0;32mI (782) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (792) esp_insights: =========================================[0m
+[1;31mE (792) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (802) app_insights: Failed to enabled insights command response[0m
+[0;32mI (812) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (812) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (822) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (822) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (842) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (842) esp_rmaker_local: Event 7[0m
+[0;32mI (842) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (892) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (892) wifi:enable tsf[0m
+[0;32mI (3302) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3312) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3312) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3322) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3432) wifi:connected with IMC Lab, aid = 6, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3432) wifi:security: WPA2-PSK, phy: bgn, rssi: -58[0m
+[0;32mI (3442) wifi:pm start, type: 1[0m
+
+[0;32mI (3442) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3452) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3482) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3482) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (4482) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4482) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4482) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4482) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4492) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4502) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4502) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4512) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4522) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4522) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4532) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4552) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4552) esp_https_server: Starting server[0m
+[0;32mI (4562) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4562) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4572) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4572) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4582) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4582) esp_insights: Insights metadata changed[0m
+[0;33mW (4592) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4602) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4622) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5462) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (8322) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (8322) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (8322) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (8332) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (8622) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (8632) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (8632) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":120,"Saturation":100,"control_mode":"MUSIC","personal_color":"#00FF00","event_color":"#91FF00","event_scene":3,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#00FF00"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (8672) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (9282) lightstick: Boot complete, Wi-Fi connected, free heap=80384[0m
+[0;32mI (9282) esp_insights: Sending data to cloud[0m
+[0;32mI (9312) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=76404 min_heap=63668[0m
+[0;32mI (9312) esp_insights: Sending data to cloud[0m
+[0;32mI (10142) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (10382) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (10382) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MUSIC[0m
+[0;33mW (10382) insights_adp: Event update cached while in MUSIC mode (not applied to LED)[0m
+[0;32mI (10392) lightstick: Event cached/ignored in mode=MUSIC[0m
+[0;32mI (10402) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MUSIC","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (13682) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (15672) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (16492) wifi_metrics: Wi-Fi RSSI crossed threshold -60[0m
+[0;32mI (19312) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=78388 min_heap=63668[0m
+[0;32mI (19672) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (20602) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (20612) lightstick: Mode changed to EVENT[0m
+[0;32mI (20612) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"EVENT","personal_color":"#00FF00","active_color":"#91FF00"}}[0m
+[0;32mI (20792) wifi_metrics: Wi-Fi RSSI crossed threshold -62[0m
+[0;32mI (21002) wifi_metrics: Wi-Fi RSSI crossed threshold -63[0m
+[0;32mI (23872) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (23872) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (23872) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (23882) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (23892) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (23892) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (23902) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (23912) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (23912) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (23932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (23932) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (23932) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (23942) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (23942) NimBLE: disc_mode=2[0m
+[0;32mI (23952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (23962) NimBLE: [0m
+
+[0;32mI (23962) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (23962) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (23972) NimBLE: duration=forever[0m
+[0;32mI (23972) NimBLE: [0m
+
+[0;32mI (24382) wifi_metrics: Wi-Fi RSSI crossed threshold -64[0m
+[0;32mI (24482) wifi_metrics: Wi-Fi RSSI crossed threshold -65[0m
+[0;32mI (25032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (25032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (25032) NimBLE: disc_mode=2[0m
+[0;32mI (25032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (25042) NimBLE: [0m
+
+[0;32mI (26092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (26092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (26092) NimBLE: disc_mode=2[0m
+[0;32mI (26092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (26102) NimBLE: [0m
+
+[0;32mI (27152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (27152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (27152) NimBLE: disc_mode=2[0m
+[0;32mI (27152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (27162) NimBLE: [0m
+
+[0;32mI (28212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (28212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (28212) NimBLE: disc_mode=2[0m
+[0;32mI (28212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (28222) NimBLE: [0m
+
+[0;32mI (29272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (29272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (29272) NimBLE: disc_mode=2[0m
+[0;32mI (29272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (29282) NimBLE: [0m
+
+[0;32mI (29312) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16404 min_heap=9528[0m
+[0;32mI (30332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (30332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (30332) NimBLE: disc_mode=2[0m
+[0;32mI (30332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (30342) NimBLE: [0m
+
+[0;32mI (30782) heap_metrics: free:0x4010 lfb:0x3800 min_free_ever:0x2538[0m
+[0;32mI (30782) wifi_metrics: rssi:-62 min_rssi_ever:-65[0m
+[0;32mI (31392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (31392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (31392) NimBLE: disc_mode=2[0m
+[0;32mI (31392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (31402) NimBLE: [0m
+
+[0;32mI (32452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (32452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (32452) NimBLE: disc_mode=2[0m
+[0;32mI (32452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (32462) NimBLE: [0m
+
+[0;32mI (33512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (33512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (33512) NimBLE: disc_mode=2[0m
+[0;32mI (33512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (33522) NimBLE: [0m
+
+[0;32mI (34572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (34572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (34572) NimBLE: disc_mode=2[0m
+[0;32mI (34572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (34582) NimBLE: [0m
+
+[0;32mI (35632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (35632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (35632) NimBLE: disc_mode=2[0m
+[0;32mI (35632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (35642) NimBLE: [0m
+
+[0;32mI (36692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (36692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (36692) NimBLE: disc_mode=2[0m
+[0;32mI (36692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (36702) NimBLE: [0m
+
+[0;32mI (37752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (37752) NimBLE: disc_mode=2[0m
+[0;32mI (37752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (37762) NimBLE: [0m
+
+[0;32mI (38812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38812) NimBLE: disc_mode=2[0m
+[0;32mI (38812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38822) NimBLE: [0m
+
+[0;32mI (39312) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16408 min_heap=9528[0m
+[0;32mI (39332) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (39342) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (39342) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (39342) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (39352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39352) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (39372) lightstick: Mode changed to MANUAL[0m
+[0;32mI (39372) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (42942) esp_rmaker_param: Received params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (42942) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (42942) rmaker_adp: Write via Cloud: manual_effect[0m
+[0;32mI (43002) esp_rmaker_param: Reporting params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (47622) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (47622) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (47632) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (47632) mode_mgr: Mode change: MANUAL -> PROXIMITY[0m
+[0;32mI (47642) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47642) NimBLE: disc_mode=2[0m
+[0;32mI (47642) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47652) NimBLE: [0m
+
+[0;32mI (47662) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (47662) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (47672) NimBLE: duration=forever[0m
+[0;32mI (47672) NimBLE: [0m
+
+[0;32mI (47672) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (47692) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (47692) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (48732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (48732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (48732) NimBLE: disc_mode=2[0m
+[0;32mI (48732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (48742) NimBLE: [0m
+
+[0;32mI (49312) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16416 min_heap=8312[0m
+[0;32mI (49792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (49792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (49792) NimBLE: disc_mode=2[0m
+[0;32mI (49792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (49802) NimBLE: [0m
+
+[0;32mI (50852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50852) NimBLE: disc_mode=2[0m
+[0;32mI (50852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50862) NimBLE: [0m
+
+[0;32mI (51912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (51912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (51912) NimBLE: disc_mode=2[0m
+[0;32mI (51912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (51922) NimBLE: [0m
+
+[0;32mI (52972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (52972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (52972) NimBLE: disc_mode=2[0m
+[0;32mI (52972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (52982) NimBLE: [0m
+
+[0;32mI (53002) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=5.3s/0.0s[0m
+[0;32mI (53902) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=6.2s/1.0s[0m
+[0;32mI (54032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54032) NimBLE: disc_mode=2[0m
+[0;32mI (54032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54042) NimBLE: [0m
+
+[0;32mI (54452) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=6.8s/1.0s[0m
+[0;32mI (54962) ble_prox: RSSI peer=0x90661D24 raw=-45 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=7.3s/2.1s[0m
+[0;32mI (55092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (55092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (55092) NimBLE: disc_mode=2[0m
+[0;32mI (55092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (55102) NimBLE: [0m
+
+[0;32mI (56022) ble_prox: RSSI peer=0x90661D24 raw=-46 ema=-48 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=8.3s/3.2s[0m
+[0;32mI (56152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (56152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (56152) NimBLE: disc_mode=2[0m
+[0;32mI (56152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (56162) NimBLE: [0m
+
+[0;32mI (56772) ble_prox: RSSI peer=0x90661D24 raw=-46 ema=-48 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=9.1s/3.2s[0m
+[0;32mI (57212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (57212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (57212) NimBLE: disc_mode=2[0m
+[0;32mI (57212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (57222) NimBLE: [0m
+
+[0;32mI (57642) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=10.0s/4.2s[0m
+[0;32mI (58272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (58272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (58272) NimBLE: disc_mode=2[0m
+[0;32mI (58272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (58282) NimBLE: [0m
+
+[0;32mI (58322) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=10.6s/5.3s[0m
+[0;32mI (59202) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=11.5s/6.3s[0m
+[0;32mI (59312) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16192 min_heap=8312[0m
+[0;32mI (59332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (59332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (59332) NimBLE: disc_mode=2[0m
+[0;32mI (59332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (59342) NimBLE: [0m
+
+[0;32mI (59762) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=12.1s/6.3s[0m
+[0;32mI (60262) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=12.6s/7.4s[0m
+[0;32mI (60392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (60392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (60392) NimBLE: disc_mode=2[0m
+[0;32mI (60392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (60402) NimBLE: [0m
+
+[0;32mI (60782) heap_metrics: free:0x3f40 lfb:0x3800 min_free_ever:0x2078[0m
+[0;32mI (60782) wifi_metrics: rssi:-59 min_rssi_ever:-65[0m
+[0;32mI (60992) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=13.3s/7.4s[0m
+[0;32mI (61452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (61452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (61452) NimBLE: disc_mode=2[0m
+[0;32mI (61452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (61462) NimBLE: [0m
+
+[0;32mI (61682) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=14.0s/8.5s[0m
+[0;32mI (62202) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=14.5s/9.5s[0m
+[0;32mI (62512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (62512) NimBLE: disc_mode=2[0m
+[0;32mI (62512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (62522) NimBLE: [0m
+
+[0;32mI (62932) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=15.2s/9.5s[0m
+[0;32mI (63572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (63572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (63572) NimBLE: disc_mode=2[0m
+[0;32mI (63572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63582) NimBLE: [0m
+
+[0;32mI (63632) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=15.9s/10.6s[0m
+[0;32mI (64632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64632) NimBLE: disc_mode=2[0m
+[0;32mI (64632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64642) NimBLE: [0m
+
+[0;32mI (64692) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=17.0s/11.6s[0m
+[0;32mI (65562) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=17.9s/12.7s[0m
+[0;32mI (65692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (65692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (65692) NimBLE: disc_mode=2[0m
+[0;32mI (65692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (65702) NimBLE: [0m
+
+[0;32mI (66302) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=18.6s/12.7s[0m
+[0;32mI (66752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (66752) NimBLE: disc_mode=2[0m
+[0;32mI (66752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (66762) NimBLE: [0m
+
+[0;32mI (66812) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=19.1s/13.8s[0m
+[0;32mI (67372) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=19.7s/13.8s[0m
+[0;32mI (67812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (67812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (67812) NimBLE: disc_mode=2[0m
+[0;32mI (67812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (67822) NimBLE: [0m
+
+[0;32mI (68242) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=20.6s/14.8s[0m
+[0;32mI (68742) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=21.1s/15.9s[0m
+[0;32mI (68872) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68872) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (68872) NimBLE: disc_mode=2[0m
+[0;32mI (68872) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (68882) NimBLE: [0m
+
+[0;32mI (69302) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=21.6s/15.9s[0m
+[0;32mI (69312) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=14292 min_heap=5644[0m
+[0;32mI (69312) esp_insights: Sending data to cloud[0m
+[0;32mI (69932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (69932) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (69932) NimBLE: disc_mode=2[0m
+[0;32mI (69932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (69942) NimBLE: [0m
+
+[0;32mI (70542) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=22.9s/16.9s[0m
+[0;32mI (70992) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70992) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (70992) NimBLE: disc_mode=2[0m
+[0;32mI (70992) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (71002) NimBLE: [0m
+
+[0;32mI (71232) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=23.5s/18.0s[0m
+[0;32mI (71742) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=24.1s/19.1s[0m
+[0;32mI (72052) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (72052) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (72052) NimBLE: disc_mode=2[0m
+[0;32mI (72052) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (72062) NimBLE: [0m
+
+[0;32mI (72472) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=24.8s/19.1s[0m
+[0;32mI (72982) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=25.3s/20.1s[0m
+[0;32mI (73112) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (73112) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (73112) NimBLE: disc_mode=2[0m
+[0;32mI (73112) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (73122) NimBLE: [0m
+
+[0;32mI (73542) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=25.9s/20.1s[0m
+[0;32mI (74042) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=26.4s/21.2s[0m
+[0;32mI (74172) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (74172) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (74172) NimBLE: disc_mode=2[0m
+[0;32mI (74172) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (74182) NimBLE: [0m
+
+[0;32mI (74782) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=27.1s/21.2s[0m
+[0;32mI (75232) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (75232) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (75232) NimBLE: disc_mode=2[0m
+[0;32mI (75232) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (75242) NimBLE: [0m
+
+[0;32mI (75292) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=27.6s/22.2s[0m
+[0;32mI (75852) ble_prox: RSSI peer=0x90661D24 raw=-48 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=28.2s/22.2s[0m
+[0;32mI (76292) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (76292) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (76292) NimBLE: disc_mode=2[0m
+[0;32mI (76292) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (76302) NimBLE: [0m
+
+[0;32mI (76352) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=28.7s/23.3s[0m
+[0;32mI (77222) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=29.5s/24.4s[0m
+[0;32mI (77352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (77352) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (77352) NimBLE: disc_mode=2[0m
+[0;32mI (77352) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (77362) NimBLE: [0m
+
+[0;32mI (77952) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=30.3s/24.4s[0m
+[0;32mI (78412) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (78412) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (78412) NimBLE: disc_mode=2[0m
+[0;32mI (78412) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (78422) NimBLE: [0m
+
+[0;32mI (78652) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=31.0s/25.4s[0m
+[0;32mI (79322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16088 min_heap=5644[0m
+[0;32mI (79472) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (79472) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (79472) NimBLE: disc_mode=2[0m
+[0;32mI (79472) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (79482) NimBLE: [0m
+
+[0;32mI (79522) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=31.8s/26.5s[0m
+[0;32mI (80532) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (80532) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (80532) NimBLE: disc_mode=2[0m
+[0;32mI (80532) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (80542) NimBLE: [0m
+
+[0;32mI (80592) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=32.9s/27.5s[0m
+[0;32mI (81462) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=33.8s/28.6s[0m
+[0;32mI (81592) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (81592) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (81592) NimBLE: disc_mode=2[0m
+[0;32mI (81592) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (81602) NimBLE: [0m
+
+[0;32mI (82202) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=34.5s/28.6s[0m
+[0;32mI (82652) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (82652) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (82652) NimBLE: disc_mode=2[0m
+[0;32mI (82652) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (82662) NimBLE: [0m
+
+[0;32mI (82892) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=35.2s/29.7s[0m
+[0;32mI (83402) ble_prox: RSSI peer=0x90661D24 raw=-48 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=35.7s/30.7s[0m
+[0;32mI (83712) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (83712) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (83712) NimBLE: disc_mode=2[0m
+[0;32mI (83712) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (83722) NimBLE: [0m
+
+[0;32mI (84142) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=36.5s/30.7s[0m
+[0;32mI (84772) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (84772) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (84772) NimBLE: disc_mode=2[0m
+[0;32mI (84772) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (84782) NimBLE: [0m
+
+[0;32mI (85192) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=37.5s/31.8s[0m
+[0;32mI (85692) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=38.0s/32.8s[0m
+[0;32mI (85832) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (85832) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (85832) NimBLE: disc_mode=2[0m
+[0;32mI (85832) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (85842) NimBLE: [0m
+
+[0;32mI (86442) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=38.7s/32.8s[0m
+[0;32mI (86892) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (86892) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (86892) NimBLE: disc_mode=2[0m
+[0;32mI (86892) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (86902) NimBLE: [0m
+
+[0;32mI (86952) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=39.3s/33.9s[0m
+[0;32mI (87512) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=39.8s/33.9s[0m
+[0;32mI (87952) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (87952) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (87952) NimBLE: disc_mode=2[0m
+[0;32mI (87952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (87962) NimBLE: [0m
+
+[0;32mI (89012) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (89012) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (89012) NimBLE: disc_mode=2[0m
+[0;32mI (89012) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (89022) NimBLE: [0m
+
+[0;32mI (89072) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=41.4s/36.0s[0m
+[0;32mI (89322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16088 min_heap=5644[0m
+[0;32mI (89942) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=42.3s/37.1s[0m
+[0;32mI (90072) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (90072) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (90072) NimBLE: disc_mode=2[0m
+[0;32mI (90072) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (90082) NimBLE: [0m
+
+[0;32mI (90512) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=42.8s/37.1s[0m
+[0;32mI (90782) heap_metrics: free:0x3ed8 lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (90782) wifi_metrics: rssi:-55 min_rssi_ever:-65[0m
+[0;32mI (91132) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (91132) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (91132) NimBLE: disc_mode=2[0m
+[0;32mI (91132) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (91142) NimBLE: [0m
+
+[0;32mI (91372) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=43.7s/38.1s[0m
+[0;32mI (91882) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=44.2s/39.2s[0m
+[0;32mI (92192) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (92192) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (92192) NimBLE: disc_mode=2[0m
+[0;32mI (92192) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (92202) NimBLE: [0m
+
+[0;32mI (92622) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=44.9s/39.2s[0m
+[0;32mI (93252) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (93252) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (93252) NimBLE: disc_mode=2[0m
+[0;32mI (93252) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (93262) NimBLE: [0m
+
+[0;32mI (93302) ble_prox: RSSI peer=0x90661D24 raw=-47 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=45.6s/40.3s[0m
+[0;32mI (94182) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=46.5s/41.3s[0m
+[0;32mI (94312) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (94312) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (94312) NimBLE: disc_mode=2[0m
+[0;32mI (94312) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (94322) NimBLE: [0m
+
+[0;32mI (95372) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (95372) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (95372) NimBLE: disc_mode=2[0m
+[0;32mI (95372) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (95382) NimBLE: [0m
+
+[0;32mI (95622) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=47.9s/42.4s[0m
+[0;32mI (96122) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=48.4s/43.4s[0m
+[0;32mI (96432) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (96432) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (96432) NimBLE: disc_mode=2[0m
+[0;32mI (96432) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (96442) NimBLE: [0m
+
+[0;32mI (96672) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=49.0s/43.4s[0m
+[0;32mI (97492) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (97492) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (97492) NimBLE: disc_mode=2[0m
+[0;32mI (97492) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (97502) NimBLE: [0m
+
+[0;32mI (97552) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=49.9s/44.5s[0m
+[0;32mI (98242) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=50.6s/45.6s[0m
+[0;32mI (98552) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (98552) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (98552) NimBLE: disc_mode=2[0m
+[0;32mI (98552) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (98562) NimBLE: [0m
+
+[0;32mI (98982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=51.3s/45.6s[0m
+[0;32mI (99322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16088 min_heap=5644[0m
+[0;32mI (99482) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=51.8s/46.6s[0m
+[0;32mI (99612) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (99612) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (99612) NimBLE: disc_mode=2[0m
+[0;32mI (99612) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (99622) NimBLE: [0m
+
+[0;32mI (100232) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=52.5s/46.6s[0m
+[0;32mI (100672) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (100672) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (100672) NimBLE: disc_mode=2[0m
+[0;32mI (100672) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (100682) NimBLE: [0m
+
+[0;32mI (100902) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=53.2s/47.7s[0m
+[0;32mI (101732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (101732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (101732) NimBLE: disc_mode=2[0m
+[0;32mI (101732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (101742) NimBLE: [0m
+
+[0;32mI (102342) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=54.7s/48.7s[0m
+[0;32mI (102792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (102792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (102792) NimBLE: disc_mode=2[0m
+[0;32mI (102792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (102802) NimBLE: [0m
+
+[0;32mI (102842) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=55.2s/49.8s[0m
+[0;32mI (103722) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=56.0s/50.9s[0m
+[0;32mI (103852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (103852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (103852) NimBLE: disc_mode=2[0m
+[0;32mI (103852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (103862) NimBLE: [0m
+
+[0;32mI (104452) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=56.8s/50.9s[0m
+[0;32mI (104912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (104912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (104912) NimBLE: disc_mode=2[0m
+[0;32mI (104912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (104922) NimBLE: [0m
+
+[0;32mI (105162) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=57.5s/51.9s[0m
+[0;32mI (105972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (105972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (105972) NimBLE: disc_mode=2[0m
+[0;32mI (105972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (105982) NimBLE: [0m
+
+[0;32mI (106032) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=58.3s/53.0s[0m
+[0;32mI (106582) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=58.9s/53.0s[0m
+[0;32mI (107032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (107032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (107032) NimBLE: disc_mode=2[0m
+[0;32mI (107032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (107042) NimBLE: [0m
+
+[0;32mI (107452) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=59.8s/54.0s[0m
+[0;32mI (107972) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=60.3s/55.1s[0m
+[0;32mI (108092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (108092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (108092) NimBLE: disc_mode=2[0m
+[0;32mI (108092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (108102) NimBLE: [0m
+
+[0;32mI (108532) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=60.8s/55.1s[0m
+[0;32mI (109152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (109152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (109152) NimBLE: disc_mode=2[0m
+[0;32mI (109152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (109162) NimBLE: [0m
+
+[0;32mI (109322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16108 min_heap=5644[0m
+[0;32mI (109392) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=61.7s/56.2s[0m
+[0;32mI (110212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (110212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (110212) NimBLE: disc_mode=2[0m
+[0;32mI (110212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (110222) NimBLE: [0m
+
+[0;32mI (110452) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=62.8s/57.2s[0m
+[0;32mI (110962) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=63.3s/58.3s[0m
+[0;32mI (111272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (111272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (111272) NimBLE: disc_mode=2[0m
+[0;32mI (111272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (111282) NimBLE: [0m
+
+[0;32mI (111692) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=64.0s/58.3s[0m
+[0;32mI (112332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (112332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (112332) NimBLE: disc_mode=2[0m
+[0;32mI (112332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (112342) NimBLE: [0m
+
+[0;32mI (112382) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=64.7s/59.3s[0m
+[0;32mI (113392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (113392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (113392) NimBLE: disc_mode=2[0m
+[0;32mI (113392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (113402) NimBLE: [0m
+
+[0;32mI (113812) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=66.1s/60.4s[0m
+[0;32mI (114322) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=66.6s/61.5s[0m
+[0;32mI (114452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (114452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (114452) NimBLE: disc_mode=2[0m
+[0;32mI (114452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (114462) NimBLE: [0m
+
+[0;32mI (115052) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=67.4s/61.5s[0m
+[0;32mI (115512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (115512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (115512) NimBLE: disc_mode=2[0m
+[0;32mI (115512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (115522) NimBLE: [0m
+
+[0;32mI (115562) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=67.9s/62.5s[0m
+[0;32mI (116572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (116572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (116572) NimBLE: disc_mode=2[0m
+[0;32mI (116572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (116582) NimBLE: [0m
+
+[0;32mI (116632) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=68.9s/63.6s[0m
+[0;32mI (117322) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=69.6s/64.6s[0m
+[0;32mI (117632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (117632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (117632) NimBLE: disc_mode=2[0m
+[0;32mI (117632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (117642) NimBLE: [0m
+
+[0;32mI (118062) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=70.4s/64.6s[0m
+[0;32mI (118562) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=70.9s/65.7s[0m
+[0;32mI (118692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (118692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (118692) NimBLE: disc_mode=2[0m
+[0;32mI (118692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (118702) NimBLE: [0m
+
+[0;32mI (119292) ble_prox: RSSI peer=0x90661D24 raw=-47 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=71.6s/65.7s[0m
+[0;32mI (119322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16108 min_heap=5644[0m
+[0;32mI (119752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (119752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (119752) NimBLE: disc_mode=2[0m
+[0;32mI (119752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (119762) NimBLE: [0m
+
+[0;32mI (119992) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=72.3s/66.8s[0m
+[0;32mI (120502) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=72.8s/67.8s[0m
+[0;32mI (120782) heap_metrics: free:0x3eec lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (120782) wifi_metrics: rssi:-53 min_rssi_ever:-65[0m
+[0;32mI (120812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (120812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (120812) NimBLE: disc_mode=2[0m
+[0;32mI (120812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (120822) NimBLE: [0m
+
+[0;32mI (121432) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=73.7s/67.8s[0m
+[0;32mI (121872) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (121872) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (121872) NimBLE: disc_mode=2[0m
+[0;32mI (121872) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (121882) NimBLE: [0m
+
+[0;32mI (122292) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=74.6s/68.9s[0m
+[0;32mI (122802) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=75.1s/69.9s[0m
+[0;32mI (122932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (122932) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (122932) NimBLE: disc_mode=2[0m
+[0;32mI (122932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (122942) NimBLE: [0m
+
+[0;32mI (123542) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=75.9s/69.9s[0m
+[0;32mI (123992) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (123992) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (123992) NimBLE: disc_mode=2[0m
+[0;32mI (123992) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (124002) NimBLE: [0m
+
+[0;32mI (124222) ble_prox: RSSI peer=0x90661D24 raw=-47 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=76.5s/71.0s[0m
+[0;32mI (124732) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=77.0s/72.1s[0m
+[0;32mI (125052) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (125052) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (125052) NimBLE: disc_mode=2[0m
+[0;32mI (125052) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (125062) NimBLE: [0m
+
+[0;32mI (125482) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=77.8s/72.1s[0m
+[0;32mI (126112) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (126112) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (126112) NimBLE: disc_mode=2[0m
+[0;32mI (126112) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (126122) NimBLE: [0m
+
+[0;32mI (126532) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=78.8s/73.1s[0m
+[0;32mI (127042) ble_prox: RSSI peer=0x90661D24 raw=-48 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=79.4s/74.2s[0m
+[0;32mI (127172) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (127172) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (127172) NimBLE: disc_mode=2[0m
+[0;32mI (127172) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (127182) NimBLE: [0m
+
+[0;32mI (127602) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=79.9s/74.2s[0m
+[0;32mI (128232) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (128232) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (128232) NimBLE: disc_mode=2[0m
+[0;32mI (128232) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (128242) NimBLE: [0m
+
+[0;32mI (128472) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=80.8s/75.2s[0m
+[0;32mI (128982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=81.3s/76.3s[0m
+[0;32mI (129292) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (129292) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (129292) NimBLE: disc_mode=2[0m
+[0;32mI (129292) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (129302) NimBLE: [0m
+
+[0;32mI (129322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (129322) esp_insights: Sending data to cloud[0m
+[0;32mI (129922) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=82.2s/76.3s[0m
+[0;32mI (130352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (130352) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (130352) NimBLE: disc_mode=2[0m
+[0;32mI (130352) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (130362) NimBLE: [0m
+
+[0;32mI (131412) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (131412) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (131412) NimBLE: disc_mode=2[0m
+[0;32mI (131412) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (131422) NimBLE: [0m
+
+[0;32mI (131652) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=84.0s/78.4s[0m
+[0;32mI (132472) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (132472) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (132472) NimBLE: disc_mode=2[0m
+[0;32mI (132472) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (132482) NimBLE: [0m
+
+[0;32mI (132712) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=85.0s/79.5s[0m
+[0;32mI (133222) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=85.5s/80.5s[0m
+[0;32mI (133532) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (133532) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (133532) NimBLE: disc_mode=2[0m
+[0;32mI (133532) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (133542) NimBLE: [0m
+
+[0;32mI (133772) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=86.1s/80.5s[0m
+[0;32mI (134282) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=86.6s/81.6s[0m
+[0;32mI (134592) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (134592) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (134592) NimBLE: disc_mode=2[0m
+[0;32mI (134592) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (134602) NimBLE: [0m
+
+[0;32mI (135022) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=87.3s/81.6s[0m
+[0;32mI (135652) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (135652) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (135652) NimBLE: disc_mode=2[0m
+[0;32mI (135652) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (135662) NimBLE: [0m
+
+[0;32mI (136072) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=88.4s/82.7s[0m
+[0;32mI (136582) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=88.9s/83.7s[0m
+[0;32mI (136712) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (136712) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (136712) NimBLE: disc_mode=2[0m
+[0;32mI (136712) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (136722) NimBLE: [0m
+
+[0;32mI (137312) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=89.6s/83.7s[0m
+[0;32mI (137772) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (137772) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (137772) NimBLE: disc_mode=2[0m
+[0;32mI (137772) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (137782) NimBLE: [0m
+
+[0;32mI (138012) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=90.3s/84.8s[0m
+[0;32mI (138512) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=90.8s/85.8s[0m
+[0;32mI (138832) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (138832) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (138832) NimBLE: disc_mode=2[0m
+[0;32mI (138832) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (138842) NimBLE: [0m
+
+[0;32mI (139252) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=91.6s/85.8s[0m
+[0;32mI (139322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (139892) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (139892) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (139892) NimBLE: disc_mode=2[0m
+[0;32mI (139892) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (139902) NimBLE: [0m
+
+[0;32mI (139952) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=92.3s/86.9s[0m
+[0;32mI (140822) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=93.1s/88.0s[0m
+[0;32mI (140952) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (140952) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (140952) NimBLE: disc_mode=2[0m
+[0;32mI (140952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (140962) NimBLE: [0m
+
+[0;32mI (141382) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=93.7s/88.0s[0m
+[0;32mI (142012) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (142012) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (142012) NimBLE: disc_mode=2[0m
+[0;32mI (142012) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (142022) NimBLE: [0m
+
+[0;32mI (142262) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=94.6s/89.0s[0m
+[0;32mI (143072) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (143072) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (143072) NimBLE: disc_mode=2[0m
+[0;32mI (143072) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (143082) NimBLE: [0m
+
+[0;32mI (143132) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=95.4s/90.1s[0m
+[0;32mI (143682) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=96.0s/90.1s[0m
+[0;32mI (144132) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (144132) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (144132) NimBLE: disc_mode=2[0m
+[0;32mI (144132) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (144142) NimBLE: [0m
+
+[0;32mI (144552) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=96.9s/91.1s[0m
+[0;32mI (145192) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (145192) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (145192) NimBLE: disc_mode=2[0m
+[0;32mI (145192) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (145202) NimBLE: [0m
+
+[0;32mI (145242) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=97.6s/92.2s[0m
+[0;32mI (146252) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (146252) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (146252) NimBLE: disc_mode=2[0m
+[0;32mI (146252) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (146262) NimBLE: [0m
+
+[0;32mI (146482) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=98.8s/93.3s[0m
+[0;32mI (147182) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=99.5s/94.3s[0m
+[0;32mI (147312) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (147312) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (147312) NimBLE: disc_mode=2[0m
+[0;32mI (147312) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (147322) NimBLE: [0m
+
+[0;32mI (147912) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=100.2s/94.3s[0m
+[0;32mI (148372) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (148372) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (148372) NimBLE: disc_mode=2[0m
+[0;32mI (148372) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (148382) NimBLE: [0m
+
+[0;32mI (148422) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=100.7s/95.4s[0m
+[0;32mI (148972) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=101.3s/95.4s[0m
+[0;32mI (149322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16140 min_heap=5644[0m
+[0;32mI (149432) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (149432) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (149432) NimBLE: disc_mode=2[0m
+[0;32mI (149432) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (149442) NimBLE: [0m
+
+[0;32mI (149482) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=101.8s/96.4s[0m
+[0;32mI (150182) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=102.5s/97.5s[0m
+[0;32mI (150492) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (150492) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (150492) NimBLE: disc_mode=2[0m
+[0;32mI (150492) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (150502) NimBLE: [0m
+
+[0;32mI (150782) heap_metrics: free:0x3f0c lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (150782) wifi_metrics: rssi:-58 min_rssi_ever:-65[0m
+[0;32mI (150932) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=103.2s/97.5s[0m
+[0;32mI (151552) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (151552) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (151552) NimBLE: disc_mode=2[0m
+[0;32mI (151552) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (151562) NimBLE: [0m
+
+[0;32mI (151782) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=104.1s/98.6s[0m
+[0;32mI (152292) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=104.6s/99.6s[0m
+[0;32mI (152612) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (152612) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (152612) NimBLE: disc_mode=2[0m
+[0;32mI (152612) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (152622) NimBLE: [0m
+
+[0;32mI (152852) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=105.2s/99.6s[0m
+[0;32mI (153352) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=105.7s/100.7s[0m
+[0;32mI (153672) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (153672) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (153672) NimBLE: disc_mode=2[0m
+[0;32mI (153672) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (153682) NimBLE: [0m
+
+[0;32mI (154092) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=106.4s/100.7s[0m
+[0;32mI (154732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (154732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (154732) NimBLE: disc_mode=2[0m
+[0;32mI (154732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (154742) NimBLE: [0m
+
+[0;32mI (154782) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=107.1s/101.7s[0m
+[0;32mI (155792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (155792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (155792) NimBLE: disc_mode=2[0m
+[0;32mI (155792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (155802) NimBLE: [0m
+
+[0;32mI (156032) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=108.3s/102.8s[0m
+[0;32mI (156722) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=109.0s/103.9s[0m
+[0;32mI (156852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (156852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (156852) NimBLE: disc_mode=2[0m
+[0;32mI (156852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (156862) NimBLE: [0m
+
+[0;32mI (157462) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=109.8s/103.9s[0m
+[0;32mI (157912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (157912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (157912) NimBLE: disc_mode=2[0m
+[0;32mI (157912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (157922) NimBLE: [0m
+
+[0;32mI (157982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=110.3s/104.9s[0m
+[0;32mI (158532) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=110.8s/104.9s[0m
+[0;32mI (158972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (158972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (158972) NimBLE: disc_mode=2[0m
+[0;32mI (158972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (158982) NimBLE: [0m
+
+[0;32mI (159322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16112 min_heap=5644[0m
+[0;32mI (159392) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=111.7s/106.0s[0m
+[0;32mI (159902) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=112.2s/107.0s[0m
+[0;32mI (160032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (160032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (160032) NimBLE: disc_mode=2[0m
+[0;32mI (160032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (160042) NimBLE: [0m
+
+[0;32mI (160452) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=112.8s/107.0s[0m
+[0;32mI (161092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (161092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (161092) NimBLE: disc_mode=2[0m
+[0;32mI (161092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (161102) NimBLE: [0m
+
+[0;32mI (161332) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=113.6s/108.1s[0m
+[0;32mI (161832) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=114.1s/109.2s[0m
+[0;32mI (162152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (162152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (162152) NimBLE: disc_mode=2[0m
+[0;32mI (162152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (162162) NimBLE: [0m
+
+[0;32mI (162382) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=114.7s/109.2s[0m
+[0;32mI (162892) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=115.2s/110.2s[0m
+[0;32mI (163212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (163212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (163212) NimBLE: disc_mode=2[0m
+[0;32mI (163212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (163222) NimBLE: [0m
+
+[0;32mI (163632) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=115.9s/110.2s[0m
+[0;32mI (164272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (164272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (164272) NimBLE: disc_mode=2[0m
+[0;32mI (164272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (164282) NimBLE: [0m
+
+[0;32mI (164322) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=116.6s/111.3s[0m
+[0;32mI (165212) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=117.5s/112.3s[0m
+[0;32mI (165332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (165332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (165332) NimBLE: disc_mode=2[0m
+[0;32mI (165332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (165342) NimBLE: [0m
+
+[0;32mI (165762) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=118.1s/112.3s[0m
+[0;32mI (166392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (166392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (166392) NimBLE: disc_mode=2[0m
+[0;32mI (166392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (166402) NimBLE: [0m
+
+[0;32mI (166632) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=118.9s/113.4s[0m
+[0;32mI (167132) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=119.4s/114.5s[0m
+[0;32mI (167452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (167452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (167452) NimBLE: disc_mode=2[0m
+[0;32mI (167452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (167462) NimBLE: [0m
+
+[0;32mI (167702) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=120.0s/114.5s[0m
+[0;32mI (168512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (168512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (168512) NimBLE: disc_mode=2[0m
+[0;32mI (168512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (168522) NimBLE: [0m
+
+[0;32mI (168572) ble_prox: RSSI peer=0x90661D24 raw=-51 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=120.9s/115.5s[0m
+[0;32mI (169322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16112 min_heap=5644[0m
+[0;32mI (169442) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=121.8s/116.6s[0m
+[0;32mI (169572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (169572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (169572) NimBLE: disc_mode=2[0m
+[0;32mI (169572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (169582) NimBLE: [0m
+
+[0;32mI (170002) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=122.3s/116.6s[0m
+[0;32mI (170632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (170632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (170632) NimBLE: disc_mode=2[0m
+[0;32mI (170632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (170642) NimBLE: [0m
+
+[0;32mI (170862) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=123.2s/117.6s[0m
+[0;32mI (171372) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=123.7s/118.7s[0m
+[0;32mI (171692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (171692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (171692) NimBLE: disc_mode=2[0m
+[0;32mI (171692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (171702) NimBLE: [0m
+
+[0;32mI (172302) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=124.6s/118.7s[0m
+[0;32mI (172752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (172752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (172752) NimBLE: disc_mode=2[0m
+[0;32mI (172752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (172762) NimBLE: [0m
+
+[0;32mI (172812) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=125.1s/119.8s[0m
+[0;32mI (173812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (173812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (173812) NimBLE: disc_mode=2[0m
+[0;32mI (173812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (173822) NimBLE: [0m
+
+[0;32mI (174042) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=126.4s/120.8s[0m
+[0;32mI (174742) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=127.1s/121.9s[0m
+[0;32mI (174872) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (174872) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (174872) NimBLE: disc_mode=2[0m
+[0;32mI (174872) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (174882) NimBLE: [0m
+
+[0;32mI (175482) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=127.8s/121.9s[0m
+[0;32mI (175932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (175932) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (175932) NimBLE: disc_mode=2[0m
+[0;32mI (175932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (175942) NimBLE: [0m
+
+[0;32mI (176172) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=128.5s/122.9s[0m
+[0;32mI (176672) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=129.0s/124.0s[0m
+[0;32mI (176992) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (176992) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (176992) NimBLE: disc_mode=2[0m
+[0;32mI (176992) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (177002) NimBLE: [0m
+
+[0;32mI (177422) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=129.7s/124.0s[0m
+[0;32mI (178052) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (178052) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (178052) NimBLE: disc_mode=2[0m
+[0;32mI (178052) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (178062) NimBLE: [0m
+
+[0;32mI (178102) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=130.4s/125.1s[0m
+[0;32mI (178982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=131.3s/126.1s[0m
+[0;32mI (179112) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (179112) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (179112) NimBLE: disc_mode=2[0m
+[0;32mI (179112) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (179122) NimBLE: [0m
+
+[0;32mI (179322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16116 min_heap=5644[0m
+[0;32mI (180052) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=132.4s/127.2s[0m
+[0;32mI (180172) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (180172) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (180172) NimBLE: disc_mode=2[0m
+[0;32mI (180172) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (180182) NimBLE: [0m
+
+[0;32mI (180782) heap_metrics: free:0x3ef8 lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (180782) wifi_metrics: rssi:-62 min_rssi_ever:-65[0m
+[0;32mI (180802) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=133.1s/127.2s[0m
+[0;32mI (181232) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (181232) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (181232) NimBLE: disc_mode=2[0m
+[0;32mI (181232) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (181242) NimBLE: [0m
+
+[0;32mI (181482) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=133.8s/128.2s[0m
+[0;32mI (182292) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (182292) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (182292) NimBLE: disc_mode=2[0m
+[0;32mI (182292) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (182302) NimBLE: [0m
+
+[0;32mI (182342) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=134.7s/129.3s[0m
+[0;32mI (183032) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=135.3s/130.4s[0m
+[0;32mI (183352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (183352) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (183352) NimBLE: disc_mode=2[0m
+[0;32mI (183352) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (183362) NimBLE: [0m
+
+[0;32mI (183782) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=136.1s/130.4s[0m
+[0;32mI (184282) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=136.6s/131.4s[0m
+[0;32mI (184412) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (184412) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (184412) NimBLE: disc_mode=2[0m
+[0;32mI (184412) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (184422) NimBLE: [0m
+
+[0;32mI (185472) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (185472) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (185472) NimBLE: disc_mode=2[0m
+[0;32mI (185472) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (185482) NimBLE: [0m
+
+[0;32mI (185722) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=138.0s/132.5s[0m
+[0;32mI (186532) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (186532) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (186532) NimBLE: disc_mode=2[0m
+[0;32mI (186532) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (186542) NimBLE: [0m
+
+[0;32mI (186952) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=139.3s/133.5s[0m
+[0;32mI (187592) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (187592) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (187592) NimBLE: disc_mode=2[0m
+[0;32mI (187592) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (187602) NimBLE: [0m
+
+[0;32mI (187652) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=140.0s/134.6s[0m
+[0;32mI (188652) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (188652) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (188652) NimBLE: disc_mode=2[0m
+[0;32mI (188652) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (188662) NimBLE: [0m
+
+[0;32mI (188712) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=141.0s/135.7s[0m
+[0;32mI (189322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16120 min_heap=5644[0m
+[0;32mI (189322) esp_insights: Sending data to cloud[0m
+[0;32mI (189582) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=141.9s/136.7s[0m
+[0;32mI (189712) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (189712) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (189712) NimBLE: disc_mode=2[0m
+[0;32mI (189712) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (189722) NimBLE: [0m
+
+[0;32mI (190322) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=142.6s/136.7s[0m
+[0;32mI (190772) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (190772) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (190772) NimBLE: disc_mode=2[0m
+[0;32mI (190772) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (190782) NimBLE: [0m
+
+[0;32mI (191192) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=143.5s/137.8s[0m
+[0;32mI (191832) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (191832) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (191832) NimBLE: disc_mode=2[0m
+[0;32mI (191832) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (191842) NimBLE: [0m
+
+[0;32mI (191882) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=144.2s/138.8s[0m
+[0;32mI (192572) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=144.9s/139.9s[0m
+[0;32mI (192892) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (192892) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (192892) NimBLE: disc_mode=2[0m
+[0;32mI (192892) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (192902) NimBLE: [0m
+
+[0;32mI (193322) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=145.6s/139.9s[0m
+[0;32mI (193822) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=146.1s/141.0s[0m
+[0;32mI (193952) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (193952) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (193952) NimBLE: disc_mode=2[0m
+[0;32mI (193952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (193962) NimBLE: [0m
+
+[0;32mI (194382) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=146.7s/141.0s[0m
+[0;32mI (194892) ble_prox: RSSI peer=0x90661D24 raw=-49 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=147.2s/142.0s[0m
+[0;32mI (195012) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (195012) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (195012) NimBLE: disc_mode=2[0m
+[0;32mI (195012) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (195022) NimBLE: [0m
+
+[0;32mI (195632) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=147.9s/142.0s[0m
+[0;32mI (196072) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (196072) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (196072) NimBLE: disc_mode=2[0m
+[0;32mI (196072) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (196082) NimBLE: [0m
+
+[0;32mI (196492) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=148.8s/143.1s[0m
+[0;32mI (197132) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (197132) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (197132) NimBLE: disc_mode=2[0m
+[0;32mI (197132) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (197142) NimBLE: [0m
+
+[0;32mI (197172) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=149.5s/144.1s[0m
+[0;32mI (197872) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=150.2s/145.2s[0m
+[0;32mI (198192) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (198192) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (198192) NimBLE: disc_mode=2[0m
+[0;32mI (198192) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (198202) NimBLE: [0m
+
+[0;32mI (198622) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=150.9s/145.2s[0m
+[0;32mI (199252) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (199252) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (199252) NimBLE: disc_mode=2[0m
+[0;32mI (199252) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (199262) NimBLE: [0m
+
+[0;32mI (199322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (199492) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=151.8s/146.3s[0m
+[0;32mI (200182) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=152.5s/147.3s[0m
+[0;32mI (200312) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (200312) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (200312) NimBLE: disc_mode=2[0m
+[0;32mI (200312) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (200322) NimBLE: [0m
+
+[0;32mI (200932) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=153.2s/147.3s[0m
+[0;32mI (201372) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (201372) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (201372) NimBLE: disc_mode=2[0m
+[0;32mI (201372) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (201382) NimBLE: [0m
+
+[0;32mI (201972) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=154.3s/148.4s[0m
+[0;32mI (202432) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (202432) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (202432) NimBLE: disc_mode=2[0m
+[0;32mI (202432) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (202442) NimBLE: [0m
+
+[0;32mI (202492) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=154.8s/149.4s[0m
+[0;32mI (203052) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=155.4s/149.4s[0m
+[0;32mI (203492) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (203492) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (203492) NimBLE: disc_mode=2[0m
+[0;32mI (203492) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (203502) NimBLE: [0m
+
+[0;32mI (203922) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=156.2s/150.5s[0m
+[0;32mI (204552) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (204552) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (204552) NimBLE: disc_mode=2[0m
+[0;32mI (204552) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (204562) NimBLE: [0m
+
+[0;32mI (204782) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=157.1s/151.6s[0m
+[0;32mI (205482) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=157.8s/152.6s[0m
+[0;32mI (205612) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (205612) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (205612) NimBLE: disc_mode=2[0m
+[0;32mI (205612) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (205622) NimBLE: [0m
+
+[0;32mI (206212) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=158.5s/152.6s[0m
+[0;32mI (206672) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (206672) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (206672) NimBLE: disc_mode=2[0m
+[0;32mI (206672) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (206682) NimBLE: [0m
+
+[0;32mI (206722) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=159.0s/153.7s[0m
+[0;32mI (207282) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=159.6s/153.7s[0m
+[0;32mI (207732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (207732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (207732) NimBLE: disc_mode=2[0m
+[0;32mI (207732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (207742) NimBLE: [0m
+
+[0;32mI (207782) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=160.1s/154.7s[0m
+[0;32mI (208792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (208792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (208792) NimBLE: disc_mode=2[0m
+[0;32mI (208792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (208802) NimBLE: [0m
+
+[0;32mI (209022) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=161.3s/155.8s[0m
+[0;32mI (209322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16140 min_heap=5644[0m
+[0;32mI (209722) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=162.0s/156.9s[0m
+[0;32mI (209852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (209852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (209852) NimBLE: disc_mode=2[0m
+[0;32mI (209852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (209862) NimBLE: [0m
+
+[0;32mI (210452) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=162.8s/156.9s[0m
+[0;32mI (210782) heap_metrics: free:0x3f08 lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (210782) wifi_metrics: rssi:-63 min_rssi_ever:-65[0m
+[0;32mI (210912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (210912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (210912) NimBLE: disc_mode=2[0m
+[0;32mI (210912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (210922) NimBLE: [0m
+
+[0;32mI (210962) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=163.3s/157.9s[0m
+[0;32mI (211512) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=163.8s/157.9s[0m
+[0;32mI (211972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (211972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (211972) NimBLE: disc_mode=2[0m
+[0;32mI (211972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (211982) NimBLE: [0m
+
+[0;32mI (212032) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=164.3s/159.0s[0m
+[0;32mI (212712) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=165.0s/160.0s[0m
+[0;32mI (213032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (213032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (213032) NimBLE: disc_mode=2[0m
+[0;32mI (213032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (213042) NimBLE: [0m
+
+[0;32mI (213462) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=165.8s/160.0s[0m
+[0;32mI (213962) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=166.3s/161.1s[0m
+[0;32mI (214092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (214092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (214092) NimBLE: disc_mode=2[0m
+[0;32mI (214092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (214102) NimBLE: [0m
+
+[0;32mI (215022) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=167.3s/162.2s[0m
+[0;32mI (215152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (215152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (215152) NimBLE: disc_mode=2[0m
+[0;32mI (215152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (215162) NimBLE: [0m
+
+[0;32mI (215772) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=168.1s/162.2s[0m
+[0;32mI (216212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (216212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (216212) NimBLE: disc_mode=2[0m
+[0;32mI (216212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (216222) NimBLE: [0m
+
+[0;32mI (216452) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=168.8s/163.2s[0m
+[0;32mI (216952) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=169.3s/164.3s[0m
+[0;32mI (217272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (217272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (217272) NimBLE: disc_mode=2[0m
+[0;32mI (217272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (217282) NimBLE: [0m
+
+[0;32mI (217692) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=170.0s/164.3s[0m
+[0;32mI (218332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (218332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (218332) NimBLE: disc_mode=2[0m
+[0;32mI (218332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (218342) NimBLE: [0m
+
+[0;32mI (218372) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=170.7s/165.3s[0m
+[0;32mI (219252) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=171.6s/166.4s[0m
+[0;32mI (219322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (219392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (219392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (219392) NimBLE: disc_mode=2[0m
+[0;32mI (219392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (219402) NimBLE: [0m
+
+[0;32mI (219982) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=172.3s/166.4s[0m
+[0;32mI (220452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (220452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (220452) NimBLE: disc_mode=2[0m
+[0;32mI (220452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (220462) NimBLE: [0m
+
+[0;32mI (220692) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=173.0s/167.5s[0m
+[0;32mI (221192) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=173.5s/168.5s[0m
+[0;32mI (221512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (221512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (221512) NimBLE: disc_mode=2[0m
+[0;32mI (221512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (221522) NimBLE: [0m
+
+[0;32mI (221752) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=174.1s/168.5s[0m
+[0;32mI (222262) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=174.6s/169.6s[0m
+[0;32mI (222572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (222572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (222572) NimBLE: disc_mode=2[0m
+[0;32mI (222572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (222582) NimBLE: [0m
+
+[0;32mI (222992) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=175.3s/169.6s[0m
+[0;32mI (223632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (223632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (223632) NimBLE: disc_mode=2[0m
+[0;32mI (223632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (223642) NimBLE: [0m
+
+[0;32mI (223682) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=176.0s/170.6s[0m
+[0;32mI (224562) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=176.9s/171.7s[0m
+[0;32mI (224692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (224692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (224692) NimBLE: disc_mode=2[0m
+[0;32mI (224692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (224702) NimBLE: [0m
+
+[0;32mI (225122) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=177.4s/171.7s[0m
+[0;32mI (225752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (225752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (225752) NimBLE: disc_mode=2[0m
+[0;32mI (225752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (225762) NimBLE: [0m
+
+[0;32mI (225982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=178.3s/172.8s[0m
+[0;32mI (226492) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=178.8s/173.8s[0m
+[0;32mI (226812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (226812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (226812) NimBLE: disc_mode=2[0m
+[0;32mI (226812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (226822) NimBLE: [0m
+
+[0;32mI (227052) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=179.4s/173.8s[0m
+[0;32mI (227552) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=179.9s/174.9s[0m
+[0;32mI (227872) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (227872) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (227872) NimBLE: disc_mode=2[0m
+[0;32mI (227872) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (227882) NimBLE: [0m
+
+[0;32mI (228302) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=180.6s/174.9s[0m
+[0;32mI (228932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (228932) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (228932) NimBLE: disc_mode=2[0m
+[0;32mI (228932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (228942) NimBLE: [0m
+
+[0;32mI (228982) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=181.3s/175.9s[0m
+[0;32mI (229322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (229862) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=182.2s/177.0s[0m
+[0;32mI (229992) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (229992) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (229992) NimBLE: disc_mode=2[0m
+[0;32mI (229992) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (230002) NimBLE: [0m
+
+[0;32mI (230422) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=182.7s/177.0s[0m
+[0;32mI (231052) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (231052) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (231052) NimBLE: disc_mode=2[0m
+[0;32mI (231052) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (231062) NimBLE: [0m
+
+[0;32mI (231292) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=183.6s/178.1s[0m
+[0;32mI (231792) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=184.1s/179.1s[0m
+[0;32mI (232112) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (232112) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (232112) NimBLE: disc_mode=2[0m
+[0;32mI (232112) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (232122) NimBLE: [0m
+
+[0;32mI (232532) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=184.8s/179.1s[0m
+[0;32mI (233172) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (233172) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (233172) NimBLE: disc_mode=2[0m
+[0;32mI (233172) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (233182) NimBLE: [0m
+
+[0;32mI (233222) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=185.5s/180.2s[0m
+[0;32mI (234092) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=186.4s/181.2s[0m
+[0;32mI (234232) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (234232) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (234232) NimBLE: disc_mode=2[0m
+[0;32mI (234232) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (234242) NimBLE: [0m
+
+[0;32mI (234652) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=187.0s/181.2s[0m
+[0;32mI (235162) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=187.5s/182.3s[0m
+[0;32mI (235292) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (235292) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (235292) NimBLE: disc_mode=2[0m
+[0;32mI (235292) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (235302) NimBLE: [0m
+
+[0;32mI (235902) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=188.2s/182.3s[0m
+[0;32mI (236352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (236352) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (236352) NimBLE: disc_mode=2[0m
+[0;32mI (236352) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (236362) NimBLE: [0m
+
+[0;32mI (236402) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=188.7s/183.4s[0m
+[0;32mI (237092) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=189.4s/184.4s[0m
+[0;32mI (237412) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (237412) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (237412) NimBLE: disc_mode=2[0m
+[0;32mI (237412) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (237422) NimBLE: [0m
+
+[0;32mI (237832) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=190.1s/184.4s[0m
+[0;32mI (238472) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (238472) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (238472) NimBLE: disc_mode=2[0m
+[0;32mI (238472) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (238482) NimBLE: [0m
+
+[0;32mI (238522) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=190.8s/185.5s[0m
+[0;32mI (239322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16140 min_heap=5644[0m
+[0;32mI (239402) ble_prox: RSSI peer=0x90661D24 raw=-48 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=191.7s/186.5s[0m
+[0;32mI (239532) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (239532) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (239532) NimBLE: disc_mode=2[0m
+[0;32mI (239532) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (239542) NimBLE: [0m
+
+[0;32mI (240142) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=192.5s/186.5s[0m
+[0;32mI (240592) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (240592) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (240592) NimBLE: disc_mode=2[0m
+[0;32mI (240592) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (240602) NimBLE: [0m
+
+[0;32mI (240782) heap_metrics: free:0x3f0c lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (240782) wifi_metrics: rssi:-64 min_rssi_ever:-65[0m
+[0;32mI (240832) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=193.1s/187.6s[0m
+[0;32mI (241332) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=193.6s/188.7s[0m
+[0;32mI (241652) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (241652) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (241652) NimBLE: disc_mode=2[0m
+[0;32mI (241652) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (241662) NimBLE: [0m
+
+[0;32mI (242272) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=194.6s/188.7s[0m
+[0;32mI (242712) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (242712) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (242712) NimBLE: disc_mode=2[0m
+[0;32mI (242712) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (242722) NimBLE: [0m
+
+[0;32mI (243142) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=195.5s/189.7s[0m
+[0;32mI (243772) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (243772) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (243772) NimBLE: disc_mode=2[0m
+[0;32mI (243772) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (243782) NimBLE: [0m
+
+[0;32mI (243842) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=196.2s/190.8s[0m
+[0;32mI (244702) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=197.0s/191.8s[0m
+[0;32mI (244832) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (244832) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (244832) NimBLE: disc_mode=2[0m
+[0;32mI (244832) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (244842) NimBLE: [0m
+
+[0;32mI (245432) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=197.7s/191.8s[0m
+[0;32mI (245892) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (245892) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (245892) NimBLE: disc_mode=2[0m
+[0;32mI (245892) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (245902) NimBLE: [0m
+
+[0;32mI (245942) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=198.3s/192.9s[0m
+[0;32mI (246502) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=198.8s/192.9s[0m
+[0;32mI (246952) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (246952) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (246952) NimBLE: disc_mode=2[0m
+[0;32mI (246952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (246962) NimBLE: [0m
+
+[0;32mI (247012) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=199.3s/194.0s[0m
+[0;32mI (247882) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=200.2s/195.0s[0m
+[0;32mI (248012) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (248012) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (248012) NimBLE: disc_mode=2[0m
+[0;32mI (248012) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (248022) NimBLE: [0m
+
+[0;32mI (248432) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=200.7s/195.0s[0m
+[0;32mI (249072) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (249072) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (249072) NimBLE: disc_mode=2[0m
+[0;32mI (249072) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (249082) NimBLE: [0m
+
+[0;32mI (249312) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=201.6s/196.1s[0m
+[0;32mI (249322) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16140 min_heap=5644[0m
+[0;32mI (249322) esp_insights: Sending data to cloud[0m
+[0;32mI (249812) ble_prox: RSSI peer=0x90661D24 raw=-48 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=202.1s/197.1s[0m
+[0;32mI (250132) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (250132) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (250132) NimBLE: disc_mode=2[0m
+[0;32mI (250132) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (250142) NimBLE: [0m
+
+[0;32mI (250752) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=203.1s/197.1s[0m
+[0;32mI (251192) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (251192) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (251192) NimBLE: disc_mode=2[0m
+[0;32mI (251192) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (251202) NimBLE: [0m
+
+[0;32mI (251262) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=203.6s/198.2s[0m
+[0;32mI (252252) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (252252) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (252252) NimBLE: disc_mode=2[0m
+[0;32mI (252252) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (252262) NimBLE: [0m
+
+[0;32mI (252482) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=204.8s/199.3s[0m
+[0;32mI (253172) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=205.5s/200.3s[0m
+[0;32mI (253312) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (253312) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (253312) NimBLE: disc_mode=2[0m
+[0;32mI (253312) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (253322) NimBLE: [0m
+
+[0;32mI (254372) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (254372) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (254372) NimBLE: disc_mode=2[0m
+[0;32mI (254372) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (254382) NimBLE: [0m
+
+[0;32mI (254432) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=206.7s/201.4s[0m
+[0;32mI (255112) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=207.4s/202.4s[0m
+[0;32mI (255432) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (255432) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (255432) NimBLE: disc_mode=2[0m
+[0;32mI (255432) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (255442) NimBLE: [0m
+
+[0;32mI (255842) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=208.2s/202.4s[0m
+[0;32mI (256492) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (256492) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (256492) NimBLE: disc_mode=2[0m
+[0;32mI (256492) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (256502) NimBLE: [0m
+
+[0;32mI (256552) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=208.9s/203.5s[0m
+[0;32mI (257422) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=209.7s/204.6s[0m
+[0;32mI (257552) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (257552) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (257552) NimBLE: disc_mode=2[0m
+[0;32mI (257552) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (257562) NimBLE: [0m
+
+[0;32mI (257982) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=210.3s/204.6s[0m
+[0;32mI (258612) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (258612) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (258612) NimBLE: disc_mode=2[0m
+[0;32mI (258612) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (258622) NimBLE: [0m
+
+[0;32mI (258852) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=211.2s/205.6s[0m
+[0;32mI (259332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (259352) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=211.7s/206.7s[0m
+[0;32mI (259672) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (259672) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (259672) NimBLE: disc_mode=2[0m
+[0;32mI (259672) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (259682) NimBLE: [0m
+
+[0;32mI (259912) ble_prox: RSSI peer=0x90661D24 raw=-51 ema=-51 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=212.2s/206.7s[0m
+[0;32mI (260412) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=212.7s/207.7s[0m
+[0;32mI (260732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (260732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (260732) NimBLE: disc_mode=2[0m
+[0;32mI (260732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (260742) NimBLE: [0m
+
+[0;32mI (261162) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=213.5s/207.7s[0m
+[0;32mI (261792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (261792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (261792) NimBLE: disc_mode=2[0m
+[0;32mI (261792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (261802) NimBLE: [0m
+
+[0;32mI (261852) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=214.2s/208.8s[0m
+[0;32mI (262722) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=215.0s/209.9s[0m
+[0;32mI (262852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (262852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (262852) NimBLE: disc_mode=2[0m
+[0;32mI (262852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (262862) NimBLE: [0m
+
+[0;32mI (263462) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=215.8s/209.9s[0m
+[0;32mI (263912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (263912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (263912) NimBLE: disc_mode=2[0m
+[0;32mI (263912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (263922) NimBLE: [0m
+
+[0;32mI (264152) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=216.5s/210.9s[0m
+[0;32mI (264652) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=217.0s/212.0s[0m
+[0;32mI (264972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (264972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (264972) NimBLE: disc_mode=2[0m
+[0;32mI (264972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (264982) NimBLE: [0m
+
+[0;32mI (265392) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=217.7s/212.0s[0m
+[0;32mI (266032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (266032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (266032) NimBLE: disc_mode=2[0m
+[0;32mI (266032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (266042) NimBLE: [0m
+
+[0;32mI (266082) ble_prox: RSSI peer=0x90661D24 raw=-52 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=218.4s/213.0s[0m
+[0;32mI (267092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (267092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (267092) NimBLE: disc_mode=2[0m
+[0;32mI (267092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (267102) NimBLE: [0m
+
+[0;32mI (267322) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=219.6s/214.1s[0m
+[0;32mI (268012) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=220.3s/215.2s[0m
+[0;32mI (268152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (268152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (268152) NimBLE: disc_mode=2[0m
+[0;32mI (268152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (268162) NimBLE: [0m
+
+[0;32mI (268752) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=221.1s/215.2s[0m
+[0;32mI (269212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (269212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (269212) NimBLE: disc_mode=2[0m
+[0;32mI (269212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (269222) NimBLE: [0m
+
+I (269332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644
+[0;32mI (269452) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=221.8s/216.2s[0m
+[0;32mI (269962) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-53 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=222.3s/217.3s[0m
+[0;32mI (270272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (270272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (270272) NimBLE: disc_mode=2[0m
+[0;32mI (270272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (270282) NimBLE: [0m
+
+[0;32mI (270522) ble_prox: RSSI peer=0x90661D24 raw=-44 ema=-50 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=222.8s/217.3s[0m
+[0;32mI (270782) heap_metrics: free:0x3f0c lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (270782) wifi_metrics: rssi:-60 min_rssi_ever:-65[0m
+[0;32mI (271332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (271332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (271332) NimBLE: disc_mode=2[0m
+[0;32mI (271332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (271342) NimBLE: [0m
+
+[0;32mI (271382) ble_prox: RSSI peer=0x90661D24 raw=-53 ema=-52 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=223.7s/218.3s[0m
+[0;32mI (272262) ble_prox: RSSI peer=0x90661D24 raw=-56 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=224.6s/219.4s[0m
+[0;32mI (272392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (272392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (272392) NimBLE: disc_mode=2[0m
+[0;32mI (272392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (272402) NimBLE: [0m
+
+[0;32mI (272822) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=225.1s/219.4s[0m
+[0;32mI (273322) ble_prox: RSSI peer=0x90661D24 raw=-54 ema=-54 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=225.6s/220.5s[0m
+[0;32mI (273452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (273452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (273452) NimBLE: disc_mode=2[0m
+[0;32mI (273452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (273462) NimBLE: [0m
+
+[0;32mI (274062) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=226.4s/220.5s[0m
+[0;32mI (274512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (274512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (274512) NimBLE: disc_mode=2[0m
+[0;32mI (274512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (274522) NimBLE: [0m
+
+[0;32mI (275122) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=227.4s/221.5s[0m
+[0;32mI (275572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (275572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (275572) NimBLE: disc_mode=2[0m
+[0;32mI (275572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (275582) NimBLE: [0m
+
+[0;32mI (275622) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=227.9s/222.6s[0m
+[0;32mI (276502) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=228.8s/223.6s[0m
+[0;32mI (276632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (276632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (276632) NimBLE: disc_mode=2[0m
+[0;32mI (276632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (276642) NimBLE: [0m
+
+[0;32mI (277572) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-55 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=229.9s/224.7s[0m
+[0;32mI (277692) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (277692) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (277692) NimBLE: disc_mode=2[0m
+[0;32mI (277692) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (277702) NimBLE: [0m
+
+[0;32mI (278302) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-56 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=230.6s/224.7s[0m
+[0;32mI (278752) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (278752) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (278752) NimBLE: disc_mode=2[0m
+[0;32mI (278752) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (278762) NimBLE: [0m
+
+[0;32mI (278992) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=231.3s/225.8s[0m
+[0;32mI (279332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16140 min_heap=5644[0m
+[0;32mI (279492) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-58 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=231.8s/226.8s[0m
+[0;32mI (279812) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (279812) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (279812) NimBLE: disc_mode=2[0m
+[0;32mI (279812) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (279822) NimBLE: [0m
+
+[0;32mI (280242) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=232.6s/226.8s[0m
+[0;32mI (280872) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (280872) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (280872) NimBLE: disc_mode=2[0m
+[0;32mI (280872) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (280882) NimBLE: [0m
+
+[0;32mI (280922) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-57 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=233.2s/227.9s[0m
+[0;32mI (281802) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-58 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=234.1s/228.9s[0m
+[0;32mI (281932) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (281932) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (281932) NimBLE: disc_mode=2[0m
+[0;32mI (281932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (281942) NimBLE: [0m
+
+[0;32mI (282862) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=235.2s/230.0s[0m
+[0;32mI (282992) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (282992) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (282992) NimBLE: disc_mode=2[0m
+[0;32mI (282992) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (283002) NimBLE: [0m
+
+[0;32mI (283602) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=235.9s/230.0s[0m
+[0;32mI (284052) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (284052) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (284052) NimBLE: disc_mode=2[0m
+[0;32mI (284052) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (284062) NimBLE: [0m
+
+[0;32mI (284802) ble_prox: RSSI peer=0x90661D24 raw=-77 ema=-63 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=237.1s/232.1s[0m
+[0;32mI (285112) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (285112) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (285112) NimBLE: disc_mode=2[0m
+[0;32mI (285112) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (285122) NimBLE: [0m
+
+[0;32mI (285532) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=237.8s/232.1s[0m
+[0;32mI (286042) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=238.4s/233.2s[0m
+[0;32mI (286172) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (286172) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (286172) NimBLE: disc_mode=2[0m
+[0;32mI (286172) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (286182) NimBLE: [0m
+
+[0;32mI (286592) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-58 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=238.9s/233.2s[0m
+[0;32mI (287102) ble_prox: RSSI peer=0x90661D24 raw=-73 ema=-63 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=239.4s/234.2s[0m
+[0;32mI (287232) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (287232) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (287232) NimBLE: disc_mode=2[0m
+[0;32mI (287232) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (287242) NimBLE: [0m
+
+[0;32mI (287972) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=240.3s/235.3s[0m
+[0;32mI (288292) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (288292) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (288292) NimBLE: disc_mode=2[0m
+[0;32mI (288292) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (288302) NimBLE: [0m
+
+[0;32mI (288522) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=240.8s/235.3s[0m
+[0;32mI (289032) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-62 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=241.3s/236.4s[0m
+[0;32mI (289332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16136 min_heap=5644[0m
+[0;32mI (289352) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (289352) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (289352) NimBLE: disc_mode=2[0m
+[0;32mI (289352) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (289362) NimBLE: [0m
+
+[0;32mI (289762) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-63 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=242.1s/236.4s[0m
+[0;32mI (290412) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (290412) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (290412) NimBLE: disc_mode=2[0m
+[0;32mI (290412) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (290422) NimBLE: [0m
+
+[0;32mI (290472) ble_prox: RSSI peer=0x90661D24 raw=-69 ema=-64 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=242.8s/237.4s[0m
+[0;32mI (291332) ble_prox: RSSI peer=0x90661D24 raw=-63 ema=-66 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=243.6s/238.5s[0m
+[0;32mI (291472) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (291472) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (291472) NimBLE: disc_mode=2[0m
+[0;32mI (291472) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (291482) NimBLE: [0m
+
+[0;32mI (291892) ble_prox: RSSI peer=0x90661D24 raw=-76 ema=-67 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=244.2s/238.5s[0m
+[0;32mI (292532) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (292532) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (292532) NimBLE: disc_mode=2[0m
+[0;32mI (292532) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (292542) NimBLE: [0m
+
+[0;32mI (292772) ble_prox: RSSI peer=0x90661D24 raw=-70 ema=-68 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=245.1s/239.5s[0m
+[0;32mI (293592) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (293592) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (293592) NimBLE: disc_mode=2[0m
+[0;32mI (293592) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (293602) NimBLE: [0m
+
+[0;32mI (293652) ble_prox: RSSI peer=0x90661D24 raw=-67 ema=-69 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=246.0s/240.6s[0m
+[0;32mI (294332) ble_prox: RSSI peer=0x90661D24 raw=-72 ema=-70 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=246.6s/241.7s[0m
+[0;32mI (294652) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (294652) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (294652) NimBLE: disc_mode=2[0m
+[0;32mI (294652) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (294662) NimBLE: [0m
+
+[0;32mI (295072) ble_prox: RSSI peer=0x90661D24 raw=-67 ema=-70 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=247.4s/241.7s[0m
+[0;32mI (295572) ble_prox: RSSI peer=0x90661D24 raw=-75 ema=-71 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=247.9s/242.7s[0m
+[0;32mI (295712) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (295712) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (295712) NimBLE: disc_mode=2[0m
+[0;32mI (295712) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (295722) NimBLE: [0m
+
+[0;32mI (296312) ble_prox: RSSI peer=0x90661D24 raw=-75 ema=-72 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=248.6s/242.7s[0m
+[0;32mI (296772) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (296772) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (296772) NimBLE: disc_mode=2[0m
+[0;32mI (296772) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (296782) NimBLE: [0m
+
+[0;32mI (297012) ble_prox: RSSI peer=0x90661D24 raw=-76 ema=-73 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=249.3s/243.8s[0m
+[0;32mI (297512) ble_prox: RSSI peer=0x90661D24 raw=-71 ema=-72 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=249.8s/244.8s[0m
+[0;32mI (297832) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (297832) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (297832) NimBLE: disc_mode=2[0m
+[0;32mI (297832) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (297842) NimBLE: [0m
+
+[0;32mI (298242) ble_prox: RSSI peer=0x90661D24 raw=-71 ema=-71 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=250.6s/244.8s[0m
+[0;32mI (298892) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (298892) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (298892) NimBLE: disc_mode=2[0m
+[0;32mI (298892) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (298902) NimBLE: [0m
+
+[0;32mI (298942) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-66 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=251.3s/245.9s[0m
+[0;32mI (299332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16112 min_heap=5644[0m
+[0;32mI (299652) ble_prox: RSSI peer=0x90661D24 raw=-55 ema=-61 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=252.0s/247.0s[0m
+[0;32mI (299952) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (299952) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (299952) NimBLE: disc_mode=2[0m
+[0;32mI (299952) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (299962) NimBLE: [0m
+
+[0;32mI (300382) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=252.7s/247.0s[0m
+[0;32mI (300782) heap_metrics: free:0x3ef0 lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (300782) wifi_metrics: rssi:-59 min_rssi_ever:-65[0m
+[0;32mI (301012) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (301012) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (301012) NimBLE: disc_mode=2[0m
+[0;32mI (301012) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (301022) NimBLE: [0m
+
+[0;32mI (301242) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=253.6s/248.0s[0m
+[0;32mI (301752) ble_prox: RSSI peer=0x90661D24 raw=-75 ema=-63 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=254.1s/249.1s[0m
+[0;32mI (302072) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (302072) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (302072) NimBLE: disc_mode=2[0m
+[0;32mI (302072) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (302082) NimBLE: [0m
+
+[0;32mI (302482) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-62 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=254.8s/249.1s[0m
+[0;32mI (303132) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (303132) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (303132) NimBLE: disc_mode=2[0m
+[0;32mI (303132) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (303142) NimBLE: [0m
+
+[0;32mI (303182) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-62 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=255.5s/250.1s[0m
+[0;32mI (304052) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=256.4s/251.2s[0m
+[0;32mI (304192) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (304192) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (304192) NimBLE: disc_mode=2[0m
+[0;32mI (304192) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (304202) NimBLE: [0m
+
+[0;32mI (304622) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=256.9s/251.2s[0m
+[0;32mI (305122) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=257.4s/252.3s[0m
+[0;32mI (305252) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (305252) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (305252) NimBLE: disc_mode=2[0m
+[0;32mI (305252) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (305262) NimBLE: [0m
+
+[0;32mI (305862) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=258.2s/252.3s[0m
+[0;32mI (306312) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (306312) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (306312) NimBLE: disc_mode=2[0m
+[0;32mI (306312) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (306322) NimBLE: [0m
+
+[0;32mI (306542) ble_prox: RSSI peer=0x90661D24 raw=-57 ema=-58 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=258.9s/253.3s[0m
+[0;32mI (307052) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=259.4s/254.4s[0m
+[0;32mI (307372) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (307372) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (307372) NimBLE: disc_mode=2[0m
+[0;32mI (307372) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (307382) NimBLE: [0m
+
+[0;32mI (307792) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=260.1s/254.4s[0m
+[0;32mI (308432) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (308432) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (308432) NimBLE: disc_mode=2[0m
+[0;32mI (308432) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (308442) NimBLE: [0m
+
+[0;32mI (308482) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=260.8s/255.4s[0m
+[0;32mI (309332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16112 min_heap=5644[0m
+[0;32mI (309332) esp_insights: Sending data to cloud[0m
+[0;32mI (309492) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (309492) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (309492) NimBLE: disc_mode=2[0m
+[0;32mI (309492) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (309502) NimBLE: [0m
+
+[0;32mI (309722) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-59 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=262.0s/256.5s[0m
+[0;32mI (310422) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=262.7s/257.6s[0m
+[0;32mI (310552) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (310552) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (310552) NimBLE: disc_mode=2[0m
+[0;32mI (310552) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (310562) NimBLE: [0m
+
+[0;32mI (311152) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=263.5s/257.6s[0m
+[0;32mI (311612) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (311612) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (311612) NimBLE: disc_mode=2[0m
+[0;32mI (311612) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (311622) NimBLE: [0m
+
+[0;32mI (311662) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=264.0s/258.6s[0m
+[0;32mI (312232) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=264.5s/258.6s[0m
+[0;32mI (312672) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (312672) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (312672) NimBLE: disc_mode=2[0m
+[0;32mI (312672) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (312682) NimBLE: [0m
+
+[0;32mI (313102) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=265.4s/259.7s[0m
+[0;32mI (313602) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=265.9s/260.7s[0m
+[0;32mI (313732) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (313732) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (313732) NimBLE: disc_mode=2[0m
+[0;32mI (313732) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (313742) NimBLE: [0m
+
+[0;32mI (314662) ble_prox: RSSI peer=0x90661D24 raw=-58 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=267.0s/261.8s[0m
+[0;32mI (314792) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (314792) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (314792) NimBLE: disc_mode=2[0m
+[0;32mI (314792) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (314802) NimBLE: [0m
+
+[0;32mI (315402) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=267.7s/261.8s[0m
+[0;32mI (315852) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (315852) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (315852) NimBLE: disc_mode=2[0m
+[0;32mI (315852) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (315862) NimBLE: [0m
+
+[0;32mI (316092) ble_prox: RSSI peer=0x90661D24 raw=-62 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=268.4s/262.9s[0m
+[0;32mI (316592) ble_prox: RSSI peer=0x90661D24 raw=-60 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=268.9s/263.9s[0m
+[0;32mI (316912) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (316912) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (316912) NimBLE: disc_mode=2[0m
+[0;32mI (316912) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (316922) NimBLE: [0m
+
+[0;32mI (317332) ble_prox: RSSI peer=0x90661D24 raw=-59 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=269.6s/263.9s[0m
+[0;32mI (317842) ble_prox: RSSI peer=0x90661D24 raw=-61 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=270.2s/265.0s[0m
+[0;32mI (317972) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (317972) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (317972) NimBLE: disc_mode=2[0m
+[0;32mI (317972) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (317982) NimBLE: [0m
+
+[0;32mI (318392) ble_prox: RSSI peer=0x90661D24 raw=-62 ema=-60 dBm (enter>=-40, exit<-50) state=SEARCH role=Leader age=270.7s/265.0s[0m
+[0;32mI (319032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (319032) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (319032) NimBLE: disc_mode=2[0m
+[0;32mI (319032) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (319042) NimBLE: [0m
+
+[0;32mI (319332) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=16112 min_heap=5644[0m
+[0;32mI (320092) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (320092) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (320092) NimBLE: disc_mode=2[0m
+[0;32mI (320092) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (320102) NimBLE: [0m
+
+[0;32mI (321152) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (321152) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (321152) NimBLE: disc_mode=2[0m
+[0;32mI (321152) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (321162) NimBLE: [0m
+
+[0;32mI (322212) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (322212) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (322212) NimBLE: disc_mode=2[0m
+[0;32mI (322212) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (322222) NimBLE: [0m
+
+[0;32mI (323272) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (323272) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (323272) NimBLE: disc_mode=2[0m
+[0;32mI (323272) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (323282) NimBLE: [0m
+
+[0;32mI (324332) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (324332) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (324332) NimBLE: disc_mode=2[0m
+[0;32mI (324332) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (324342) NimBLE: [0m
+
+[0;32mI (325392) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (325392) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (325392) NimBLE: disc_mode=2[0m
+[0;32mI (325392) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (325402) NimBLE: [0m
+
+[0;32mI (326452) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (326452) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (326452) NimBLE: disc_mode=2[0m
+[0;32mI (326452) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (326462) NimBLE: [0m
+
+[0;32mI (327512) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (327512) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (327512) NimBLE: disc_mode=2[0m
+[0;32mI (327512) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (327522) NimBLE: [0m
+
+[0;32mI (328572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (328572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (328572) NimBLE: disc_mode=2[0m
+[0;32mI (328572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (328582) NimBLE: [0m
+
+[0;32mI (329022) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (329022) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (329022) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (329032) mode_mgr: Mode change: PROXIMITY -> EVENT[0m
+[0;32mI (329032) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (329042) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (329052) lightstick: Mode changed to EVENT[0m
+[0;32mI (329052) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (329332) lightstick_main: Status: mode=EVENT color=#91FF00 free_heap=12844 min_heap=5644[0m
+[0;32mI (330782) heap_metrics: free:0x3efc lfb:0x3800 min_free_ever:0x160c[0m
+[0;32mI (330782) wifi_metrics: rssi:-64 min_rssi_ever:-65[0m
+[0;32mI (335062) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (335062) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (335072) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (335072) mode_mgr: Mode change: EVENT -> MUSIC[0m
+[0;32mI (335092) lightstick: Mode changed to MUSIC[0m
+[0;32mI (335092) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (337412) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (337422) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (337422) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (337422) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (337442) lightstick: Mode changed to MANUAL[0m
+[0;32mI (337442) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (339332) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=16128 min_heap=5644[0m
+[0;32mI (340492) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (340492) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (340492) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (340502) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (340512) lightstick: Mode changed to MUSIC[0m
+[0;32mI (340512) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (342862) mpu6050: Shake detected! (mag=2.23g, delta=1.35g)[0m
+[0;32mI (349332) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (359332) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (360782) heap_metrics: free:0x3e18 lfb:0x3600 min_free_ever:0x1504[0m
+[0;32mI (360782) wifi_metrics: rssi:-62 min_rssi_ever:-65[0m
+[0;32mI (369332) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (369332) esp_insights: Sending data to cloud[0m
+[0;32mI (379342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (389342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (390782) heap_metrics: free:0x3e18 lfb:0x3600 min_free_ever:0x1504[0m
+[0;32mI (390782) wifi_metrics: rssi:-64 min_rssi_ever:-65[0m
+[0;32mI (399342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (409342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (419342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (420782) heap_metrics: free:0x3e18 lfb:0x3600 min_free_ever:0x1504[0m
+[0;32mI (420782) wifi_metrics: rssi:-61 min_rssi_ever:-65[0m
+[0;32mI (423782) mpu6050: Shake detected! (mag=3.06g, delta=1.59g)[0m
+[0;32mI (426102) mpu6050: Shake detected! (mag=2.49g, delta=1.55g)[0m
+[0;32mI (427022) mpu6050: Shake detected! (mag=2.33g, delta=1.50g)[0m
+[0;32mI (429342) lightstick_main: Status: mode=MUSIC color=#00FF00 free_heap=15896 min_heap=5380[0m
+[0;32mI (429342) esp_insights: Sending data to cloud[0m
+[0;32mI (429812) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (429822) lightstick: Mode changed to EVENT[0m
+[0;32mI (429822) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"EVENT","personal_color":"#00FF00","active_color":"#91FF00"}}[0m
+[0;32mI (430802) mpu6050: Shake detected! (mag=2.33g, delta=1.53g)[0m
+[0;32mI (434482) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (434482) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (434482) NimBLE: disc_mode=2[0m
+[0;32mI (434482) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (434492) NimBLE: [0m
+
+[0;32mI (434492) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (434502) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (434502) NimBLE: duration=forever[0m
+[0;32mI (434512) NimBLE: [0m
+
+[0;32mI (434512) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (434532) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (434532) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (435572) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (435572) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (435572) NimBLE: disc_mode=2[0m
+[0;32mI (435572) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (435582) NimBLE: [0m
+
+[0;32mI (436632) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (436632) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (436632) NimBLE: disc_mode=2[0m
+[0;32mI (436632) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (436642) NimBLE: [0m
+
+[0;32mI (437302) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (437302) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (437312) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (437322) lightstick: Mode changed to MANUAL[0m
+[0;32mI (437322) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (439342) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=15764 min_heap=5380[0m
+[0;32mI (444182) mpu6050: Shake detected! (mag=3.23g, delta=2.13g)[0m
+[0;32mI (444182) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (444192) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (445002) mpu6050: Shake detected! (mag=2.49g, delta=1.05g)[0m
+[0;32mI (445002) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (445012) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (449342) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=15616 min_heap=5380[0m
+[0;32mI (450782) heap_metrics: free:0x3d00 lfb:0x3400 min_free_ever:0x1504[0m
+[0;32mI (450782) wifi_metrics: rssi:-57 min_rssi_ever:-65[0m
+[0;32mI (459342) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=15608 min_heap=5380[0m
+[0;32mI (469342) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=15608 min_heap=5380[0m
+[0;32mI (479342) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=15620 min_heap=5380[0m
+[0;32mI (480782) heap_metrics: free:0x3d04 lfb:0x3400 min_free_ever:0x1504[0m
+[0;32mI (480782) wifi_metrics: rssi:-55 min_rssi_ever:-65[0m

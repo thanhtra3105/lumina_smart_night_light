@@ -1,0 +1,618 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x7 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (404) wifi:wifi driver task: 3fcb59f0, prio:23, stack:6656, core=0[0m
+[0;32mI (424) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (424) wifi:wifi certification version: v7.0[0m
+[0;32mI (424) wifi:config NVS flash: enabled[0m
+[0;32mI (424) wifi:config nano formatting: disabled[0m
+[0;32mI (424) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (434) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (434) wifi:Init management short buffer num: 32[0m
+[0;32mI (434) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (444) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (444) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (454) wifi:Init static rx buffer num: 3[0m
+[0;32mI (454) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (464) wifi_init: accept mbox: 6[0m
+[0;32mI (464) wifi_init: tcpip mbox: 32[0m
+[0;32mI (464) wifi_init: udp mbox: 6[0m
+[0;32mI (464) wifi_init: tcp mbox: 6[0m
+[0;32mI (464) wifi_init: tcp tx win: 5760[0m
+[0;32mI (474) wifi_init: tcp rx win: 5760[0m
+[0;32mI (474) wifi_init: tcp mss: 1440[0m
+[0;32mI (474) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (484) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (494) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (494) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (494) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (504) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (504) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (514) esp_rmaker_node: Node ID ----- jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (524) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (524) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (524) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (534) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (534) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (544) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (564) heap_metrics: free:0x20f4c lfb:0x1c000 min_free_ever:0x20f48[0m
+[0;32mI (564) esp_insights: =========================================[0m
+[0;32mI (564) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (574) esp_insights: =========================================[0m
+[1;31mE (574) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (584) app_insights: Failed to enabled insights command response[0m
+[0;32mI (594) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (594) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (604) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (604) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (614) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (624) esp_rmaker_local: Event 7[0m
+[0;32mI (624) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (674) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (674) wifi:enable tsf[0m
+[0;32mI (3084) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3094) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3094) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3104) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3214) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3214) wifi:security: WPA2-PSK, phy: bgn, rssi: -53[0m
+[0;32mI (3214) wifi:pm start, type: 1[0m
+
+[0;32mI (3214) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3224) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3274) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3274) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (4254) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4254) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4254) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4254) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4264) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4274) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4274) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4284) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4294) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4294) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4314) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4314) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4324) esp_https_server: Starting server[0m
+[0;32mI (4324) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4324) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4334) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4344) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4354) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4354) esp_insights: Insights metadata changed[0m
+[0;33mW (4364) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4374) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4384) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5234) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (5434) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (5944) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (6964) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (6964) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (6974) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (6984) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7054) lightstick: Boot complete, Wi-Fi connected, free heap=74020[0m
+[0;32mI (7054) esp_insights: Sending data to cloud[0m
+[0;32mI (7054) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=67004 min_heap=66656[0m
+[0;32mI (7064) esp_insights: Sending data to cloud[0m
+[0;32mI (7284) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7284) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7294) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","event_color":"#91FF00","event_scene":3,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#FF0000"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (7324) esp_insights: Insights metadata changed[0m
+[0;32mI (7594) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (7784) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8104) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8104) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MANUAL[0m
+[0;33mW (8104) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8114) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8114) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (12594) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (17064) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78376 min_heap=55684[0m
+[0;32mI (26114) wifi_metrics: Wi-Fi RSSI crossed threshold -56[0m
+[0;32mI (26624) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (27064) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78376 min_heap=55684[0m
+[0;32mI (28874) mpu6050: >>> SHAKE DETECTED! (mag=1.79g, delta=0.62g)[0m
+[0;32mI (28874) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (28884) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (29614) mpu6050: >>> SHAKE DETECTED! (mag=2.03g, delta=1.13g)[0m
+[0;32mI (29614) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (29624) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (30394) mpu6050: >>> SHAKE DETECTED! (mag=3.75g, delta=2.61g)[0m
+[0;32mI (30394) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (30404) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (30564) heap_metrics: free:0x12990 lfb:0x10000 min_free_ever:0xd984[0m
+[0;32mI (30564) wifi_metrics: rssi:-57 min_rssi_ever:-57[0m
+[0;32mI (31454) mpu6050: >>> SHAKE DETECTED! (mag=2.43g, delta=1.38g)[0m
+[0;32mI (31454) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (31464) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (32314) mpu6050: >>> SHAKE DETECTED! (mag=2.65g, delta=1.51g)[0m
+[0;32mI (32314) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (32324) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (33054) mpu6050: >>> SHAKE DETECTED! (mag=2.41g, delta=1.12g)[0m
+[0;32mI (33054) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (33064) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (33874) mpu6050: >>> SHAKE DETECTED! (mag=2.60g, delta=1.65g)[0m
+[0;32mI (33874) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (33884) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (34614) mpu6050: >>> SHAKE DETECTED! (mag=2.08g, delta=0.21g)[0m
+[0;32mI (34614) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (34624) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (35354) mpu6050: >>> SHAKE DETECTED! (mag=1.10g, delta=1.16g)[0m
+[0;32mI (35354) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (35364) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (36664) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (36694) mpu6050: >>> SHAKE DETECTED! (mag=2.67g, delta=1.69g)[0m
+[0;32mI (36694) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (36704) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (37064) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=76168 min_heap=55684[0m
+[0;32mI (37434) mpu6050: >>> SHAKE DETECTED! (mag=3.87g, delta=2.84g)[0m
+[0;32mI (37434) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (37444) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (38374) mpu6050: >>> SHAKE DETECTED! (mag=4.46g, delta=3.17g)[0m
+[0;32mI (38374) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (38384) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (47064) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=77852 min_heap=55684[0m
+[0;32mI (50114) mpu6050: >>> SHAKE DETECTED! (mag=1.89g, delta=0.47g)[0m
+[0;32mI (50114) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (50124) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (50974) mpu6050: >>> SHAKE DETECTED! (mag=2.47g, delta=1.39g)[0m
+[0;32mI (50974) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (50984) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (51994) mpu6050: >>> SHAKE DETECTED! (mag=1.95g, delta=1.02g)[0m
+[0;32mI (51994) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (52004) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (52734) mpu6050: >>> SHAKE DETECTED! (mag=4.06g, delta=0.89g)[0m
+[0;32mI (52734) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (52744) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (53794) mpu6050: >>> SHAKE DETECTED! (mag=1.79g, delta=0.94g)[0m
+[0;32mI (53794) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (53804) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (54654) mpu6050: >>> SHAKE DETECTED! (mag=3.42g, delta=2.23g)[0m
+[0;32mI (54654) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (54694) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (55504) mpu6050: >>> SHAKE DETECTED! (mag=1.79g, delta=0.33g)[0m
+[0;32mI (55504) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (55514) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (56244) mpu6050: >>> SHAKE DETECTED! (mag=0.94g, delta=1.38g)[0m
+[0;32mI (56244) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (56254) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (57024) mpu6050: >>> SHAKE DETECTED! (mag=1.86g, delta=0.82g)[0m
+[0;32mI (57024) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (57034) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (57064) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=76120 min_heap=55684[0m
+[0;32mI (57344) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (57764) mpu6050: >>> SHAKE DETECTED! (mag=1.32g, delta=1.27g)[0m
+[0;32mI (57764) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (57774) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (60564) heap_metrics: free:0x1309c lfb:0x10000 min_free_ever:0xd984[0m
+[0;32mI (60564) wifi_metrics: rssi:-51 min_rssi_ever:-59[0m
+[0;32mI (67064) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=77864 min_heap=55684[0m
+[0;32mI (67064) esp_insights: Sending data to cloud[0m
+[0;32mI (77064) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=77876 min_heap=55684[0m
+[0;32mI (87064) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=77868 min_heap=55684[0m
+[0;32mI (90564) heap_metrics: free:0x1302c lfb:0x10000 min_free_ever:0xd984[0m
+[0;32mI (90564) wifi_metrics: rssi:-52 min_rssi_ever:-59[0m
+[0;32mI (97064) lightstick_main: Status: mode=MANUAL color=#00FF00 free_heap=77868 min_heap=55684[0m
+[0;32mI (523) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (523) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (533) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (553) heap_metrics: free:0x20f4c lfb:0x1c000 min_free_ever:0x20f48[0m
+[0;32mI (553) esp_insights: =========================================[0m
+[0;32mI (553) esp_insights: Insights enabled for Node ID jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[1;31mE (563) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (573) app_insights: Failed to enabled insights command response[0m
+[0;32mI (583) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (583) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (593) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (603) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (613) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (663) wifi:enable tsf[0m
+[0;32mI (3073) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3073) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3083) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3103) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3203) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3203) wifi:security: WPA2-PSK, phy: bgn, rssi: -57[0m
+[0;32mI (3213) wifi:pm start, type: 1[0m
+
+[0;32mI (3213) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3223) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3243) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3243) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (3713) mpu6050: >>> SHAKE DETECTED! (mag=1.85g, delta=0.92g)[0m
+[0;32mI (3713) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (3723) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;33mW (3733) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (3863) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (4253) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4253) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4253) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4253) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4273) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4273) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4283) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4293) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4293) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4303) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4313) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4313) esp_https_server: Starting server[0m
+[0;32mI (4323) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4323) esp_rmaker_local: esp_local_ctrl service started with name : jdvTCU3Kkaa8mWhrRAXh33[0m
+[0;32mI (4333) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4343) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4343) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4353) esp_insights: Insights metadata changed[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4373) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4383) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/jdvTCU3Kkaa8mWhrRAXh33/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (4983) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (5263) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6323) wifi_metrics: Wi-Fi RSSI crossed threshold -60[0m
+[0;32mI (6423) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (6523) wifi_metrics: Wi-Fi RSSI crossed threshold -62[0m
+[0;32mI (7043) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7043) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7043) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7053) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7073) lightstick: Boot complete, Wi-Fi connected, free heap=72716[0m
+[0;32mI (7073) esp_insights: Sending data to cloud[0m
+[0;32mI (7073) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=65732 min_heap=65384[0m
+[0;32mI (7083) esp_insights: Sending data to cloud[0m
+[0;32mI (7353) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7363) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7363) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"mini","Power":true,"Brightness":100,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","event_color":"#91FF00","event_scene":3,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-40,"active_color":"#FFA100"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"56eef221","Type":1}}[0m
+[0;32mI (7413) esp_rmaker_ota_using_topics: Subscribing to: node/jdvTCU3Kkaa8mWhrRAXh33/otaurl[0m
+[0;32mI (7863) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8173) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8173) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MANUAL[0m
+[0;33mW (8173) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8183) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8183) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (12413) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (17083) lightstick_main: Status: mode=MANUAL color=#FFA100 free_heap=78128 min_heap=54428[0m
+[0;32mI (21363) mpu6050: >>> SHAKE DETECTED! (mag=2.58g, delta=1.55g)[0m
+[0;32mI (21363) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (21373) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (22783) mpu6050: >>> SHAKE DETECTED! (mag=1.69g, delta=0.86g)[0m
+[0;32mI (22783) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (22793) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (23763) mpu6050: >>> SHAKE DETECTED! (mag=2.56g, delta=1.52g)[0m
+[0;32mI (23763) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (23773) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (24083) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (24093) lightstick: Mode changed to MUSIC[0m
+[0;32mI (24093) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MUSIC","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (26453) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (26463) lightstick: Mode changed to EVENT[0m
+[0;32mI (26463) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#91FF00"}}[0m
+[0;32mI (27083) lightstick_main: Status: mode=EVENT color=#91FF00 free_heap=77836 min_heap=54428[0m
+[0;32mI (28973) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (28973) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (28973) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (28983) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (28993) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (28993) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (29003) ble_prox: BLE Proximity ACTIVE (threshold=-40 dBm)[0m
+[0;32mI (29013) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (29013) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (29033) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (29033) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (29033) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (29043) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (29043) NimBLE: disc_mode=2[0m
+[0;32mI (29053) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (29063) NimBLE: [0m
+
+[0;32mI (29063) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (29063) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (29073) NimBLE: duration=forever[0m
+[0;32mI (29073) NimBLE: [0m
+
+[0;32mI (30133) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (30133) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (30133) NimBLE: disc_mode=2[0m
+[0;32mI (30133) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (30143) NimBLE: [0m
+
+[0;32mI (30553) heap_metrics: free:0x3e54 lfb:0x3600 min_free_ever:0x2390[0m
+[0;32mI (30553) wifi_metrics: rssi:-56 min_rssi_ever:-62[0m
+[0;32mI (31193) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (31193) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (31193) NimBLE: disc_mode=2[0m
+[0;32mI (31193) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (31203) NimBLE: [0m
+
+[0;32mI (32253) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (32253) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (32253) NimBLE: disc_mode=2[0m
+[0;32mI (32253) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (32263) NimBLE: [0m
+
+[0;32mI (33313) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (33313) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (33313) NimBLE: disc_mode=2[0m
+[0;32mI (33313) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (33323) NimBLE: [0m
+
+[0;32mI (34373) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (34373) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (34373) NimBLE: disc_mode=2[0m
+[0;32mI (34373) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (34383) NimBLE: [0m
+
+[0;32mI (35433) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (35433) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (35433) NimBLE: disc_mode=2[0m
+[0;32mI (35433) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (35443) NimBLE: [0m
+
+[0;32mI (36493) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (36493) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (36493) NimBLE: disc_mode=2[0m
+[0;32mI (36493) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (36503) NimBLE: [0m
+
+[0;32mI (37083) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=15956 min_heap=9104[0m
+[0;32mI (37553) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37553) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (37553) NimBLE: disc_mode=2[0m
+[0;32mI (37553) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (37563) NimBLE: [0m
+
+[0;32mI (38613) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38613) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38613) NimBLE: disc_mode=2[0m
+[0;32mI (38613) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38623) NimBLE: [0m
+
+[0;32mI (39673) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39673) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (39673) NimBLE: disc_mode=2[0m
+[0;32mI (39673) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (39683) NimBLE: [0m
+
+[0;32mI (40733) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (40733) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (40733) NimBLE: disc_mode=2[0m
+[0;32mI (40733) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (40743) NimBLE: [0m
+
+[0;32mI (41203) mpu6050: >>> SHAKE DETECTED! (mag=1.75g, delta=0.89g)[0m
+[0;32mI (41793) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (41793) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (41793) NimBLE: disc_mode=2[0m
+[0;32mI (41793) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (41803) NimBLE: [0m
+
+[0;32mI (42853) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (42853) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (42853) NimBLE: disc_mode=2[0m
+[0;32mI (42853) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (42863) NimBLE: [0m
+
+[0;32mI (43913) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (43913) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (43913) NimBLE: disc_mode=2[0m
+[0;32mI (43913) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (43923) NimBLE: [0m
+
+[0;32mI (44973) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (44973) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (44973) NimBLE: disc_mode=2[0m
+[0;32mI (44973) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (44983) NimBLE: [0m
+
+[0;32mI (46033) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (46033) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (46033) NimBLE: disc_mode=2[0m
+[0;32mI (46033) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (46043) NimBLE: [0m
+
+[0;32mI (47083) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=15960 min_heap=9104[0m
+[0;32mI (47093) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (47093) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47093) NimBLE: disc_mode=2[0m
+[0;32mI (47093) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47103) NimBLE: [0m
+
+[0;32mI (48153) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (48153) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (48153) NimBLE: disc_mode=2[0m
+[0;32mI (48153) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (48163) NimBLE: [0m
+
+[0;32mI (49213) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (49213) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (49213) NimBLE: disc_mode=2[0m
+[0;32mI (49213) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (49223) NimBLE: [0m
+
+[0;32mI (50273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50273) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50273) NimBLE: disc_mode=2[0m
+[0;32mI (50273) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50283) NimBLE: [0m
+
+[0;32mI (51333) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (51333) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (51333) NimBLE: disc_mode=2[0m
+[0;32mI (51333) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (51343) NimBLE: [0m
+
+[0;32mI (52393) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (52393) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (52393) NimBLE: disc_mode=2[0m
+[0;32mI (52393) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (52403) NimBLE: [0m
+
+[0;32mI (53453) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (53453) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (53453) NimBLE: disc_mode=2[0m
+[0;32mI (53453) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (53463) NimBLE: [0m
+
+[0;32mI (54513) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54513) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54513) NimBLE: disc_mode=2[0m
+[0;32mI (54513) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54523) NimBLE: [0m
+
+[0;32mI (55573) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (55573) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (55573) NimBLE: disc_mode=2[0m
+[0;32mI (55573) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (55583) NimBLE: [0m
+
+[0;32mI (56633) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (56633) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (56633) NimBLE: disc_mode=2[0m
+[0;32mI (56633) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (56643) NimBLE: [0m
+
+[0;32mI (57083) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=15960 min_heap=9104[0m
+[0;32mI (57693) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (57693) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (57693) NimBLE: disc_mode=2[0m
+[0;32mI (57693) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (57703) NimBLE: [0m
+
+[0;32mI (58753) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (58753) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (58753) NimBLE: disc_mode=2[0m
+[0;32mI (58753) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (58763) NimBLE: [0m
+
+[0;32mI (59813) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (59813) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (59813) NimBLE: disc_mode=2[0m
+[0;32mI (59813) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (59823) NimBLE: [0m
+
+[0;32mI (60553) heap_metrics: free:0x3e54 lfb:0x3600 min_free_ever:0x2390[0m
+[0;32mI (60553) wifi_metrics: rssi:-36 min_rssi_ever:-62[0m
+[0;32mI (60873) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (60873) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (60873) NimBLE: disc_mode=2[0m
+[0;32mI (60873) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (60883) NimBLE: [0m
+
+[0;32mI (61933) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (61933) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (61933) NimBLE: disc_mode=2[0m
+[0;32mI (61933) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (61943) NimBLE: [0m
+
+[0;32mI (62993) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62993) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (62993) NimBLE: disc_mode=2[0m
+[0;32mI (62993) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63003) NimBLE: [0m
+
+[0;32mI (64053) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64053) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64053) NimBLE: disc_mode=2[0m
+[0;32mI (64053) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64063) NimBLE: [0m
+
+[0;32mI (65113) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (65113) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (65113) NimBLE: disc_mode=2[0m
+[0;32mI (65113) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (65123) NimBLE: [0m
+
+[0;32mI (66173) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66173) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (66173) NimBLE: disc_mode=2[0m
+[0;32mI (66173) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (66183) NimBLE: [0m
+
+[0;32mI (67083) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=15852 min_heap=5748[0m
+[0;32mI (67083) esp_insights: Sending data to cloud[0m
+[0;32mI (67233) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (67233) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (67233) NimBLE: disc_mode=2[0m
+[0;32mI (67233) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (67243) NimBLE: [0m
+
+[0;32mI (68293) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68293) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (68293) NimBLE: disc_mode=2[0m
+[0;32mI (68293) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (68303) NimBLE: [0m
+
+[0;32mI (69353) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (69353) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (69353) NimBLE: disc_mode=2[0m
+[0;32mI (69353) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (69363) NimBLE: [0m
+
+[0;32mI (70413) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70413) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (70413) NimBLE: disc_mode=2[0m
+[0;32mI (70413) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (70423) NimBLE: [0m
+
+[0;32mI (70753) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (70753) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70763) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (70773) lightstick: Mode changed to MANUAL[0m
+[0;32mI (70773) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (76013) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (76023) lightstick: Mode changed to MUSIC[0m
+[0;32mI (76023) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MUSIC","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (77083) lightstick_main: Status: mode=MUSIC color=#AA00FF free_heap=15844 min_heap=5748[0m
+[0;32mI (87083) lightstick_main: Status: mode=MUSIC color=#AA00FF free_heap=15844 min_heap=5748[0m
+[0;32mI (89043) mpu6050: >>> SHAKE DETECTED! (mag=2.03g, delta=1.03g)[0m
+[0;32mI (90553) heap_metrics: free:0x3de4 lfb:0x3600 min_free_ever:0x1674[0m
+[0;32mI (90553) wifi_metrics: rssi:-58 min_rssi_ever:-62[0m
+[0;32mI (97083) lightstick_main: Status: mode=MUSIC color=#AA00FF free_heap=15844 min_heap=5748[0m

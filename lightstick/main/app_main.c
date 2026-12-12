@@ -64,16 +64,19 @@ static void allow_ble_proximity_once(void)
 
 static void btn_mode_single_click_cb(void *arg, void *data)
 {
+    mpu6050_reset_inactivity();
     mode_manager_cycle_mode();
 }
 
 static void btn_action_single_click_cb(void *arg, void *data)
 {
+    mpu6050_reset_inactivity();
     mode_manager_on_action_button();
 }
 
 static void btn_action_double_click_cb(void *arg, void *data)
 {
+    mpu6050_reset_inactivity();
     mode_manager_set_power(!mode_manager_get_power());
 }
 

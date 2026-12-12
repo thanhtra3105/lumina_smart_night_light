@@ -42,6 +42,7 @@ esp_err_t app_pm_lock_acquire(void);
 esp_err_t app_pm_lock_release(void);
 bool app_pm_is_lock_acquired(void);
 void app_pm_report_insights(void);
+void app_pm_enter_light_sleep(void);
 
 /* Color conversion helpers */
 void ls_hsv_to_rgb(uint16_t h, uint8_t s, uint8_t v, uint8_t *r, uint8_t *g, uint8_t *b);
