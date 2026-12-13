@@ -430,7 +430,7 @@ public class ClaimingActivity extends AppCompatActivity {
         }
         Log.d(TAG, "Send certificate to device, offset : " + offset);
         String data = "";
-        final int chunkSize = (dataCount > 0 && dataCount <= 180) ? dataCount : 180;
+        final int chunkSize = (dataCount > 0 && dataCount <= 120) ? dataCount : 120;
 
         try {
             int totalLen = certificateData.length();
@@ -478,8 +478,8 @@ public class ClaimingActivity extends AppCompatActivity {
                     }
 
                 } else {
-                    int newOffset = offset + chunkSize;
-                    sendCertificateToDevice(newOffset);
+                    final int newOffset = offset + chunkSize;
+                    handler.postDelayed(() -> sendCertificateToDevice(newOffset), 40);
                 }
             }
 

@@ -1,0 +1,538 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (374) pp: pp rom version: 9387209[0m
+[0;32mI (384) net80211: net80211 rom version: 9387209[0m
+[0;32mI (394) wifi:wifi driver task: 3fcb5524, prio:23, stack:6656, core=0[0m
+[0;32mI (394) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (394) wifi:wifi certification version: v7.0[0m
+[0;32mI (394) wifi:config NVS flash: enabled[0m
+[0;32mI (404) wifi:config nano formatting: disabled[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (414) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (414) wifi:Init management short buffer num: 32[0m
+[0;32mI (414) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (424) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (424) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (434) wifi:Init static rx buffer num: 3[0m
+[0;32mI (434) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (444) wifi_init: accept mbox: 6[0m
+[0;32mI (444) wifi_init: tcpip mbox: 32[0m
+[0;32mI (444) wifi_init: udp mbox: 6[0m
+[0;32mI (444) wifi_init: tcp mbox: 6[0m
+[0;32mI (454) wifi_init: tcp tx win: 5760[0m
+[0;32mI (454) wifi_init: tcp rx win: 5760[0m
+[0;32mI (454) wifi_init: tcp mss: 1440[0m
+[0;32mI (454) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (464) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (474) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (474) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;33mW (484) esp_claim: Generating ECDSA private key. This may take time.[0m
+[0;32mI (954) esp_rmaker_node: Node ID ----- 48F6EE21345C[0m
+[0;32mI (954) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (954) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (954) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (964) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (964) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (974) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (984) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (1004) heap_metrics: free:0x215b0 lfb:0x1c000 min_free_ever:0x1ec3c[0m
+[0;32mI (1004) esp_insights: =========================================[0m
+[0;32mI (1004) esp_insights: Insights enabled for Node ID 48F6EE21345C[0m
+[0;32mI (1004) esp_insights: =========================================[0m
+[1;31mE (1014) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (1024) app_insights: Failed to enabled insights command response[0m
+[0;32mI (1024) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (1034) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (1034) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (1044) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (1054) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (1054) app_wifi: Starting provisioning[0m
+[0;32mI (1074) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (1074) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (1114) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (1124) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (1124) wifi:enable tsf[0m
+[0;32mI (1124) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (1124) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (1124) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (1134) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (1144) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (1154) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (1154) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (1164) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (1164) NimBLE: disc_mode=2[0m
+[0;32mI (1164) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (1174) NimBLE: [0m
+
+[0;32mI (1184) network_prov_mgr: Provisioning started with service name : PROV_53b3fd [0m
+[0;32mI (1184) app_wifi: Provisioning started[0m
+[0;32mI (1184) esp_rmaker_local: Event 1[0m
+[0;32mI (1194) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (1194) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (1204) QRCODE: {"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀█▄▄█▀   █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄▄▀███▀▀ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀█ ▀ ██▄▀ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █▄█ █ ▀ ▀▀▀▀▀▀▀   
+  ▀█▄██▄▀  ▀▄ ▀▄ ▄▀▀▀▄█ ▄▄▄ ▀▄▄ ▄▄▀   
+  █▀▄▀▄▀▀ █▀  ▀▀▀▀▄▄█▄█ █▀ █  ▄█▄█▀   
+  ███ ██▀▀ ██ ▄▄██▄ ▀▀▄    ▄▀█ ▀▄▄▀   
+  ▀█ ▀██▀▄ ██ ▄ ▄█▄  █▄▀▄▄▀▄▄█  ▄     
+  █ ▄▄ ▄▀█▀█ █▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀▄▄▄ ▀██▄ ▄▀▄███  ▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀ ██▀▀ █▀ ▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █ █ ▀▀▄ ▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀▀ ▀▀▀██▄▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █▀█▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▄▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▀▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (1444) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}
+[0;32mI (1454) app_wifi: Provisioning Started. Name : PROV_53b3fd, POP : 68da4257[0m
+[0;32mI (9824) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (16824) app_reset: Release button to trigger factory reset.[0m
+[0;32mI (16944) esp_rmaker_user_mapping: User Node mapping reset detected.[0m
+[0;32mI (16944) esp_rmaker_user_mapping: RainMaker config is not reported, waiting for the event before retrying user mapping.[0m
+[0;32mI (18984) wifi:flush txq[0m
+[0;32mI (18984) wifi:stop sw txq[0m
+[0;32mI (18984) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xf (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038d1da
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5f908h (391432) map[0m
+[0;32mI (178) esp_image: segment 1: paddr=0007f930 vaddr=3fc9b200 size=006e8h (  1768) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=127dech (1211884) map[0m
+[0;32mI (375) esp_image: segment 3: paddr=001a7e14 vaddr=3fc9b8e8 size=03064h ( 12388) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=001aae80 vaddr=40380000 size=1b158h (110936) load[0m
+[0;32mI (399) esp_image: segment 5: paddr=001c5fe0 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (407) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (408) boot: Disabling RNG early entropy source...[0m
+[0;32mI (418) cpu_start: Unicore app[0m
+[0;32mI (426) cpu_start: Pro cpu start user code[0m
+[0;32mI (426) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (426) app_init: Application information:[0m
+[0;32mI (426) app_init: Project name:     lightstick[0m
+[0;32mI (430) app_init: App version:      1.0.1[0m
+[0;32mI (434) app_init: Compile time:     Dec 13 2026 14:53:25[0m
+[0;32mI (439) app_init: ELF file SHA256:  c533316ec...[0m
+[0;32mI (443) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (448) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (451) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (455) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (459) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (466) heap_init: At 3FCA6B20 len 000194E0 (101 KiB): RAM[0m
+[0;32mI (471) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (477) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (483) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (489) spi_flash: detected chip: generic[0m
+[0;32mI (492) spi_flash: flash io: dio[0m
+[0;32mI (495) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (501) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (508) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (512) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (530) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (531) coexist: coexist rom version 9387209[0m
+[0;32mI (531) main_task: Started on CPU0[0m
+[0;32mI (531) main_task: Calling app_main()[0m
+[0;32mI (531) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (541) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (551) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (551) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (551) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (561) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (591) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (591) button: IoT Button Version: 4.2.3[0m
+[0;32mI (591) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (591) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (601) pp: pp rom version: 9387209[0m
+[0;32mI (611) net80211: net80211 rom version: 9387209[0m
+[0;32mI (621) wifi:wifi driver task: 3fcb5524, prio:23, stack:6656, core=0[0m
+[0;32mI (621) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (621) wifi:wifi certification version: v7.0[0m
+[0;32mI (621) wifi:config NVS flash: enabled[0m
+[0;32mI (631) wifi:config nano formatting: disabled[0m
+[0;32mI (631) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (641) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (641) wifi:Init management short buffer num: 32[0m
+[0;32mI (641) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (651) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (651) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (661) wifi:Init static rx buffer num: 3[0m
+[0;32mI (661) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (671) wifi_init: accept mbox: 6[0m
+[0;32mI (671) wifi_init: tcpip mbox: 32[0m
+[0;32mI (671) wifi_init: udp mbox: 6[0m
+[0;32mI (671) wifi_init: tcp mbox: 6[0m
+[0;32mI (681) wifi_init: tcp tx win: 5760[0m
+[0;32mI (681) wifi_init: tcp rx win: 5760[0m
+[0;32mI (681) wifi_init: tcp mss: 1440[0m
+[0;32mI (681) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (691) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (701) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[1;31mE (701) esp_rmaker_client_data: Failed to get client cert[0m
+[0;32mI (701) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;32mI (721) esp_claim: Private key already exists with matching type. No need to re-initialise it.[0m
+[0;32mI (721) esp_rmaker_node: Node ID ----- 48F6EE21345C[0m
+[0;32mI (731) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (731) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (731) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (741) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (741) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (751) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (761) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (781) heap_metrics: free:0x21734 lfb:0x1c000 min_free_ever:0x1edc0[0m
+[0;32mI (781) esp_insights: =========================================[0m
+[0;32mI (781) esp_insights: Insights enabled for Node ID 48F6EE21345C[0m
+[0;32mI (791) esp_insights: =========================================[0m
+[1;31mE (791) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (801) app_insights: Failed to enabled insights command response[0m
+[0;32mI (801) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (811) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (811) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (821) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (831) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (831) app_wifi: Starting provisioning[0m
+[0;32mI (851) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (851) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (891) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (901) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (901) wifi:enable tsf[0m
+[0;32mI (901) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (901) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (911) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (911) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (921) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (931) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (931) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (941) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (941) NimBLE: disc_mode=2[0m
+[0;32mI (941) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (951) NimBLE: [0m
+
+[0;32mI (951) network_prov_mgr: Provisioning started with service name : PROV_53b3fd [0m
+[0;32mI (961) app_wifi: Provisioning started[0m
+[0;32mI (961) esp_rmaker_local: Event 1[0m
+[0;32mI (971) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (971) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (981) QRCODE: {"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀█▄▄█▀   █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄▄▀███▀▀ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀█ ▀ ██▄▀ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █▄█ █ ▀ ▀▀▀▀▀▀▀   
+  ▀█▄██▄▀  ▀▄ ▀▄ ▄▀▀▀▄█ ▄▄▄ ▀▄▄ ▄▄▀   
+  █▀▄▀▄▀▀ █▀  ▀▀▀▀▄▄█▄█ █▀ █  ▄█▄█▀   
+  ███ ██▀▀ ██ ▄▄██▄ ▀▀▄    ▄▀█ ▀▄▄▀   
+  ▀█ ▀██▀▄ ██ ▄ ▄█▄  █▄▀▄▄▀▄▄█  ▄     
+  █ ▄▄ ▄▀█▀█ █▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀▄▄▄ ▀██▄ ▄▀▄███  ▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀ ██▀▀ █▀ ▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █ █ ▀▀▄ ▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀▀ ▀▀▀██▄▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █▀█▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▄▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▀▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (1211) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}
+[0;32mI (1231) app_wifi: Provisioning Started. Name : PROV_53b3fd, POP : 68da4257[0m
+[0;32mI (41231) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (43711) esp_rmaker_core: New Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;33mW (49111) security1: Invalid state of session 0 (expected 2). Restarting session.[0m
+[1;31mE (49111) security1: Closing old session with id 1[0m
+[0;33mW (50461) esp_claim: Assisted Claiming Aborted.[0m
+[1;31mE (50461) esp_rmaker_core: esp_rmaker_assisted_claim_perform() returned -1. Aborting[0m
+[0;32mI (50461) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (50471) heap_metrics: free:0x11180 lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (50471) wifi:Haven't to connect to a suitable AP now![0m
+[0;33mW (50481) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (55141) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (55141) NimBLE: disc_mode=2[0m
+[0;32mI (55141) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (55151) NimBLE: [0m
+
+[0;32mI (323) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (323) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (333) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (353) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (353) button: IoT Button Version: 4.2.3[0m
+[0;32mI (353) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (353) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (363) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (383) wifi:wifi driver task: 3fcb5604, prio:23, stack:6656, core=0[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (383) wifi:wifi certification version: v7.0[0m
+[0;32mI (383) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (433) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[1;31mE (463) esp_rmaker_client_data: Failed to get client cert[0m
+[0;32mI (463) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;32mI (483) esp_claim: Private key already exists with matching type. No need to re-initialise it.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x216f0 lfb:0x1c000 min_free_ever:0x1edac[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (593) app_wifi: Starting provisioning[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (643) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (643) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (643) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (653) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (663) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (673) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (673) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (673) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (683) NimBLE: disc_mode=2[0m
+[0;32mI (683) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (693) NimBLE: [0m
+
+[0;32mI (693) network_prov_mgr: Provisioning started with service name : PROV_53b3fd [0m
+[0;32mI (703) app_wifi: Provisioning started[0m
+[0;32mI (703) esp_rmaker_local: Event 1[0m
+[0;32mI (703) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (713) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (723) QRCODE: {"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀█▄▄█▀   █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄▄▀███▀▀ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀█ ▀ ██▄▀ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █▄█ █ ▀ ▀▀▀▀▀▀▀   
+  ▀█▄██▄▀  ▀▄ ▀▄ ▄▀▀▀▄█ ▄▄▄ ▀▄▄ ▄▄▀   
+  █▀▄▀▄▀▀ █▀  ▀▀▀▀▄▄█▄█ █▀ █  ▄█▄█▀   
+  ███ ██▀▀ ██ ▄▄██▄ ▀▀▄    ▄▀█ ▀▄▄▀   
+  ▀█ ▀██▀▄ ██ ▄ ▄█▄  █▄▀▄▄▀▄▄█  ▄     
+  █ ▄▄ ▄▀█▀█ █▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀▄▄▄ ▀██▄ ▄▀▄███  ▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀ ██▀▀ █▀ ▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █ █ ▀▀▄ ▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀▀ ▀▀▀██▄▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █▀█▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▄▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▀▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (953) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}
+[0;32mI (973) app_wifi: Provisioning Started. Name : PROV_53b3fd, POP : 68da4257[0m
+[0;32mI (17933) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (19823) esp_rmaker_core: New Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;33mW (24953) security1: Invalid state of session 0 (expected 2). Restarting session.[0m
+[1;31mE (24953) security1: Closing old session with id 1[0m
+[0;33mW (26263) esp_claim: Assisted Claiming Aborted.[0m
+[1;31mE (26263) esp_rmaker_core: esp_rmaker_assisted_claim_perform() returned -1. Aborting[0m
+[0;32mI (26263) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;33mW (26263) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (30533) heap_metrics: free:0x111a4 lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (30533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (49433) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (49433) NimBLE: disc_mode=2[0m
+[0;32mI (49433) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (49443) NimBLE: [0m
+
+[0;32mI (323) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (333) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (353) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (353) button: IoT Button Version: 4.2.3[0m
+[0;32mI (353) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (353) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (363) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (383) wifi:wifi driver task: 3fcb5604, prio:23, stack:6656, core=0[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (383) wifi:wifi certification version: v7.0[0m
+[0;32mI (383) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (433) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[1;31mE (463) esp_rmaker_client_data: Failed to get client cert[0m
+[0;32mI (463) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;32mI (483) esp_claim: Private key already exists with matching type. No need to re-initialise it.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x216f0 lfb:0x1c000 min_free_ever:0x1edac[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (593) app_wifi: Starting provisioning[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (643) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (653) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (653) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (653) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (663) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (673) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (673) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (683) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (683) NimBLE: disc_mode=2[0m
+[0;32mI (683) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (693) NimBLE: [0m
+
+[0;32mI (693) network_prov_mgr: Provisioning started with service name : PROV_53b3fd [0m
+[0;32mI (703) app_wifi: Provisioning started[0m
+[0;32mI (703) esp_rmaker_local: Event 1[0m
+[0;32mI (713) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (713) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (723) QRCODE: {"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀█▄▄█▀   █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄▄▀███▀▀ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀█ ▀ ██▄▀ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █▄█ █ ▀ ▀▀▀▀▀▀▀   
+  ▀█▄██▄▀  ▀▄ ▀▄ ▄▀▀▀▄█ ▄▄▄ ▀▄▄ ▄▄▀   
+  █▀▄▀▄▀▀ █▀  ▀▀▀▀▄▄█▄█ █▀ █  ▄█▄█▀   
+  ███ ██▀▀ ██ ▄▄██▄ ▀▀▄    ▄▀█ ▀▄▄▀   
+  ▀█ ▀██▀▄ ██ ▄ ▄█▄  █▄▀▄▄▀▄▄█  ▄     
+  █ ▄▄ ▄▀█▀█ █▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀▄▄▄ ▀██▄ ▄▀▄███  ▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀ ██▀▀ █▀ ▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █ █ ▀▀▄ ▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀▀ ▀▀▀██▄▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █▀█▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▄▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▀▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (953) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}
+[0;32mI (973) app_wifi: Provisioning Started. Name : PROV_53b3fd, POP : 68da4257[0m
+[0;32mI (15463) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (16993) esp_rmaker_core: New Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;33mW (22433) security1: Invalid state of session 0 (expected 2). Restarting session.[0m
+[1;31mE (22433) security1: Closing old session with id 1[0m
+[0;33mW (23783) esp_claim: Assisted Claiming Aborted.[0m
+[1;31mE (23793) esp_rmaker_core: esp_rmaker_assisted_claim_perform() returned -1. Aborting[0m
+[0;32mI (23793) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;33mW (23793) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (30533) heap_metrics: free:0x111a4 lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (30533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (60533) heap_metrics: free:0x111a4 lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (60533) wifi:Haven't to connect to a suitable AP now![0m
+[0;33mW (83793) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (90533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (90533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (118733) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (118733) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (120533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (120533) wifi:Haven't to connect to a suitable AP now![0m
+[0;33mW (143793) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (150533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (150533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (180533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (180533) wifi:Haven't to connect to a suitable AP now![0m
+[0;33mW (203793) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (210533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (210533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (240533) heap_metrics: free:0x1112c lfb:0xf000 min_free_ever:0xc1b0[0m
+[0;33mW (240533) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (242213) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (242213) NimBLE: disc_mode=2[0m
+[0;32mI (242213) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (242223) NimBLE: [0m
+
+[0;33mW (263793) wifi:Haven't to connect to a suitable AP now![0m

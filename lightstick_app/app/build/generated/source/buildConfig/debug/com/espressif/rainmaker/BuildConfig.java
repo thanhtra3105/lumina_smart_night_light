@@ -8,7 +8,7 @@ public final class BuildConfig {
   public static final String APPLICATION_ID = "com.espressif.rainmaker";
   public static final String BUILD_TYPE = "debug";
   public static final int VERSION_CODE = 50;
-  public static final String VERSION_NAME = "2.5.0 - 301eb3c";
+  public static final String VERSION_NAME = "2.5.0 - 8a1dbea";
   // Field from default config.
   public static final String ALEXA_ACCESS_TOKEN_URL = "null";
   // Field from default config.
@@ -36,7 +36,7 @@ public final class BuildConfig {
   // Field from default config.
   public static final String GOOGLE_URL = "https://auth.rainmaker.espressif.com/oauth2/authorize?identity_provider=Google&redirect_uri=rainmaker://com.espressif.rainmaker/success&response_type=CODE&client_id=60i6kac5f9rjuetqnq5mnmaqv6";
   // Field from default config.
-  public static final String GitHash = "301eb3c";
+  public static final String GitHash = "8a1dbea";
   // Field from default config.
   public static final String POP = "";
   // Field from default config.

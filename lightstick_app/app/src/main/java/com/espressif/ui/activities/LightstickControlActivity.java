@@ -54,7 +54,7 @@ public class LightstickControlActivity extends AppCompatActivity {
     private SeekBar seekBrightness, seekSaturation, seekRssi, seekProximitySaturation;
     private LinearLayout panelManual, panelProximity, panelEvent, panelMusic, swatchesManual, swatchesProximity;
     private RadioGroup groupEffect;
-    private RadioButton effectStatic, effectMusic;
+    private RadioButton effectStatic;
     private HuePickerView huePickerManual, huePickerProximity;
 
     private String currentMode = "MANUAL";
@@ -138,7 +138,6 @@ public class LightstickControlActivity extends AppCompatActivity {
 
         groupEffect = findViewById(R.id.groupEffect);
         effectStatic = findViewById(R.id.effectStatic);
-        effectMusic = findViewById(R.id.effectMusic);
         huePickerManual = findViewById(R.id.huePickerManual);
         huePickerProximity = findViewById(R.id.huePickerProximity);
     }
@@ -192,7 +191,7 @@ public class LightstickControlActivity extends AppCompatActivity {
 
         groupEffect.setOnCheckedChangeListener((group, checkedId) -> {
             if (isUpdatingUi) return;
-            sendSingleParam("manual_effect", checkedId == R.id.effectMusic ? "MUSIC" : "STATIC");
+            sendSingleParam("manual_effect", "STATIC");
         });
 
         HuePickerView.HueChangedListener hueListener = new HuePickerView.HueChangedListener() {
@@ -359,8 +358,7 @@ public class LightstickControlActivity extends AppCompatActivity {
             }
         }
 
-        effectMusic.setChecked("MUSIC".equalsIgnoreCase(currentEffect));
-        effectStatic.setChecked(!"MUSIC".equalsIgnoreCase(currentEffect));
+        effectStatic.setChecked(true);
         stickPreview.setPreview(currentColor, currentPower);
         renderSwatches(swatchesManual);
         renderSwatches(swatchesProximity);

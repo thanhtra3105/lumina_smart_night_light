@@ -1,0 +1,302 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (364) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (364) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (374) pp: pp rom version: 9387209[0m
+[0;32mI (384) net80211: net80211 rom version: 9387209[0m
+[0;32mI (394) wifi:wifi driver task: 3fcb55c4, prio:23, stack:6656, core=0[0m
+[0;32mI (394) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (394) wifi:wifi certification version: v7.0[0m
+[0;32mI (394) wifi:config NVS flash: enabled[0m
+[0;32mI (404) wifi:config nano formatting: disabled[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (414) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (414) wifi:Init management short buffer num: 32[0m
+[0;32mI (414) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (424) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (424) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (434) wifi:Init static rx buffer num: 3[0m
+[0;32mI (434) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (444) wifi_init: accept mbox: 6[0m
+[0;32mI (444) wifi_init: tcpip mbox: 32[0m
+[0;32mI (444) wifi_init: udp mbox: 6[0m
+[0;32mI (444) wifi_init: tcp mbox: 6[0m
+[0;32mI (454) wifi_init: tcp tx win: 5760[0m
+[0;32mI (454) wifi_init: tcp rx win: 5760[0m
+[0;32mI (454) wifi_init: tcp mss: 1440[0m
+[0;32mI (454) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (464) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (474) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (484) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (484) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (484) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (484) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (494) esp_rmaker_node: Node ID ----- Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (504) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (504) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (504) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (514) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (514) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (534) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (534) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (544) heap_metrics: free:0x2131c lfb:0x1c000 min_free_ever:0x21300[0m
+[0;32mI (554) esp_insights: =========================================[0m
+[0;32mI (554) esp_insights: Insights enabled for Node ID Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (564) esp_insights: =========================================[0m
+[1;31mE (564) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (574) app_insights: Failed to enabled insights command response[0m
+[0;32mI (584) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (584) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (594) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (594) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (604) app_wifi: Starting provisioning[0m
+[0;32mI (614) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (654) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (654) wifi:enable tsf[0m
+[0;32mI (664) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (664) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (664) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (664) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (674) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (684) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (694) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (694) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (694) NimBLE: disc_mode=2[0m
+[0;32mI (694) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (704) NimBLE: [0m
+
+[0;32mI (714) network_prov_mgr: Provisioning started with service name : PROV_6fc67d [0m
+[0;32mI (714) app_wifi: Provisioning started[0m
+[0;32mI (714) esp_rmaker_local: Event 1[0m
+[0;32mI (724) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (734) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (734) QRCODE: {"ver":"v1","name":"PROV_6fc67d","pop":"e69739eb","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▄█ ▄▄ █▄▀▄ ▀▄▀ ▀▄ █▀▀▀▀▀█   
+  █ ███ █ ▄█▀█ ▄ ▄▄▄▄▄▄▀▀▀▄ █ ███ █   
+  █ ▀▀▀ █ ▄ █ ▀▄ ▄█▄▄▀ ▀█▀▄ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ ▀ ▀ █ ▀ █ ▀▄█▄▀▄▀ ▀▀▀▀▀▀▀   
+  ██▀▀█ ▀▀██▀ ▀█▄ ▄█▀▄▀▄▄▄▄▀▄▀ ▀▄█▄   
+     ▄ █▀ ▀█▄█▀▀ █  ▀ █▄█▄ █▀▄  ▄█    
+  ▀▀▄█ ▀▀▄██▄▀▄▀ ▀█▀▄▄▄▄▀▀ ▀▄▀▀ ▄▀▄   
+  ▀▀█ █ ▀ ▀▀▀ ▄▀ ▀▀  ▄ █▀▄▀█ ▀█ ▄▀▄   
+  █▄  ▄▄▀▀ ▄▀ ▀▀▀▀█▀▄▄ ▄    ▄▀▀▀ █▄   
+  ▄▀▄▄▄ ▀▀  ██▀▀ ▀▄▀█▄ ▄ ▄  ▄█▀ ▄▀▄   
+  ▄▄█▄  ▀█▄▀▄▀▄█▀ ▄▀██▀  ▀▀▄▄█▀ ▄ ▄   
+  █ ▄█▀ ▀█▀▀  ▄ ▀█▀▀█▄ █▀▄█ █▀▄▄▄▄▄   
+  ▀     ▀ ▄▀▀ ▀▀▀▀▄██▄ ▄ ▄█▀▀▀██▄▄█   
+  █▀▀▀▀▀█ ▀▄▀█▀ █▀  ▄  ▄ ▄█ ▀ █ ▄▀    
+  █ ███ █ █▄▀▀█▀ ▀█▀█▄█▄█ █▀▀██▀▄▀    
+  █ ▀▀▀ █ █▀█  ▀ █▄▀█▄██ ▄█ ▀█▄▀█▀    
+  ▀▀▀▀▀▀▀ ▀▀ ▀ ▀▀▀▀▀ ▀  ▀▀▀ ▀▀   ▀    
+                                      
+
+[0;32mI (974) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_6fc67d","pop":"e69739eb","transport":"ble"}
+[0;32mI (984) app_wifi: Provisioning Started. Name : PROV_6fc67d, POP : e69739eb[0m
+[0;32mI (29064) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (29064) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (29074) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (29304) esp_rmaker_chal_resp: Setting up response with node_id: Mmo5g6UJdLJ9mNQXQJeoD4, binary signature len: 70[0m
+[0;32mI (29304) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (31544) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (31564) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (37554) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (37554) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (37564) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (37574) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (37684) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (37684) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (37694) wifi:pm start, type: 1[0m
+
+[0;32mI (37694) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (37694) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (37754) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (37754) wifi_metrics: Wi-Fi RSSI crossed threshold -52[0m
+[0;32mI (38724) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (38724) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (38724) network_prov_mgr: STA Got IP[0m
+[0;32mI (38724) app_wifi: Provisioning successful[0m
+[0;32mI (38734) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (38734) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (38744) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (38744) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (38754) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (38764) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (38774) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (38774) event: handler already registered, overwriting[0m
+[0;33mW (38784) event: handler already registered, overwriting[0m
+[0;32mI (38784) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (38794) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (38794) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (38804) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (38814) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (38814) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (38824) heap_metrics: free:0xc388 lfb:0xb800 min_free_ever:0xc344[0m
+[0;32mI (38824) wifi_metrics: rssi:-52 min_rssi_ever:-52[0m
+[0;32mI (38834) esp_insights: Insights metadata changed[0m
+[0;33mW (38834) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (38854) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (38864) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (38874) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (39804) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (39924) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39924) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39924) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (39954) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (39964) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (41544) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (60544) heap_metrics: free:0x18700 lfb:0xc800 min_free_ever:0x6308[0m
+[0;32mI (60554) wifi_metrics: rssi:-52 min_rssi_ever:-52[0m
+[0;32mI (90544) heap_metrics: free:0x186fc lfb:0xc800 min_free_ever:0x6308[0m
+[0;32mI (90554) wifi_metrics: rssi:-52 min_rssi_ever:-52[0m
+[0;32mI (98824) esp_insights: Insights metadata changed[0m
+[0;32mI (116844) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (116844) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (120544) heap_metrics: free:0x185ec lfb:0xc800 min_free_ever:0x6308[0m
+[0;32mI (120554) wifi_metrics: rssi:-51 min_rssi_ever:-52[0m
+[0;32mI (146914) lightstick_main: Woke up from Auto Light Sleep via GPIO9[0m
+[0;32mI (150544) heap_metrics: free:0x185ec lfb:0xc800 min_free_ever:0x6308[0m
+[0;32mI (150554) wifi_metrics: rssi:-51 min_rssi_ever:-52[0m
+[0;32mI (353) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (353) button: IoT Button Version: 4.2.3[0m
+[0;32mI (353) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (353) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (363) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (383) wifi:wifi driver task: 3fcb574c, prio:23, stack:6656, core=0[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (393) wifi:wifi certification version: v7.0[0m
+[0;32mI (393) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (433) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x211f0 lfb:0x1c000 min_free_ever:0x211ec[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3063) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3063) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3063) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3083) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3183) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3183) wifi:security: WPA2-PSK, phy: bgn, rssi: -50[0m
+[0;32mI (3193) wifi:pm start, type: 1[0m
+
+[0;32mI (3193) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3203) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3203) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4233) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4233) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4233) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4233) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4243) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4253) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4273) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4273) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4283) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4293) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4293) esp_https_server: Starting server[0m
+[0;32mI (4303) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4303) esp_rmaker_local: esp_local_ctrl service started with name : Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (4313) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4323) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4323) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4333) esp_insights: Insights metadata changed[0m
+[0;33mW (4343) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4363) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5263) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6833) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (6833) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (6833) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (6843) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7073) lightstick: Boot complete, Wi-Fi connected, free heap=74064[0m
+[0;32mI (7073) esp_insights: Sending data to cloud[0m
+[1;31mE (7083) security1: Key mismatch. Close connection[0m
+[1;31mE (7083) security1: Session setup error -1[0m
+[1;31mE (7083) protocomm_httpd: Data handler failed[0m
+[0;33mW (7083) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (7073) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=67036 min_heap=64844[0m
+[0;32mI (7093) esp_insights: Sending data to cloud[0m
+[0;32mI (7103) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7113) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7123) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#AA00FF","event_scene":0,"event_rev":0,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"d33aa9d0","Type":1}}[0m
+[1;31mE (7153) security1: Key mismatch. Close connection[0m
+[0;32mI (7163) esp_insights: Insights metadata changed[0m
+[1;31mE (7163) security1: Session setup error -1[0m
+[1;31mE (7163) protocomm_httpd: Data handler failed[0m
+[0;33mW (7173) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (7443) esp_rmaker_ota_using_topics: Subscribing to: node/Mmo5g6UJdLJ9mNQXQJeoD4/otaurl[0m
+[0;32mI (7713) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (7903) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (7903) mode_mgr: Cached Event sequence (1 colors, rev=4) while in MANUAL[0m
+[0;33mW (7903) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (7913) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (7923) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;33mW (11303) protocomm_httpd: Closing session with ID: 3756747956[0m
+[0;32mI (12093) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (12453) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (12623) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (12623) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (12633) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (12633) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (12653) lightstick: Mode changed to MUSIC[0m
+[0;32mI (12653) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (17183) lightstick_main: Status: mode=MUSIC color=#00FFFF free_heap=78084 min_heap=60836[0m
+[0;32mI (18363) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (25333) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (27183) lightstick_main: Status: mode=MUSIC color=#00FFFF free_heap=78096 min_heap=60836[0m
+[0;32mI (30533) heap_metrics: free:0x13110 lfb:0xf800 min_free_ever:0xeda4[0m
+[0;32mI (30533) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+[0;32mI (30533) wifi_metrics: rssi:-51 min_rssi_ever:-51[0m

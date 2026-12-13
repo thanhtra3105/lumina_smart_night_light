@@ -38,7 +38,7 @@ public class OrganizerEventActivity extends AppCompatActivity {
     private static final int MAX_SEQ_COLORS = 8;
 
     private static final int[] QUICK_COLORS = {
-            0xFFFF5252, 0xFFFFB74D, 0xFFFFEB3B, 0xFF4CAF50, 0xFF448AFF, 0xFFAB47BC
+            0xFFFF0000, 0xFFFF9500, 0xFFFFFF00, 0xFF00FF00, 0xFF007BFF, 0xFFAA00FF
     };
 
     private TextView sceneSolid, sceneBreathe, sceneRainbow, scenePulse;
@@ -50,7 +50,7 @@ public class OrganizerEventActivity extends AppCompatActivity {
 
     private int selectedScene = 0;
     private boolean isSequenceMode = true;
-    private int selectedColor = 0xFF448AFF;
+    private int selectedColor = 0xFF007BFF;
     private int durationSec = 5;
     private int eventRev = 1;
     private final ArrayList<Integer> sequenceColors = new ArrayList<>();
@@ -60,9 +60,9 @@ public class OrganizerEventActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_organizer_event);
 
-        sequenceColors.add(0xFF448AFF);
-        sequenceColors.add(0xFF4CE5F2);
-        sequenceColors.add(0xFFA7F3F7);
+        sequenceColors.add(0xFF007BFF);
+        sequenceColors.add(0xFF00FFFF);
+        sequenceColors.add(0xFFAA00FF);
 
         bindViews();
         setupListeners();
