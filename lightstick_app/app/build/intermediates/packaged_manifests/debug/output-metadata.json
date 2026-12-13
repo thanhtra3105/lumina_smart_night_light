@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "artifactType": {
+    "type": "PACKAGED_MANIFESTS",
+    "kind": "Directory"
+  },
+  "applicationId": "com.espressif.rainmaker",
+  "variantName": "debug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "versionCode": 50,
+      "versionName": "2.5.0 - 301eb3c",
+      "outputFile": "AndroidManifest.xml"
+    }
+  ]
+}

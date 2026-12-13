@@ -1,11 +1,6 @@
 #include "esp_idf_version.h"
 #include "esp_log.h"
 #include "esp_pm.h"
-#include "esp_sleep.h"
-#include "esp_wifi.h"
-#include "driver/gpio.h"
-#include "freertos/FreeRTOS.h"
-#include "freertos/task.h"
 #include "sdkconfig.h"
 #include <stdio.h>
 
@@ -87,33 +82,9 @@ esp_err_t app_pm_lock_release(void)
 
 void app_pm_enter_light_sleep(void)
 {
-    ESP_LOGI(TAG, "Entering Light Sleep (LED off, press GPIO%d to wake)...",
+    ESP_LOGI(TAG, "Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO%d to wake)",
              CONFIG_LIGHTSTICK_BUTTON_GPIO);
-
     mode_manager_set_sleeping(true);
-    vTaskDelay(pdMS_TO_TICKS(120));
-
-    bool wifi_was_started = (esp_wifi_stop() == ESP_OK);
-
-    gpio_wakeup_enable((gpio_num_t)CONFIG_LIGHTSTICK_BUTTON_GPIO, GPIO_INTR_LOW_LEVEL);
-    esp_sleep_enable_gpio_wakeup();
-
-    esp_light_sleep_start();
-
-    gpio_wakeup_disable((gpio_num_t)CONFIG_LIGHTSTICK_BUTTON_GPIO);
-    esp_sleep_disable_wakeup_source(ESP_SLEEP_WAKEUP_GPIO);
-
-    /* Wait for button release so wakeup press does not trigger a mode change */
-    while (gpio_get_level((gpio_num_t)CONFIG_LIGHTSTICK_BUTTON_GPIO) == 0) {
-        vTaskDelay(pdMS_TO_TICKS(20));
-    }
-    vTaskDelay(pdMS_TO_TICKS(150));
-
-    if (wifi_was_started) {
-        esp_wifi_start();
-    }
-    mode_manager_set_sleeping(false);
-    ESP_LOGI(TAG, "Woke up from Light Sleep!");
 }
 
 #else

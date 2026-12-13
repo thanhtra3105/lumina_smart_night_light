@@ -1,0 +1,4 @@
+com/espressif/espressif/ExampleInstrumentedTest.java
+ com.espressif.espressif.ExampleInstrumentedTest
+com/espressif/rainmaker/test/BuildConfig.java
+ com.espressif.rainmaker.test.BuildConfig

@@ -171,6 +171,7 @@ ls_mode_t mode_manager_get_mode(void)
 void mode_manager_set_mode(ls_mode_t mode)
 {
     xSemaphoreTake(s_mutex, portMAX_DELAY);
+    s_sleeping = false;
     if (s_cfg.control_mode != mode) {
         ESP_LOGI(TAG, "Mode change: %s -> %s",
                  mode_manager_mode_to_str(s_cfg.control_mode),
@@ -256,6 +257,7 @@ void mode_manager_on_shake(void)
 void mode_manager_set_power(bool power)
 {
     xSemaphoreTake(s_mutex, portMAX_DELAY);
+    s_sleeping = false;
     s_cfg.power = power;
     apply_render_locked();
     settings_store_save(&s_cfg);
@@ -274,12 +276,23 @@ bool mode_manager_get_power(void)
 
 void mode_manager_set_sleeping(bool sleeping)
 {
+    if (!s_mutex) return;
     xSemaphoreTake(s_mutex, portMAX_DELAY);
     if (s_sleeping != sleeping) {
         s_sleeping = sleeping;
         apply_render_locked();
     }
     xSemaphoreGive(s_mutex);
+}
+
+bool mode_manager_is_sleeping(void)
+{
+    if (!s_mutex) return false;
+    bool s;
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    s = s_sleeping;
+    xSemaphoreGive(s_mutex);
+    return s;
 }
 
 void mode_manager_set_brightness(uint8_t brightness)

@@ -62,7 +62,7 @@ menu "Smart Lightstick Configuration"
 
     config LIGHTSTICK_PROXIMITY_DEFAULT_RSSI
         int "Default BLE Proximity RSSI Threshold (dBm)"
-        default -40
+        default -75
         range -95 -30
         help
             Default RSSI enter threshold for BLE Proximity Sync.

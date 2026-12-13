@@ -1,0 +1,1488 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com10 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com10'
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000ESP-ROM:esp32c3-api1-20210207[0m
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038a5e6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (25) boot: efuse block revision: v1.3[0m
+[0;32mI (29) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (60) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (73) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (86) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (109) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5f8c0h (391360) map[0m
+[0;32mI (179) esp_image: segment 1: paddr=0007f8e8 vaddr=3fc9b200 size=00730h (  1840) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=127d88h (1211784) map[0m
+[0;32mI (376) esp_image: segment 3: paddr=001a7db0 vaddr=3fc9b930 size=0301ch ( 12316) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=001aadd4 vaddr=40380000 size=1b158h (110936) load[0m
+[0;32mI (400) esp_image: segment 5: paddr=001c5f34 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (408) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (408) boot: Disabling RNG early entropy source...[0m
+[0;32mI (418) cpu_start: Unicore app[0m
+[0;32mI (427) cpu_start: Pro cpu start user code[0m
+[0;32mI (427) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (427) app_init: Application information:[0m
+[0;32mI (427) app_init: Project name:     lightstick[0m
+[0;32mI (431) app_init: App version:      1.0.0[0m
+[0;32mI (435) app_init: Compile time:     Dec 12 2026 18:44:58[0m
+[0;32mI (440) app_init: ELF file SHA256:  d0f7cae5b...[0m
+[0;32mI (444) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (449) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (453) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (457) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (460) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (467) heap_init: At 3FCA6B20 len 000194E0 (101 KiB): RAM[0m
+[0;32mI (472) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (478) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (484) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (490) spi_flash: detected chip: generic[0m
+[0;32mI (493) spi_flash: flash io: dio[0m
+[0;32mI (496) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (502) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (509) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (514) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (532) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (532) coexist: coexist rom version 9387209[0m
+[0;32mI (533) main_task: Started on CPU0[0m
+[0;32mI (533) main_task: Calling app_main()[0m
+[0;32mI (533) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (553) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (553) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (563) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (463) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (463) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (483) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (523) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (543) heap_metrics: free:0x223a4 lfb:0x1c000 min_free_ever:0x22388[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[0;32mI (543) esp_insights: Insights enabled for Node ID YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (553) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (563) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (573) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (583) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (593) app_wifi: Starting provisioning[0m
+[0;32mI (603) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (603) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (643) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (653) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (653) wifi:enable tsf[0m
+[0;32mI (663) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (663) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (663) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (663) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (673) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (683) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (693) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (693) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (693) NimBLE: disc_mode=2[0m
+[0;32mI (693) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (703) NimBLE: [0m
+
+[0;32mI (713) network_prov_mgr: Provisioning started with service name : PROV_cc9987 [0m
+[0;32mI (713) app_wifi: Provisioning started[0m
+[0;32mI (713) esp_rmaker_local: Event 1[0m
+[0;32mI (723) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (733) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (733) QRCODE: {"ver":"v1","name":"PROV_cc9987","pop":"bb81fee2","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀▄▄█   ▀ █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄ █ █▄▀█ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀▀▀▀▀ █▄  █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █ █ █▄█ ▀▀▀▀▀▀▀   
+  █▀ ▀█▄▀▄▄▀▄ ▀▄ ▄▀▀▄█ ▄▀▄▀ ▀▄▄ ▄▄▀   
+  ██▀▀▀▄▀▀ ▀  ▀▀▀▀▄█ ▄▀▀▄▀ █  ▄█▄█▀   
+   ███ ▄▀▀▄▀█ ▄▄██▄ ▄▀▀ █  ▄▀█ ▀▄▄▀   
+  ▄▄▀██ ▀▄█▄▀ ▄ ▄█▄  █▄  ▄▀▄▄█  ▄     
+  █▀▄▄▄ ▀▄▄ ▀█▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+   ▀ ▀ ▀▀▄█  ▄▀▄███ █▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀█ ▀▀▀ ▄▄▀▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █  █  ▀█▄█▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀   ▀▀ ▄▄ ▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█    █▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▄ ▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▄▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀▀▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (973) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_cc9987","pop":"bb81fee2","transport":"ble"}
+[0;32mI (983) app_wifi: Provisioning Started. Name : PROV_cc9987, POP : bb81fee2[0m
+[0;32mI (5823) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (12823) app_reset: Release button to trigger factory reset.[0m
+[0;32mI (14993) esp_rmaker_user_mapping: User Node mapping reset detected.[0m
+[0;32mI (14993) esp_rmaker_user_mapping: RainMaker config is not reported, waiting for the event before retrying user mapping.[0m
+[0;32mI (17033) wifi:flush txq[0m
+[0;32mI (17033) wifi:stop sw txq[0m
+[0;32mI (17033) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038d1da
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5f8c0h (391360) map[0m
+[0;32mI (178) esp_image: segment 1: paddr=0007f8e8 vaddr=3fc9b200 size=00730h (  1840) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=127d88h (1211784) map[0m
+[0;32mI (375) esp_image: segment 3: paddr=001a7db0 vaddr=3fc9b930 size=0301ch ( 12316) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=001aadd4 vaddr=40380000 size=1b158h (110936) load[0m
+[0;32mI (399) esp_image: segment 5: paddr=001c5f34 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (408) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (408) boot: Disabling RNG early entropy source...[0m
+[0;32mI (418) cpu_start: Unicore app[0m
+[0;32mI (426) cpu_start: Pro cpu start user code[0m
+[0;32mI (426) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (427) app_init: Application information:[0m
+[0;32mI (427) app_init: Project name:     lightstick[0m
+[0;32mI (431) app_init: App version:      1.0.0[0m
+[0;32mI (434) app_init: Compile time:     Dec 12 2026 18:44:58[0m
+[0;32mI (439) app_init: ELF file SHA256:  d0f7cae5b...[0m
+[0;32mI (444) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (448) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (452) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (456) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (460) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (466) heap_init: At 3FCA6B20 len 000194E0 (101 KiB): RAM[0m
+[0;32mI (471) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (477) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (483) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (489) spi_flash: detected chip: generic[0m
+[0;32mI (492) spi_flash: flash io: dio[0m
+[0;32mI (496) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (502) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (508) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (513) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (531) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (531) coexist: coexist rom version 9387209[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (532) main_task: Calling app_main()[0m
+[0;32mI (532) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (542) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (552) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (552) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (562) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (562) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (572) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (572) button: IoT Button Version: 4.2.3[0m
+[0;32mI (582) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (592) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (602) pp: pp rom version: 9387209[0m
+[0;32mI (602) net80211: net80211 rom version: 9387209[0m
+[0;32mI (612) wifi:wifi driver task: 3fcb44e4, prio:23, stack:6656, core=0[0m
+[0;32mI (612) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (612) wifi:wifi certification version: v7.0[0m
+[0;32mI (612) wifi:config NVS flash: enabled[0m
+[0;32mI (622) wifi:config nano formatting: disabled[0m
+[0;32mI (622) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (632) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (632) wifi:Init management short buffer num: 32[0m
+[0;32mI (642) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (642) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (642) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (652) wifi:Init static rx buffer num: 3[0m
+[0;32mI (652) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (662) wifi_init: accept mbox: 6[0m
+[0;32mI (662) wifi_init: tcpip mbox: 32[0m
+[0;32mI (662) wifi_init: udp mbox: 6[0m
+[0;32mI (662) wifi_init: tcp mbox: 6[0m
+[0;32mI (672) wifi_init: tcp tx win: 5760[0m
+[0;32mI (672) wifi_init: tcp rx win: 5760[0m
+[0;32mI (672) wifi_init: tcp mss: 1440[0m
+[0;32mI (682) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (682) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (692) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (702) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (702) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (702) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (702) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (712) esp_rmaker_node: Node ID ----- YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (722) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (722) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (722) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (732) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (742) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (742) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (752) esp_insights: RTC Store configuration changed. Discarding previous data from RTC buffers[0m
+[0;32mI (772) heap_metrics: free:0x223a4 lfb:0x1c000 min_free_ever:0x22388[0m
+[0;32mI (772) esp_insights: =========================================[0m
+[0;32mI (772) esp_insights: Insights enabled for Node ID YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (782) esp_insights: =========================================[0m
+[1;31mE (782) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (792) app_insights: Failed to enabled insights command response[0m
+[0;32mI (802) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (802) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (812) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (812) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (822) app_wifi: Starting provisioning[0m
+[0;32mI (842) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (842) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (872) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (882) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (892) wifi:enable tsf[0m
+[0;32mI (892) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (892) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (892) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (902) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (912) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (912) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (922) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (922) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (922) NimBLE: disc_mode=2[0m
+[0;32mI (932) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (942) NimBLE: [0m
+
+[0;32mI (942) network_prov_mgr: Provisioning started with service name : PROV_cc9987 [0m
+[0;32mI (942) app_wifi: Provisioning started[0m
+[0;32mI (952) esp_rmaker_local: Event 1[0m
+[0;32mI (952) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (962) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (972) QRCODE: {"ver":"v1","name":"PROV_cc9987","pop":"bb81fee2","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀▄▄█   ▀ █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄ █ █▄▀█ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀▀▀▀▀ █▄  █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █ █ █▄█ ▀▀▀▀▀▀▀   
+  █▀ ▀█▄▀▄▄▀▄ ▀▄ ▄▀▀▄█ ▄▀▄▀ ▀▄▄ ▄▄▀   
+  ██▀▀▀▄▀▀ ▀  ▀▀▀▀▄█ ▄▀▀▄▀ █  ▄█▄█▀   
+   ███ ▄▀▀▄▀█ ▄▄██▄ ▄▀▀ █  ▄▀█ ▀▄▄▀   
+  ▄▄▀██ ▀▄█▄▀ ▄ ▄█▄  █▄  ▄▀▄▄█  ▄     
+  █▀▄▄▄ ▀▄▄ ▀█▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+   ▀ ▀ ▀▀▄█  ▄▀▄███ █▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀█ ▀▀▀ ▄▄▀▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █  █  ▀█▄█▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀   ▀▀ ▄▄ ▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█    █▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▄ ▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▄▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀▀▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (1202) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_cc9987","pop":"bb81fee2","transport":"ble"}
+[0;32mI (1222) app_wifi: Provisioning Started. Name : PROV_cc9987, POP : bb81fee2[0m
+[0;32mI (30982) protocomm_nimble: mtu update event; conn_handle=1 cid=4 mtu=256[0m
+[0;32mI (45162) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (45162) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (45162) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (45402) esp_rmaker_chal_resp: Setting up response with node_id: YxkcXwP6FdMdqMuzjZDLBi, binary signature len: 71[0m
+[0;32mI (45402) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (47002) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (47032) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (53022) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (53022) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (53042) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (53072) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (57182) wifi:state: run -> init (0xfc0)[0m
+[0;32mI (57192) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (57192) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (57192) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (57202) network_prov_mgr: STA Disconnected[0m
+[1;31mE (57202) network_prov_mgr: Disconnect reason : 15[0m
+[1;31mE (57202) network_prov_mgr: STA Auth Error[0m
+[1;31mE (57212) app_wifi: Provisioning failed![0m
+	Reason : Wi-Fi station authentication failed
+	Please reset to factory and retry provisioning
+[1;31mE (60052) wifi:sta is connecting, cannot set config[0m
+[1;31mE (60062) network_prov_mgr: Failed to set wifi config, 0x3006[0m
+[0;32mI (62012) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (62022) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (62022) network_prov_mgr: STA Disconnected[0m
+[1;31mE (62022) network_prov_mgr: Disconnect reason : 205[0m
+[1;31mE (62022) wifi:sta is connecting, return error[0m
+[0;32mI (66842) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (66842) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (66852) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (66872) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (67082) wifi:connected with IMC Lab, aid = 6, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (67082) wifi:security: WPA2-PSK, phy: bgn, rssi: -43[0m
+[0;32mI (67092) wifi:pm start, type: 1[0m
+
+[0;32mI (67092) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (67092) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (67152) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (393) wifi:wifi certification version: v7.0[0m
+[0;32mI (393) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (393) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (413) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (483) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x22270 lfb:0x1c000 min_free_ever:0x2226c[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (633) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (653) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (653) wifi:enable tsf[0m
+[0;32mI (3063) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3063) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3073) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3093) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3223) wifi:connected with IMC Lab, aid = 6, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3223) wifi:security: WPA2-PSK, phy: bgn, rssi: -56[0m
+[0;32mI (3233) wifi:pm start, type: 1[0m
+
+[0;32mI (3233) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3243) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3293) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3293) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (4293) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (4293) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4293) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4293) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4303) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4313) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4313) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4323) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4333) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4333) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (4343) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4343) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4363) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4363) esp_https_server: Starting server[0m
+[0;32mI (4373) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4373) esp_rmaker_local: esp_local_ctrl service started with name : YxkcXwP6FdMdqMuzjZDLBi[0m
+[0;32mI (4383) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4383) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4393) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4403) esp_insights: Insights metadata changed[0m
+[0;33mW (4403) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/YxkcXwP6FdMdqMuzjZDLBi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4413) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/YxkcXwP6FdMdqMuzjZDLBi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4433) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/YxkcXwP6FdMdqMuzjZDLBi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5323) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6993) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (6993) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (6993) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7013) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7263) lightstick: Boot complete, Wi-Fi connected, free heap=75120[0m
+[0;32mI (7263) esp_insights: Sending data to cloud[0m
+[0;32mI (7263) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=69704 min_heap=69356[0m
+[0;32mI (7263) esp_insights: Sending data to cloud[0m
+[0;32mI (7293) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7303) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7303) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#AA00FF","event_scene":0,"event_rev":0,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-60,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"60836b93","Type":1}}[0m
+[0;32mI (7343) esp_insights: Insights metadata changed[0m
+[1;31mE (7523) security1: Key mismatch. Close connection[0m
+[1;31mE (7533) security1: Session setup error -1[0m
+[1;31mE (7533) protocomm_httpd: Data handler failed[0m
+[0;33mW (7533) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (7553) security1: Key mismatch. Close connection[0m
+[1;31mE (7553) security1: Session setup error -1[0m
+[1;31mE (7553) protocomm_httpd: Data handler failed[0m
+[0;33mW (7553) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (7613) esp_rmaker_ota_using_topics: Subscribing to: node/YxkcXwP6FdMdqMuzjZDLBi/otaurl[0m
+[0;32mI (7913) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8113) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (8113) mode_mgr: Cached Event sequence (3 colors, rev=2) while in MANUAL[0m
+[0;33mW (8113) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8123) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8133) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (12613) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;33mW (15093) protocomm_httpd: Closing session with ID: 3538165256[0m
+[0;32mI (17273) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=78828 min_heap=62424[0m
+[0;32mI (27273) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=82240 min_heap=62424[0m
+[0;32mI (30533) heap_metrics: free:0x14270 lfb:0x10000 min_free_ever:0xf3d8[0m
+[0;32mI (30533) wifi_metrics: rssi:-46 min_rssi_ever:-55[0m
+[0;32mI (33743) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (33753) lightstick: Mode changed to MUSIC[0m
+[0;32mI (33753) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MUSIC","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (37273) lightstick_main: Status: mode=MUSIC color=#00FFFF free_heap=82380 min_heap=62424[0m
+[0;32mI (44253) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (44263) lightstick: Mode changed to EVENT[0m
+[0;32mI (44263) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"EVENT","personal_color":"#00FFFF","active_color":"#4489FF"}}[0m
+[0;32mI (47003) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (47003) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (47003) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (47013) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (47013) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (47023) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (47033) ble_prox: BLE Proximity ACTIVE (threshold=-60 dBm)[0m
+[0;32mI (47043) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (47043) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (47063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (47063) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (47063) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (47073) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47073) NimBLE: disc_mode=2[0m
+[0;32mI (47083) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47093) NimBLE: [0m
+
+[0;32mI (47093) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (47093) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (47103) NimBLE: duration=forever[0m
+[0;32mI (47103) NimBLE: [0m
+
+[0;32mI (47273) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=18704 min_heap=13612[0m
+[0;32mI (47283) ble_prox: RSSI peer=0xEE21345C raw=-58 ema=-58 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=0.2s/23.0s[0m
+[0;32mI (47963) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=0.9s/24.0s[0m
+[0;32mI (48163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (48163) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (48163) NimBLE: disc_mode=2[0m
+[0;32mI (48163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (48173) NimBLE: [0m
+
+[0;32mI (48833) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=1.8s/25.1s[0m
+[0;32mI (49223) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (49223) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (49223) NimBLE: disc_mode=2[0m
+[0;32mI (49223) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (49233) NimBLE: [0m
+
+[0;32mI (49913) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-67 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=2.8s/26.1s[0m
+[0;32mI (50283) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50283) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50283) NimBLE: disc_mode=2[0m
+[0;32mI (50283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50293) NimBLE: [0m
+
+[0;32mI (50773) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=3.7s/27.2s[0m
+[0;32mI (51343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (51343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (51343) NimBLE: disc_mode=2[0m
+[0;32mI (51343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (51353) NimBLE: [0m
+
+[0;32mI (51513) ble_prox: RSSI peer=0xEE21345C raw=-58 ema=-61 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=4.4s/27.2s[0m
+[0;32mI (52403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (52403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (52403) NimBLE: disc_mode=2[0m
+[0;32mI (52403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (52413) NimBLE: [0m
+
+[0;32mI (52563) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=5.5s/28.3s[0m
+[0;32mI (53073) ble_prox: RSSI peer=0xEE21345C raw=-62 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=6.0s/29.3s[0m
+[0;32mI (53463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (53463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (53463) NimBLE: disc_mode=2[0m
+[0;32mI (53463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (53473) NimBLE: [0m
+
+[0;32mI (53773) ble_prox: RSSI peer=0xEE21345C raw=-57 ema=-61 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=6.7s/30.4s[0m
+[0;32mI (54503) ble_prox: RSSI peer=0xEE21345C raw=-60 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=7.4s/30.4s[0m
+[0;32mI (54523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54523) NimBLE: disc_mode=2[0m
+[0;32mI (54523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54533) NimBLE: [0m
+
+[0;32mI (55383) ble_prox: RSSI peer=0xEE21345C raw=-55 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=8.3s/31.4s[0m
+[0;32mI (55583) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (55583) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (55583) NimBLE: disc_mode=2[0m
+[0;32mI (55583) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (55593) NimBLE: [0m
+
+[0;32mI (56203) ble_prox: RSSI peer=0xEE21345C raw=-57 ema=-52 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=9.1s/32.5s[0m
+[0;32mI (56643) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (56643) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (56643) NimBLE: disc_mode=2[0m
+[0;32mI (56643) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (56653) NimBLE: [0m
+
+[0;32mI (57093) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-61 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=10.0s/33.5s[0m
+[0;32mI (57273) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=20296 min_heap=13612[0m
+[0;32mI (57703) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (57703) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (57703) NimBLE: disc_mode=2[0m
+[0;32mI (57703) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (57713) NimBLE: [0m
+
+[0;32mI (58133) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=11.1s/34.6s[0m
+[0;32mI (58763) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (58763) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (58763) NimBLE: disc_mode=2[0m
+[0;32mI (58763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (58773) NimBLE: [0m
+
+[0;32mI (58873) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=11.8s/34.6s[0m
+[0;32mI (59373) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=12.3s/35.6s[0m
+[0;32mI (59823) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (59823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (59823) NimBLE: disc_mode=2[0m
+[0;32mI (59823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (59833) NimBLE: [0m
+
+[0;32mI (60073) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=13.0s/36.7s[0m
+[0;32mI (60533) heap_metrics: free:0x4f48 lfb:0x4400 min_free_ever:0x352c[0m
+[0;32mI (60533) wifi_metrics: rssi:-31 min_rssi_ever:-55[0m
+[0;32mI (60813) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=13.7s/36.7s[0m
+[0;32mI (60883) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (60883) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (60883) NimBLE: disc_mode=2[0m
+[0;32mI (60883) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (60893) NimBLE: [0m
+
+[0;32mI (61323) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=14.2s/37.8s[0m
+[0;32mI (61943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (61943) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (61943) NimBLE: disc_mode=2[0m
+[0;32mI (61943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (61953) NimBLE: [0m
+
+[0;32mI (62743) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=15.7s/38.8s[0m
+[0;32mI (63003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (63003) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (63003) NimBLE: disc_mode=2[0m
+[0;32mI (63003) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63013) NimBLE: [0m
+
+[0;32mI (63253) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=16.2s/39.9s[0m
+[0;32mI (63983) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=16.9s/39.9s[0m
+[0;32mI (64063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64063) NimBLE: disc_mode=2[0m
+[0;32mI (64063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64073) NimBLE: [0m
+
+[0;32mI (65053) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=18.0s/40.9s[0m
+[0;32mI (65123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (65123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (65123) NimBLE: disc_mode=2[0m
+[0;32mI (65123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (65133) NimBLE: [0m
+
+[0;32mI (65743) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-72 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=18.7s/42.0s[0m
+[0;32mI (66183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (66183) NimBLE: disc_mode=2[0m
+[0;32mI (66183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (66193) NimBLE: [0m
+
+[0;32mI (66493) ble_prox: RSSI peer=0xEE21345C raw=-86 ema=-76 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=19.4s/43.1s[0m
+[0;33mW (67033) protocomm_httpd: Closing session with ID: 2069585994[0m
+[0;32mI (67483) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (67483) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (67483) NimBLE: disc_mode=2[0m
+[0;32mI (67483) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (67493) NimBLE: [0m
+
+[0;32mI (67493) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=10456 min_heap=7976[0m
+[0;32mI (67503) esp_insights: Sending data to cloud[0m
+[0;32mI (67923) ble_prox: RSSI peer=0xEE21345C raw=-86 ema=-77 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=20.8s/44.2s[0m
+[0;32mI (68543) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (68543) NimBLE: disc_mode=2[0m
+[0;32mI (68543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (68553) NimBLE: [0m
+
+[0;32mI (69353) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-72 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=22.3s/45.2s[0m
+[0;32mI (69603) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (69603) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (69603) NimBLE: disc_mode=2[0m
+[0;32mI (69603) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (69613) NimBLE: [0m
+
+[0;32mI (69853) ble_prox: RSSI peer=0xEE21345C raw=-87 ema=-76 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=22.8s/46.3s[0m
+[0;32mI (70583) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-72 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=23.5s/46.3s[0m
+[0;32mI (70663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (70663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (70663) NimBLE: disc_mode=2[0m
+[0;32mI (70663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (70673) NimBLE: [0m
+
+[0;32mI (71103) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-73 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=24.0s/47.4s[0m
+[0;32mI (71723) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (71723) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (71723) NimBLE: disc_mode=2[0m
+[0;32mI (71723) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (71733) NimBLE: [0m
+
+[0;32mI (71793) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=24.7s/48.4s[0m
+[0;33mW (72043) protocomm_httpd: Resetting socket session id as socket 58was closed[0m
+[0;32mI (72533) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=25.4s/48.4s[0m
+[0;32mI (72783) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (72783) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (72783) NimBLE: disc_mode=2[0m
+[0;32mI (72783) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (72793) NimBLE: [0m
+
+[0;32mI (73033) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=26.0s/49.5s[0m
+[0;32mI (73843) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (73843) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (73843) NimBLE: disc_mode=2[0m
+[0;32mI (73843) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (73853) NimBLE: [0m
+
+[0;32mI (74093) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-72 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=27.0s/50.5s[0m
+[0;32mI (74843) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-74 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=27.8s/50.5s[0m
+[0;32mI (74903) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (74903) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (74903) NimBLE: disc_mode=2[0m
+[0;32mI (74903) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (74913) NimBLE: [0m
+
+[0;32mI (75343) ble_prox: RSSI peer=0xEE21345C raw=-85 ema=-77 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=28.3s/51.6s[0m
+[0;32mI (75963) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (75963) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (75963) NimBLE: disc_mode=2[0m
+[0;32mI (75963) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (75973) NimBLE: [0m
+
+[0;32mI (76033) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-74 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=29.0s/52.7s[0m
+[0;32mI (76773) ble_prox: RSSI peer=0xEE21345C raw=-83 ema=-76 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=29.7s/52.7s[0m
+[0;32mI (77023) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (77023) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (77023) NimBLE: disc_mode=2[0m
+[0;32mI (77023) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (77033) NimBLE: [0m
+
+[0;32mI (77283) ble_prox: RSSI peer=0xEE21345C raw=-83 ema=-78 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=30.2s/53.7s[0m
+[0;32mI (77513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=9844 min_heap=6028[0m
+[0;33mW (77653) transport_base: Poll timeout or error, errno=Connection already in progress, fd=57, timeout_ms=10000[0m
+[1;31mE (77653) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (77653) mqtt_client: Error to resend data [0m
+[0;33mW (77663) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (78013) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-76 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=30.9s/53.7s[0m
+[0;32mI (78083) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (78083) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (78083) NimBLE: disc_mode=2[0m
+[0;32mI (78083) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (78093) NimBLE: [0m
+
+[0;32mI (78723) ble_prox: RSSI peer=0xEE21345C raw=-81 ema=-76 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=31.6s/54.8s[0m
+[0;32mI (79143) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (79143) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (79143) NimBLE: disc_mode=2[0m
+[0;32mI (79143) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (79153) NimBLE: [0m
+
+[0;32mI (80163) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-72 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=33.1s/55.8s[0m
+[0;32mI (80203) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (80203) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (80203) NimBLE: disc_mode=2[0m
+[0;32mI (80203) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (80213) NimBLE: [0m
+
+[0;32mI (81263) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (81263) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (81263) NimBLE: disc_mode=2[0m
+[0;32mI (81263) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (81273) NimBLE: [0m
+
+[0;32mI (81333) ble_prox: RSSI peer=0xEE21345C raw=-75 ema=-73 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=34.2s/58.0s[0m
+[0;32mI (82323) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (82323) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (82323) NimBLE: disc_mode=2[0m
+[0;32mI (82323) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (82333) NimBLE: [0m
+
+[0;32mI (82943) ble_prox: RSSI peer=0xEE21345C raw=-76 ema=-74 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=35.9s/59.0s[0m
+[0;32mI (83383) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (83383) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (83383) NimBLE: disc_mode=2[0m
+[0;32mI (83383) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (83393) NimBLE: [0m
+
+[0;32mI (84383) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-73 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=37.3s/60.1s[0m
+[0;32mI (84443) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (84443) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (84443) NimBLE: disc_mode=2[0m
+[0;32mI (84443) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (84453) NimBLE: [0m
+
+[0;32mI (84883) ble_prox: RSSI peer=0xEE21345C raw=-75 ema=-73 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=37.8s/61.1s[0m
+[0;32mI (85503) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (85503) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (85503) NimBLE: disc_mode=2[0m
+[0;32mI (85503) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (85513) NimBLE: [0m
+
+[0;32mI (86563) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (86563) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (86563) NimBLE: disc_mode=2[0m
+[0;32mI (86563) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (86573) NimBLE: [0m
+
+[0;32mI (87003) ble_prox: RSSI peer=0xEE21345C raw=-65 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=39.9s/63.3s[0m
+[0;32mI (87513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=24972 min_heap=6028[0m
+[0;32mI (87623) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (87623) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (87623) NimBLE: disc_mode=2[0m
+[0;32mI (87623) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (87633) NimBLE: [0m
+
+[0;33mW (87673) transport_base: Poll timeout or error, errno=Connection already in progress, fd=-1, timeout_ms=10000[0m
+[1;31mE (87673) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (87673) mqtt_client: Error sending ping[0m
+[1;31mE (87673) mqtt_client: Can't send ping, disconnected[0m
+[0;33mW (87683) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (87883) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=40.8s/64.3s[0m
+[0;32mI (88623) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=41.5s/64.3s[0m
+[0;32mI (88683) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (88683) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (88683) NimBLE: disc_mode=2[0m
+[0;32mI (88683) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (88693) NimBLE: [0m
+
+[0;32mI (89123) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=42.0s/65.4s[0m
+[0;32mI (89693) ble_prox: RSSI peer=0xEE21345C raw=-82 ema=-73 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=42.6s/65.4s[0m
+[0;32mI (89743) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (89743) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (89743) NimBLE: disc_mode=2[0m
+[0;32mI (89743) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (89753) NimBLE: [0m
+
+[0;32mI (90533) heap_metrics: free:0x62a4 lfb:0x1a00 min_free_ever:0x178c[0m
+[0;32mI (90533) wifi_metrics: rssi:-41 min_rssi_ever:-55[0m
+[0;32mI (90803) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (90803) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (90803) NimBLE: disc_mode=2[0m
+[0;32mI (90803) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (90813) NimBLE: [0m
+
+[0;32mI (91063) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-71 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=44.0s/67.5s[0m
+[0;32mI (91863) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (91863) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (91863) NimBLE: disc_mode=2[0m
+[0;32mI (91863) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (91873) NimBLE: [0m
+
+[0;32mI (92123) ble_prox: RSSI peer=0xEE21345C raw=-64 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=45.0s/68.6s[0m
+[0;32mI (92863) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=45.8s/68.6s[0m
+[0;32mI (92923) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (92923) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (92923) NimBLE: disc_mode=2[0m
+[0;32mI (92923) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (92933) NimBLE: [0m
+
+[0;32mI (93923) ble_prox: RSSI peer=0xEE21345C raw=-62 ema=-66 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=46.8s/69.6s[0m
+[0;32mI (93983) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (93983) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (93983) NimBLE: disc_mode=2[0m
+[0;32mI (93983) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (93993) NimBLE: [0m
+
+[0;32mI (94803) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=47.7s/70.7s[0m
+[0;32mI (95043) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (95043) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (95043) NimBLE: disc_mode=2[0m
+[0;32mI (95043) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (95053) NimBLE: [0m
+
+[0;32mI (95503) ble_prox: RSSI peer=0xEE21345C raw=-59 ema=-63 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=48.4s/71.7s[0m
+[0;32mI (96103) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (96103) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (96103) NimBLE: disc_mode=2[0m
+[0;32mI (96103) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (96113) NimBLE: [0m
+
+[0;32mI (96353) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-63 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=49.3s/72.8s[0m
+[0;32mI (97163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (97163) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (97163) NimBLE: disc_mode=2[0m
+[0;32mI (97163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (97173) NimBLE: [0m
+
+[0;32mI (97413) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-63 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=50.3s/73.9s[0m
+[0;32mI (97513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=25252 min_heap=6028[0m
+[0;32mI (98223) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (98223) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (98223) NimBLE: disc_mode=2[0m
+[0;32mI (98223) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (98233) NimBLE: [0m
+
+[0;32mI (98293) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=51.2s/74.9s[0m
+[0;32mI (99233) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-66 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=52.1s/74.9s[0m
+[0;32mI (99283) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (99283) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (99283) NimBLE: disc_mode=2[0m
+[0;32mI (99283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (99293) NimBLE: [0m
+
+[0;32mI (99763) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=52.7s/76.0s[0m
+[0;32mI (100323) ble_prox: RSSI peer=0xEE21345C raw=-56 ema=-61 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=53.2s/76.0s[0m
+[0;32mI (100343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (100343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (100343) NimBLE: disc_mode=2[0m
+[0;32mI (100343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (100353) NimBLE: [0m
+
+[0;32mI (101193) ble_prox: RSSI peer=0xEE21345C raw=-57 ema=-59 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=54.1s/77.1s[0m
+[0;32mI (101403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (101403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (101403) NimBLE: disc_mode=2[0m
+[0;32mI (101403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (101413) NimBLE: [0m
+
+[0;32mI (101883) ble_prox: RSSI peer=0xEE21345C raw=-55 ema=-57 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=54.8s/78.1s[0m
+[0;32mI (102463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (102463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (102463) NimBLE: disc_mode=2[0m
+[0;32mI (102463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (102473) NimBLE: [0m
+
+[0;32mI (103503) ble_prox: RSSI peer=0xEE21345C raw=-42 ema=-52 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=56.4s/79.2s[0m
+[0;32mI (103523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (103523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (103523) NimBLE: disc_mode=2[0m
+[0;32mI (103523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (103533) NimBLE: [0m
+
+[1;31mE (103933) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (103933) esp-tls: Failed to open new connection[0m
+[1;31mE (103933) transport_base: Failed to open a new connection[0m
+[1;31mE (103943) mqtt_client: Error transport connect[0m
+[1;31mE (103943) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (103963) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (104123) ble_prox: RSSI peer=0xEE21345C raw=-54 ema=-49 dBm (enter>=-60, exit<-80) state=SEARCH role=Follower age=57.0s/80.7s[0m
+[0;32mI (104123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (104123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (104133) NimBLE: disc_mode=2[0m
+[0;32mI (104133) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (104143) NimBLE: [0m
+
+[0;32mI (104143) ble_prox: Follower PAIRED with Leader 0xEE21345C hue=38 (ema=-49 dBm)[0m
+[0;32mI (104153) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#FFA100"}}[0m
+[0;32mI (104163) ble: Paired with peer 0xEE21345C at RSSI=-49 dBm[0m
+[0;32mI (104723) ble_prox: RSSI peer=0xEE21345C raw=-41 ema=-47 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=57.6s/81.0s[0m
+[0;32mI (105653) ble_prox: RSSI peer=0xEE21345C raw=-41 ema=-45 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=58.6s/81.0s[0m
+[0;32mI (106403) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-56 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=59.3s/81.0s[0m
+[0;32mI (107003) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-63 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=59.9s/83.4s[0m
+[0;32mI (107003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (107013) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (107013) NimBLE: disc_mode=2[0m
+[0;32mI (107023) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (107033) NimBLE: [0m
+
+[0;32mI (107033) ble_prox: Follower synced color from group (via 0xEE21345C) -> hue=120 sat=100[0m
+[0;32mI (107043) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FF00"}}[0m
+[0;32mI (107513) lightstick_main: Status: mode=PROXIMITY color=#00FF00 free_heap=31084 min_heap=6028[0m
+[0;32mI (107753) ble_prox: RSSI peer=0xEE21345C raw=-77 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=60.7s/83.4s[0m
+[0;32mI (108303) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=61.2s/83.4s[0m
+[0;32mI (109053) ble_prox: RSSI peer=0xEE21345C raw=-80 ema=-72 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=62.0s/83.4s[0m
+[0;32mI (109793) ble_prox: RSSI peer=0xEE21345C raw=-74 ema=-73 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=62.7s/83.4s[0m
+[0;32mI (110533) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=63.4s/83.4s[0m
+[0;32mI (110633) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (110633) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (110633) NimBLE: disc_mode=2[0m
+[0;32mI (110633) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (110643) NimBLE: [0m
+
+[0;32mI (110643) ble_prox: Follower synced color from group (via 0xEE21345C) -> hue=180 sat=100[0m
+[0;32mI (110653) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (111363) ble_prox: RSSI peer=0xEE21345C raw=-40 ema=-54 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=64.3s/87.3s[0m
+[0;32mI (111933) ble_prox: RSSI peer=0xEE21345C raw=-40 ema=-50 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=64.8s/87.3s[0m
+[0;32mI (112673) ble_prox: RSSI peer=0xEE21345C raw=-40 ema=-48 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=65.6s/87.3s[0m
+[0;32mI (113423) ble_prox: RSSI peer=0xEE21345C raw=-56 ema=-48 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=66.3s/87.3s[0m
+[0;32mI (114153) ble_prox: RSSI peer=0xEE21345C raw=-74 ema=-56 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=67.1s/87.3s[0m
+[0;32mI (115453) ble_prox: RSSI peer=0xEE21345C raw=-77 ema=-62 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=68.4s/87.3s[0m
+[0;32mI (116193) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-68 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=69.1s/87.3s[0m
+[0;32mI (116933) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=69.8s/87.3s[0m
+[0;32mI (117513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=30856 min_heap=6028[0m
+[0;32mI (117863) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=70.8s/87.3s[0m
+[0;32mI (118613) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-71 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=71.5s/87.3s[0m
+[0;32mI (119353) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-71 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=72.3s/87.3s[0m
+[0;32mI (119913) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-71 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=72.8s/87.3s[0m
+[0;32mI (120533) heap_metrics: free:0x70d0 lfb:0x2a00 min_free_ever:0x178c[0m
+[0;32mI (120533) wifi_metrics: rssi:-34 min_rssi_ever:-55[0m
+[0;32mI (121023) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-70 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=73.9s/87.3s[0m
+[0;32mI (123223) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-71 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=76.1s/87.3s[0m
+[0;32mI (123783) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-72 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=76.7s/87.3s[0m
+[0;32mI (124523) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-71 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=77.4s/87.3s[0m
+[0;32mI (125623) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-70 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=78.5s/87.3s[0m
+[1;31mE (125963) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (125963) esp-tls: Failed to open new connection[0m
+[1;31mE (125963) transport_base: Failed to open a new connection[0m
+[1;31mE (125973) mqtt_client: Error transport connect[0m
+[1;31mE (125973) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (125993) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (126363) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=79.3s/87.3s[0m
+[0;32mI (127463) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-68 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=80.4s/87.3s[0m
+[0;32mI (127513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=30884 min_heap=6028[0m
+[0;32mI (127513) esp_insights: Sending data to cloud[0m
+[0;32mI (128023) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=80.9s/87.3s[0m
+[0;32mI (128763) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-68 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=81.7s/87.3s[0m
+[0;32mI (129503) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=82.4s/87.3s[0m
+[0;32mI (130243) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-69 dBm (enter>=-60, exit<-80) state=PAIRED role=Follower age=83.2s/87.3s[0m
+[0;32mI (134853) ble_prox: All paired peers moved away/lost, unpairing[0m
+[0;32mI (134853) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (134853) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (134853) NimBLE: disc_mode=2[0m
+[0;32mI (134853) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (134863) NimBLE: [0m
+
+[0;32mI (135023) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (135023) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (135033) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (135033) NimBLE: disc_mode=2[0m
+[0;32mI (135033) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (135043) NimBLE: [0m
+
+[0;32mI (136103) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (136103) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (136103) NimBLE: disc_mode=2[0m
+[0;32mI (136103) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (136113) NimBLE: [0m
+
+[0;32mI (137163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (137163) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (137163) NimBLE: disc_mode=2[0m
+[0;32mI (137163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (137173) NimBLE: [0m
+
+[0;32mI (137513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=29916 min_heap=6028[0m
+[0;32mI (138223) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (138223) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (138223) NimBLE: disc_mode=2[0m
+[0;32mI (138223) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (138233) NimBLE: [0m
+
+[0;32mI (139283) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (139283) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (139283) NimBLE: disc_mode=2[0m
+[0;32mI (139283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (139293) NimBLE: [0m
+
+[0;32mI (140343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (140343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (140343) NimBLE: disc_mode=2[0m
+[0;32mI (140343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (140353) NimBLE: [0m
+
+[0;32mI (141403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (141403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (141403) NimBLE: disc_mode=2[0m
+[0;32mI (141403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (141413) NimBLE: [0m
+
+[0;32mI (142463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (142463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (142463) NimBLE: disc_mode=2[0m
+[0;32mI (142463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (142473) NimBLE: [0m
+
+[0;32mI (143523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (143523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (143523) NimBLE: disc_mode=2[0m
+[0;32mI (143523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (143533) NimBLE: [0m
+
+[0;32mI (144583) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (144583) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (144583) NimBLE: disc_mode=2[0m
+[0;32mI (144583) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (144593) NimBLE: [0m
+
+[0;32mI (145203) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=98.1s/0.0s[0m
+[0;32mI (145643) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (145643) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (145643) NimBLE: disc_mode=2[0m
+[0;32mI (145643) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (145653) NimBLE: [0m
+
+[0;32mI (145953) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=98.9s/0.0s[0m
+[0;32mI (146703) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (146703) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (146703) NimBLE: disc_mode=2[0m
+[0;32mI (146703) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (146713) NimBLE: [0m
+
+[0;32mI (147513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=26716 min_heap=6028[0m
+[0;32mI (147763) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (147763) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (147763) NimBLE: disc_mode=2[0m
+[0;32mI (147763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (147773) NimBLE: [0m
+
+[0;32mI (148823) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (148823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (148823) NimBLE: disc_mode=2[0m
+[0;32mI (148823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (148833) NimBLE: [0m
+
+[0;32mI (149883) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (149883) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (149883) NimBLE: disc_mode=2[0m
+[0;32mI (149883) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (149893) NimBLE: [0m
+
+[0;32mI (150533) heap_metrics: free:0x6864 lfb:0x2a00 min_free_ever:0x178c[0m
+[0;32mI (150533) wifi_metrics: rssi:-34 min_rssi_ever:-55[0m
+[0;32mI (150943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (150943) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (150943) NimBLE: disc_mode=2[0m
+[0;32mI (150943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (150953) NimBLE: [0m
+
+[0;32mI (152003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (152003) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (152003) NimBLE: disc_mode=2[0m
+[0;32mI (152003) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (152013) NimBLE: [0m
+
+[0;32mI (153063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (153063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (153063) NimBLE: disc_mode=2[0m
+[0;32mI (153063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (153073) NimBLE: [0m
+
+[0;32mI (154123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (154123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (154123) NimBLE: disc_mode=2[0m
+[0;32mI (154123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (154133) NimBLE: [0m
+
+[1;31mE (155053) esp-tls: [sock=57] select() timeout[0m
+[1;31mE (155053) esp-tls: Failed to open new connection[0m
+[1;31mE (155053) transport_base: Failed to open a new connection[0m
+[1;31mE (155053) mqtt_client: Error transport connect[0m
+[1;31mE (155053) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (155073) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (155183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (155183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (155183) NimBLE: disc_mode=2[0m
+[0;32mI (155183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (155193) NimBLE: [0m
+
+[0;32mI (156243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (156243) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (156243) NimBLE: disc_mode=2[0m
+[0;32mI (156243) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (156253) NimBLE: [0m
+
+[0;32mI (157303) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (157303) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (157303) NimBLE: disc_mode=2[0m
+[0;32mI (157303) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (157313) NimBLE: [0m
+
+[0;32mI (157513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=29228 min_heap=6028[0m
+[0;32mI (158363) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (158363) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (158363) NimBLE: disc_mode=2[0m
+[0;32mI (158363) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (158373) NimBLE: [0m
+
+[0;32mI (159423) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (159423) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (159423) NimBLE: disc_mode=2[0m
+[0;32mI (159423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (159433) NimBLE: [0m
+
+[0;32mI (160483) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (160483) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (160483) NimBLE: disc_mode=2[0m
+[0;32mI (160483) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (160493) NimBLE: [0m
+
+[0;32mI (161543) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (161543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (161543) NimBLE: disc_mode=2[0m
+[0;32mI (161543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (161553) NimBLE: [0m
+
+[0;32mI (162603) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (162603) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (162603) NimBLE: disc_mode=2[0m
+[0;32mI (162603) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (162613) NimBLE: [0m
+
+[0;32mI (163663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (163663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (163663) NimBLE: disc_mode=2[0m
+[0;32mI (163663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (163673) NimBLE: [0m
+
+[0;32mI (164723) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (164723) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (164723) NimBLE: disc_mode=2[0m
+[0;32mI (164723) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (164733) NimBLE: [0m
+
+[0;32mI (165783) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (165783) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (165783) NimBLE: disc_mode=2[0m
+[0;32mI (165783) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (165793) NimBLE: [0m
+
+[0;32mI (166843) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (166843) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (166843) NimBLE: disc_mode=2[0m
+[0;32mI (166843) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (166853) NimBLE: [0m
+
+[0;32mI (167513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=28376 min_heap=6028[0m
+[0;32mI (167903) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (167903) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (167903) NimBLE: disc_mode=2[0m
+[0;32mI (167903) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (167913) NimBLE: [0m
+
+[0;32mI (168963) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (168963) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (168963) NimBLE: disc_mode=2[0m
+[0;32mI (168963) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (168973) NimBLE: [0m
+
+[0;32mI (170023) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (170023) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (170023) NimBLE: disc_mode=2[0m
+[0;32mI (170023) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (170033) NimBLE: [0m
+
+[0;32mI (171083) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (171083) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (171083) NimBLE: disc_mode=2[0m
+[0;32mI (171083) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (171093) NimBLE: [0m
+
+[0;32mI (172143) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (172143) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (172143) NimBLE: disc_mode=2[0m
+[0;32mI (172143) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (172153) NimBLE: [0m
+
+[0;32mI (173203) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (173203) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (173203) NimBLE: disc_mode=2[0m
+[0;32mI (173203) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (173213) NimBLE: [0m
+
+[0;32mI (174263) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (174263) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (174263) NimBLE: disc_mode=2[0m
+[0;32mI (174263) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (174273) NimBLE: [0m
+
+[0;32mI (175323) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (175323) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (175323) NimBLE: disc_mode=2[0m
+[0;32mI (175323) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (175333) NimBLE: [0m
+
+[0;32mI (176383) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (176383) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (176383) NimBLE: disc_mode=2[0m
+[0;32mI (176383) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (176393) NimBLE: [0m
+
+[0;32mI (177443) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (177443) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (177443) NimBLE: disc_mode=2[0m
+[0;32mI (177443) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (177453) NimBLE: [0m
+
+[0;32mI (177513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=17228 min_heap=6028[0m
+[0;32mI (178503) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (178503) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (178503) NimBLE: disc_mode=2[0m
+[0;32mI (178503) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (178513) NimBLE: [0m
+
+[0;32mI (179203) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=132.1s/0.0s[0m
+[0;32mI (179563) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (179563) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (179563) NimBLE: disc_mode=2[0m
+[0;32mI (179563) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (179573) NimBLE: [0m
+
+[0;32mI (180303) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=133.2s/0.0s[0m
+[0;32mI (180533) heap_metrics: free:0x434c lfb:0x2a00 min_free_ever:0x178c[0m
+[0;32mI (180533) wifi_metrics: rssi:-34 min_rssi_ever:-55[0m
+[0;33mW (180553) esp-tls: Failed to open new connection in specified timeout[0m
+[1;31mE (180553) transport_base: Failed to open a new connection[0m
+[1;31mE (180553) mqtt_client: Error transport connect[0m
+[1;31mE (180553) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (180573) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (180623) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (180623) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (180623) NimBLE: disc_mode=2[0m
+[0;32mI (180623) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (180633) NimBLE: [0m
+
+[0;32mI (181253) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-68 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=134.2s/1.1s[0m
+[0;32mI (181683) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (181683) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (181683) NimBLE: disc_mode=2[0m
+[0;32mI (181683) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (181693) NimBLE: [0m
+
+[0;32mI (181943) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=134.9s/2.1s[0m
+[0;32mI (182743) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (182743) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (182743) NimBLE: disc_mode=2[0m
+[0;32mI (182743) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (182753) NimBLE: [0m
+
+[0;32mI (182813) ble_prox: RSSI peer=0xEE21345C raw=-68 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=135.7s/3.2s[0m
+[0;32mI (183803) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (183803) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (183803) NimBLE: disc_mode=2[0m
+[0;32mI (183803) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (183813) NimBLE: [0m
+
+[0;32mI (183863) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=136.8s/4.2s[0m
+[0;32mI (184743) ble_prox: RSSI peer=0xEE21345C raw=-82 ema=-70 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=137.7s/5.3s[0m
+[0;32mI (184863) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (184863) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (184863) NimBLE: disc_mode=2[0m
+[0;32mI (184863) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (184873) NimBLE: [0m
+
+[0;32mI (185483) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-65 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=138.4s/5.3s[0m
+[0;32mI (185923) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (185923) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (185923) NimBLE: disc_mode=2[0m
+[0;32mI (185923) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (185933) NimBLE: [0m
+
+[0;32mI (186173) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=139.1s/6.4s[0m
+[0;32mI (186983) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (186983) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (186983) NimBLE: disc_mode=2[0m
+[0;32mI (186983) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (186993) NimBLE: [0m
+
+[0;32mI (187053) ble_prox: RSSI peer=0xEE21345C raw=-62 ema=-63 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=140.0s/7.4s[0m
+[0;32mI (187513) lightstick_main: Status: mode=PROXIMITY color=#00FFFF free_heap=28900 min_heap=6028[0m
+[0;32mI (187513) esp_insights: Sending data to cloud[0m
+[0;32mI (187733) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-63 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=140.7s/8.5s[0m
+[0;32mI (188043) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (188043) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (188043) NimBLE: disc_mode=2[0m
+[0;32mI (188043) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (188053) NimBLE: [0m
+
+[0;32mI (188473) ble_prox: RSSI peer=0xEE21345C raw=-62 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=141.4s/8.5s[0m
+[0;32mI (188983) ble_prox: RSSI peer=0xEE21345C raw=-63 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=141.9s/9.5s[0m
+[0;32mI (189103) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (189103) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (189103) NimBLE: disc_mode=2[0m
+[0;32mI (189103) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (189113) NimBLE: [0m
+
+[0;32mI (190053) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-62 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=143.0s/10.6s[0m
+[0;32mI (190163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (190163) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (190163) NimBLE: disc_mode=2[0m
+[0;32mI (190163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (190173) NimBLE: [0m
+
+[0;32mI (191103) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-64 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=144.0s/11.7s[0m
+[0;32mI (191223) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (191223) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (191223) NimBLE: disc_mode=2[0m
+[0;32mI (191223) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (191233) NimBLE: [0m
+
+[0;32mI (191853) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-66 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=144.8s/11.7s[0m
+[0;32mI (192283) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (192283) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (192283) NimBLE: disc_mode=2[0m
+[0;32mI (192283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (192293) NimBLE: [0m
+
+[0;32mI (192713) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-60, exit<-80) state=SEARCH role=Leader age=145.6s/12.7s[0m
+[0;32mI (193343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (193343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (193343) NimBLE: disc_mode=2[0m
+[0;32mI (193343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (193353) NimBLE: [0m
+

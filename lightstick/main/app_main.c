@@ -65,18 +65,31 @@ static void allow_ble_proximity_once(void)
 static void btn_mode_single_click_cb(void *arg, void *data)
 {
     mpu6050_reset_inactivity();
+    if (mode_manager_is_sleeping()) {
+        mode_manager_set_sleeping(false);
+        ESP_LOGI(TAG, "Woke up from Auto Light Sleep via GPIO%d", CONFIG_LIGHTSTICK_BUTTON_GPIO);
+        return;
+    }
     mode_manager_cycle_mode();
 }
 
 static void btn_action_single_click_cb(void *arg, void *data)
 {
     mpu6050_reset_inactivity();
+    if (mode_manager_is_sleeping()) {
+        mode_manager_set_sleeping(false);
+        return;
+    }
     mode_manager_on_action_button();
 }
 
 static void btn_action_double_click_cb(void *arg, void *data)
 {
     mpu6050_reset_inactivity();
+    if (mode_manager_is_sleeping()) {
+        mode_manager_set_sleeping(false);
+        return;
+    }
     mode_manager_set_power(!mode_manager_get_power());
 }
 
@@ -120,9 +133,9 @@ void app_main(void)
     app_storage_init();
     ESP_ERROR_CHECK(app_pm_init());
     ESP_ERROR_CHECK(led_strip_driver_init());
+    ESP_ERROR_CHECK(mode_manager_init());
     audio_i2s_init();
     mpu6050_shake_init();
-    ESP_ERROR_CHECK(mode_manager_init());
     init_buttons();
 
     app_wifi_init();

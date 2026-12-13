@@ -24,6 +24,7 @@ void mode_manager_on_shake(void);
 void mode_manager_set_power(bool power);
 bool mode_manager_get_power(void);
 void mode_manager_set_sleeping(bool sleeping);
+bool mode_manager_is_sleeping(void);
 
 void mode_manager_set_brightness(uint8_t brightness);
 uint8_t mode_manager_get_brightness(void);

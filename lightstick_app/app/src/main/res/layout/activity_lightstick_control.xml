@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="13dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtDeviceTitle"
+                style="@style/Text.Heading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lightstick"
+                android:textSize="19sp" />
+
+            <TextView
+                android:id="@+id/txtDeviceStatus"
+                style="@style/Text.Muted"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="● Đang kết nối..." />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnMore"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="More options"
+            android:src="@drawable/ic_ls_more" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Lightstick Preview + Power + Brightness -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="206dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_preview"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="15dp">
+
+                <com.espressif.ui.widgets.LightstickPreviewView
+                    android:id="@+id/stickPreview"
+                    android:layout_width="114dp"
+                    android:layout_height="178dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/Text.Heading"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Power" />
+
+                        <androidx.appcompat.widget.SwitchCompat
+                            android:id="@+id/switchPower"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="true" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/Text.Heading"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Brightness" />
+
+                        <TextView
+                            android:id="@+id/txtBrightness"
+                            style="@style/Text.Body"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="25%"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <SeekBar
+                        android:id="@+id/seekBrightness"
+                        android:layout_width="match_parent"
+                        android:layout_height="38dp"
+                        android:max="100"
+                        android:progress="25"
+                        android:progressTint="@color/primary"
+                        android:thumbTint="@color/primary_dark" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 4 Modes Selector -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <TextView
+                    android:id="@+id/modeEvent"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip"
+                    android:drawableTop="@drawable/ic_ls_event"
+                    android:drawablePadding="5dp"
+                    android:gravity="center"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="10dp"
+                    android:text="Event"
+                    android:textColor="@color/ink"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/modeProximity"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip"
+                    android:drawableTop="@drawable/ic_ls_proximity"
+                    android:drawablePadding="5dp"
+                    android:gravity="center"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="10dp"
+                    android:text="Proximity"
+                    android:textColor="@color/ink"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/modeManual"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_soft"
+                    android:drawableTop="@drawable/ic_ls_manual"
+                    android:drawablePadding="5dp"
+                    android:gravity="center"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="10dp"
+                    android:text="Manual"
+                    android:textColor="@color/primary_dark"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/modeMusic"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_chip"
+                    android:drawableTop="@drawable/ic_ls_music"
+                    android:drawablePadding="5dp"
+                    android:gravity="center"
+                    android:paddingTop="12dp"
+                    android:paddingBottom="10dp"
+                    android:text="Music"
+                    android:textColor="@color/ink"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- MANUAL Panel -->
+            <LinearLayout
+                android:id="@+id/panelManual"
+                style="@style/Widget.Lightstick.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Effect" />
+
+                <RadioGroup
+                    android:id="@+id/groupEffect"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <RadioButton
+                        android:id="@+id/effectStatic"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:buttonTint="@color/primary_dark"
+                        android:checked="true"
+                        android:drawableStart="@drawable/ic_ls_sun"
+                        android:drawablePadding="10dp"
+                        android:paddingStart="6dp"
+                        android:text="Static (Solid Color)"
+                        android:textColor="@color/ink" />
+
+                    <RadioButton
+                        android:id="@+id/effectMusic"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:buttonTint="@color/primary_dark"
+                        android:drawableStart="@drawable/ic_ls_music"
+                        android:drawablePadding="10dp"
+                        android:paddingStart="6dp"
+                        android:text="Music Sync (Microphone)"
+                        android:textColor="@color/ink" />
+                </RadioGroup>
+
+                <TextView
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Color" />
+
+                <LinearLayout
+                    android:id="@+id/swatchesManual"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.Heading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Hue" />
+
+                    <TextView
+                        android:id="@+id/txtHue"
+                        style="@style/Text.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="180°" />
+                </LinearLayout>
+
+                <com.espressif.ui.widgets.HuePickerView
+                    android:id="@+id/huePickerManual"
+                    android:layout_width="match_parent"
+                    android:layout_height="37dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.Heading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Saturation" />
+
+                    <TextView
+                        android:id="@+id/txtSaturation"
+                        style="@style/Text.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="100%" />
+                </LinearLayout>
+
+                <SeekBar
+                    android:id="@+id/seekSaturation"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:max="100"
+                    android:progress="100"
+                    android:progressTint="@color/primary"
+                    android:thumbTint="@color/primary_dark" />
+            </LinearLayout>
+
+            <!-- PROXIMITY Panel -->
+            <LinearLayout
+                android:id="@+id/panelProximity"
+                style="@style/Widget.Lightstick.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.Heading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Enable BLE pairing" />
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/switchProximity"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Gậy bật Proximity trước làm Leader và chia sẻ màu cho Follower ở gần." />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.Heading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="RSSI threshold" />
+
+                    <TextView
+                        android:id="@+id/txtRssi"
+                        style="@style/Text.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="-40 dBm" />
+                </LinearLayout>
+
+                <SeekBar
+                    android:id="@+id/seekRssi"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:max="65"
+                    android:progress="55"
+                    android:progressTint="@color/primary"
+                    android:thumbTint="@color/primary_dark" />
+
+                <TextView
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Leader Color" />
+
+                <LinearLayout
+                    android:id="@+id/swatchesProximity"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal" />
+
+                <com.espressif.ui.widgets.HuePickerView
+                    android:id="@+id/huePickerProximity"
+                    android:layout_width="match_parent"
+                    android:layout_height="37dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/Text.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Saturation" />
+
+                    <TextView
+                        android:id="@+id/txtProximitySaturation"
+                        style="@style/Text.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="100%" />
+                </LinearLayout>
+
+                <SeekBar
+                    android:id="@+id/seekProximitySaturation"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:max="100"
+                    android:progress="100"
+                    android:progressTint="@color/primary"
+                    android:thumbTint="@color/primary_dark" />
+            </LinearLayout>
+
+            <!-- MUSIC Panel -->
+            <LinearLayout
+                android:id="@+id/panelMusic"
+                style="@style/Widget.Lightstick.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Music Sync Mode" />
+
+                <TextView
+                    style="@style/Text.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Đèn đang nháy theo cường độ và nhịp Beat từ micro INMP441 (16 kHz)." />
+
+                <TextView
+                    style="@style/Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Tự tắt LED khi yên tĩnh (&lt; 45 dB). Nhấn nút GPIO10 hai lần để bật/tắt nguồn." />
+            </LinearLayout>
+
+            <!-- EVENT Panel -->
+            <LinearLayout
+                android:id="@+id/panelEvent"
+                style="@style/Widget.Lightstick.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.Heading"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Event Mode" />
+
+                <TextView
+                    style="@style/Text.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Gậy đang đồng bộ theo tín hiệu sự kiện mới nhất từ Ban tổ chức (đồng bộ thời gian thực)." />
+
+                <TextView
+                    style="@style/Text.Muted"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Lệnh sự kiện chỉ do Ban tổ chức phát; người dùng thông thường chỉ xem trạng thái." />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

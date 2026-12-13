@@ -20,8 +20,8 @@ static const char *TAG = "ble_prox";
 
 #define LS_MFG_MAGIC 0x4C53 /* "LS" */
 #define MAX_PROX_PEERS 6
-#define PROX_HYSTERESIS_DBM 20
-#define PROX_ENTER_MS 500
+#define PROX_HYSTERESIS_DBM 30
+#define PROX_ENTER_MS 300
 #define PROX_EXIT_MS 2000
 #define PROX_PROPOSE_TO_MS 6000
 #define PROX_COOLDOWN_MS 3000
@@ -286,7 +286,8 @@ static void handle_peer_beacon(const ls_ble_beacon_t *b, int8_t rssi) {
 
   if (s_state == PROX_STATE_IDLE) {
     /* If a Leader is already proposing directly to us and RSSI is close enough
-     * (allow 5 dB margin for asymmetric TX/RX antennas between boards), accept immediately */
+     * (allow 5 dB margin for asymmetric TX/RX antennas between boards), accept
+     * immediately */
     if (b->state == PROX_STATE_PROPOSE && b->peer_id == s_self_id) {
       if (filt_rssi >= (s_enter_thresh - 5)) {
         s_leader_id = b->node_id;

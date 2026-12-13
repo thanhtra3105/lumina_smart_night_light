@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#8864e4</color>
+    <color name="colorPrimaryDark">#1a1a1a</color>
+    <color name="colorAccent">#8181a8</color>
+    <color name="blue">#0033CC</color>
+    <color name="orange">#FF9900</color>
+    <color name="color_esp_logo">#CA1627</color>
+
+    <color name="toolbar_items">#CBCBCB</color>
+    <color name="text_border_default">#303232</color>
+    <color name="text_border_selected">#4EA9DC</color>
+    <color name="alert">#AC1600</color>
+    <color name="button_default">#329AD6</color>
+    <color name="color_text_on">#4CAF50</color>
+    <color name="color_text_off">#CA1627</color>
+    <color name="color_err_text">#FF3B30</color>
+
+    <!-- New colors -->
+
+    <color name="color_border">#f2f1fc</color>
+    <color name="color_text">#1a1a1a</color>
+    <color name="color_background">#f6f6fb</color>
+    <color name="color_orange">#ff5207</color>
+    <color name="color_text_secondary">#8181a8</color>
+    <color name="color_remove">#ffeee6</color>
+    <color name="color_dark_gray">#555555</color>
+    <color name="color_light_gray">#BBBBBB</color>
+
+    <!-- Lightstick UI Colors -->
+    <color name="blue_deep">#155B73</color>
+    <color name="primary">#27B9D5</color>
+    <color name="primary_dark">#078AA8</color>
+    <color name="primary_light">#D9F5FB</color>
+    <color name="background">#F5FAFC</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="ink">#182531</color>
+    <color name="muted">#748290</color>
+    <color name="divider">#E3EDF2</color>
+    <color name="mint">#76E6E6</color>
+    <color name="good">#29C878</color>
+
+</resources>

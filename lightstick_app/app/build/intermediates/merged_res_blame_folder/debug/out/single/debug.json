@@ -1,0 +1,1498 @@
+[
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_rainbow.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_rainbow.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_title_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-hdpi\\ic_title_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_scene_detail.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_scene_detail.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_account_settings.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_account_settings.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi_select.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi_select.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_schedule_param.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_schedule_param.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_no_camera_permission.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_no_camera_permission.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_alexa_vertical.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_alexa_vertical.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_remove_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_remove_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_wifi_access_point.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_wifi_access_point.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_esp_rainmaker_launcher_round.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-hdpi\\ic_esp_rainmaker_launcher_round.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_provisioning.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_provisioning.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_scan_qr_code.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_scan_qr_code.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\xml_network_security_config.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_broadcast.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_broadcast.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_error.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_error.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_group_tab.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_group_tab.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_no_location_permission.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_no_location_permission.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_main.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_add_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_add_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_checkbox_checked.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_checkbox_checked.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_esp_rainmaker_launcher.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_esp_rainmaker_launcher.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_pop.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_pop.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_home_screen.jpg.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_home_screen.jpg"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_right_arrow.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xhdpi\\ic_right_arrow.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_delete_user_confirm.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_delete_user_confirm.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_remove_circle.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_remove_circle.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_organizer_event.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_organizer_event.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_soft.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_soft.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_refresh.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_group_node.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_group_node.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_thermostat.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_thermostat.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_bulb.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_bulb.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_sign_up_confirm.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_sign_up_confirm.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_node_device_list.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_node_device_list.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_switch.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_switch.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_lock.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_status_offline.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_status_offline.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_checkbox_on.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_checkbox_on.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_launcher_background.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_side_arrow.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_side_arrow.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_layout_group_page.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\layout_group_page.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_toolbar.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\toolbar.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_node.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_node.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_brightness_low.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_brightness_low.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_about.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_esp_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_esp_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_card.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_btn.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_btn.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_checkbox_indeterminate.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_checkbox_indeterminate.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_music.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_music.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_info_new.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_info_new.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_on.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_on.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_node_info.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_node_info.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_google.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_google.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_param_hue.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_param_hue.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_checked.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\checked.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_signup.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_signup.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_scene_detail.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_scene_detail.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_account_setting.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_account_setting.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_user_profile.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_user_profile.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_remove_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_remove_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_breathe.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_breathe.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_add_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_add_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_brightness_high.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_brightness_high.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_notify_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxhdpi\\ic_notify_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_plus.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_plus.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_alexa_app_linking.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_alexa_app_linking.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_event.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_event.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_dialog_wifi_network.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\dialog_wifi_network.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_tab_devices.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_tab_devices.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_notification.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_claiming.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_claiming.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_github.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_github.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_devices.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_devices.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_forgot_password.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_groups.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_groups.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_pulse.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_pulse.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_dark_box.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_dark_box.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_notify_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxxhdpi\\ic_notify_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_offline.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_offline.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_right_arrow.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-mdpi\\ic_right_arrow.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi_full.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi_full.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_title_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xhdpi\\ic_title_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_delete_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_delete_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_right_arrow.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_right_arrow.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_shared_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_shared_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_notify_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-hdpi\\ic_notify_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_group.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_group.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_claiming.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_claiming.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_cct_low.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_cct_low.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\menu_menu_toolbar.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\menu\\menu_toolbar.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_delete_user_req.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_delete_user_req.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_bleprovision_landing.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_bleprovision_landing.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_esp_tool_bar.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\esp_tool_bar.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_actions.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_actions.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_change_password.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_change_password.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_badge.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_splash.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_proximity.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_proximity.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_notify_decline.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_notify_decline.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\xml_prefrences.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\xml\\prefrences.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_no_devices.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_no_devices.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_output_off.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_output_off.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_schedules.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_schedules.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_right_arrow.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxhdpi\\ic_right_arrow.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_esp_rainmaker_launcher.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_esp_rainmaker_launcher.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_param.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_param.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_pill.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxhdpi_ic_esp_rainmaker_launcher_round.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_esp_rainmaker_launcher_round.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_schedule.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_schedule.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_provision.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_provision.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_alexa_horizontal.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_alexa_horizontal.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_alexa_app_linking.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_alexa_app_linking.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_edit_text.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_edit_text.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_node_details.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_node_details.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_pop.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_pop.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_sun.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_sun.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_esp_rainmaker_launcher_round.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xhdpi\\ic_esp_rainmaker_launcher_round.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_btn_delete_user.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\btn_delete_user.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_dialog_user_email.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\dialog_user_email.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_group_node_selection.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_group_node_selection.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_voice_services.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_voice_services.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_app_actionbar.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\app_actionbar.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_tab_scenes.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_tab_scenes.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_btn_add_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\btn_add_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_esp_main.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_esp_main.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_connect_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_connect_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_output_on.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_output_on.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_group_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_group_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_plus.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_plus.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_btn_remove_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\btn_remove_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\raw_rainmaker_ca.crt.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\raw\\rainmaker_ca.crt"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_action.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_action.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_switch_off.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_switch_off.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_brand_gradient.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_brand_gradient.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xhdpi_ic_esp_rainmaker_launcher.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xhdpi\\ic_esp_rainmaker_launcher.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_group_detail.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_group_detail.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_swatch_circle.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_swatch_circle.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_device_outlet.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_device_outlet.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_outline.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_outline.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_account.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_account.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_esp_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_esp_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_alert.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_alert.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_mode_hint.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_mode_hint.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_lock.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_lock.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-xxxhdpi_ic_esp_rainmaker_launcher_round.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_esp_rainmaker_launcher_round.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_checkbox_unselected.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_checkbox_unselected.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_plus.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_plus.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_tab_schedules.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_tab_schedules.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_account_circle_white.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_account_circle_white.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_user.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_user.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xhdpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_fan.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_fan.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_switch_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_switch_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_wifi_config.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_wifi_config.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bluetooth_icon.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bluetooth_icon.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_checkbox_unselected.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_checkbox_unselected.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_dialog_organizer_auth.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\dialog_organizer_auth.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_add.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_more.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_more.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_login.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_menu_add.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_menu_add.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_bubble.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_bubble.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_user_profile.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_user_profile.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_title_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-mdpi\\ic_title_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_activate.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_activate.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_provision_landing.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_provision_landing.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_bleprovision_landing.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_bleprovision_landing.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_lightstick_circle.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_lightstick_circle.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_dropdown.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_dropdown.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_lightstick_control.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_lightstick_control.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_claiming.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_claiming.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_gva.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_gva.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_checkbox_unchecked.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_checkbox_unchecked.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_sharing_request.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_sharing_request.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_node_info.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_node_info.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_switch_on.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_switch_on.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_user_profile.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_user_profile.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_notify_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xhdpi\\ic_notify_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_ble_scan.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_ble_scan.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\color_logout_text_color_state.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\color\\logout_text_color_state.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_notify_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-mdpi\\ic_notify_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_info.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_info.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_esp_splash.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_esp_splash.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_status_online.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_status_online.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_add_schedule.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_add_schedule.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_double_seekbar.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\double_seekbar.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_node_details.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_node_details.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_switch_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_switch_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_param_switch.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_param_switch.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_tab_devices.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_tab_devices.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\menu_menu_group.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\menu\\menu_group.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi_3.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi_3.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_scenes.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_scenes.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_bulb_cct.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_bulb_cct.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_btn_google.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\btn_google.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_back.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_cloud.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_cloud.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xhdpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-hdpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_notifications.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_esp_splash.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxxhdpi\\ic_esp_splash.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_temp_sensor.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_temp_sensor.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_wifi_config.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_wifi_config.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_solid.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_solid.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_actions.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_actions.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_attribute_param.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_attribute_param.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_alexa.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_alexa.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_row.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_row.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_bulb_rgb.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_bulb_rgb.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi_2.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi_2.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_right_arrow.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxxhdpi\\ic_right_arrow.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_lightstick_card.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_lightstick_card.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_lumina_logo.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_lumina_logo.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_hue_gradient.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_hue_gradient.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_cct_high.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_cct_high.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_reset_password.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_reset_password.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_notify_accept.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_notify_accept.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxxhdpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_right_arrow.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-hdpi\\ic_right_arrow.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_dialog_attribute.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\dialog_attribute.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_output_disable.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_output_disable.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_user_profile.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_user_profile.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_checkbox.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_checkbox.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_saturation_low.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_saturation_low.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_button.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\button.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_more.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_more.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_notification.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_device_outlet.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_device_outlet.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_wifi_scan_list.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_wifi_scan_list.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_sharing_request_1.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_sharing_request_1.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_wifi_1.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_wifi_1.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_google.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_google.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_node_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_node_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_forgot_password.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\fragment_forgot_password.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_output_disable.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_output_disable.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_esp_rainmaker_launcher_round.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-mdpi\\ic_esp_rainmaker_launcher_round.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_tab_setting.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_tab_setting.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\menu_menu_bottom_tabs.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\menu\\menu_bottom_tabs.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_chevron.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_chevron.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_checkbox_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_checkbox_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_primary.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_primary.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_checkbox_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_checkbox_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_arrow_left.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_arrow_left.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_consent.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_consent.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_saturation_high.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_saturation_high.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_manual.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_manual.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_account.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_account.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_chip.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_alert.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_alert.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_btn_github.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\btn_github.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_preview.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_preview.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-hdpi_ic_esp_rainmaker_launcher.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-hdpi\\ic_esp_rainmaker_launcher.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_info_new.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_info_new.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\mipmap-mdpi_ic_esp_rainmaker_launcher.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\mipmap-mdpi\\ic_esp_rainmaker_launcher.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_device_off.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_device_off.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxhdpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_bg_group_tab_selected.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\bg_group_tab_selected.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_remove_device.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxxhdpi\\ic_remove_device.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_current_user_details.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\current_user_details.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_ls_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_ls_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_error.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-mdpi\\ic_error.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-hdpi_ic_output_off.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-hdpi\\ic_output_off.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_output_on.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-xxhdpi\\ic_output_on.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_content_esp_device.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\content_esp_device.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_add_schedule.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_add_schedule.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_dialog_prefix.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\dialog_prefix.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_scene.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\item_scene.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxxhdpi_ic_title_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxxhdpi\\ic_title_rainmaker.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_change_password.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_checkbox_off.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_checkbox_off.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-mdpi_ic_info.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-mdpi\\ic_info.png"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable_ic_app.xml.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable\\ic_app.xml"
+    },
+    {
+        "merged": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xxhdpi_ic_title_rainmaker.png.flat",
+        "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\drawable-xxhdpi\\ic_title_rainmaker.png"
+    }
+]

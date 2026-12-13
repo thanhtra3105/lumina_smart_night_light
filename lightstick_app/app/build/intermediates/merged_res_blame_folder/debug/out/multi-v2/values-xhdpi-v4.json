@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\build\\intermediates\\incremental\\mergeDebugResources\\merged.dir\\values-xhdpi-v4\\values-xhdpi-v4.xml",
+            "map": [
+                {
+                    "source": "E:\\THANHTRA\\KI_9\\PBL5\\book-esp32c3-iot-projects-main\\device_firmware\\lightstick_app\\app\\src\\main\\res\\values-xhdpi\\dimens.xml",
+                    "from": {
+                        "startLines": "7,5,2,3,4,1,6",
+                        "startColumns": "1,1,1,1,1,1,1",
+                        "startOffsets": "248,171,53,93,133,13,210",
+                        "endColumns": "38,38,39,39,37,39,37",
+                        "endOffsets": "285,208,91,131,169,51,246"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,97,139,182,225,266,309",
+                        "endColumns": "41,41,42,42,40,42,40",
+                        "endOffsets": "92,134,177,220,261,304,345"
+                    }
+                }
+            ]
+        }
+    ]
+}

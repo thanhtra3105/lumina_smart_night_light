@@ -1,0 +1,876 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.espressif.rainmaker"
+4    android:versionCode="50"
+5    android:versionName="2.5.0 - 301eb3c" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+8-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:6:5-65
+11-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:6:22-62
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:7:5-66
+12-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:7:22-63
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:8:5-67
+13-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:8:22-64
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:9:5-79
+14-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:9:22-76
+15    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+15-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:10:5-79
+15-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:10:22-76
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:11:5-79
+16-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:11:22-76
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:12:5-81
+17-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:12:22-78
+18    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+18-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:13:5-76
+18-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:13:22-73
+19    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+19-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:14:5-76
+19-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:14:22-73
+20    <uses-permission android:name="android.permission.BLUETOOTH" />
+20-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:15:5-68
+20-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:15:22-65
+21    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+21-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:16:5-74
+21-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:16:22-71
+22
+23    <supports-screens
+23-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:18:5-23:40
+24        android:anyDensity="true"
+24-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:19:9-34
+25        android:largeScreens="true"
+25-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:20:9-36
+26        android:normalScreens="true"
+26-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:21:9-37
+27        android:smallScreens="true"
+27-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:22:9-36
+28        android:xlargeScreens="true" />
+28-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:23:9-37
+29
+30    <queries>
+30-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:25:5-27:15
+31        <package android:name="com.amazon.dee.app" />
+31-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:26:9-54
+31-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:26:18-51
+32    </queries>
+33
+34    <uses-permission android:name="android.permission.WAKE_LOCK" />
+34-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:25:5-68
+34-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:25:22-65
+35    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+35-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:27:5-81
+35-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:27:22-78
+36    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+36-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:28:5-77
+36-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:28:22-74
+37    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+37-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:25:5-82
+37-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:25:22-79
+38    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+38-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:26:5-110
+38-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:26:22-107
+39
+40    <application
+40-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:29:5-253:19
+41        android:name="com.espressif.EspApplication"
+41-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:30:9-52
+42        android:allowBackup="false"
+42-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:31:9-36
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\896ef532a75e22255d87cf0dcdff7e70\transformed\core-1.5.0\AndroidManifest.xml:24:18-86
+44        android:debuggable="true"
+45        android:extractNativeLibs="false"
+46        android:fullBackupContent="false"
+46-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:32:9-42
+47        android:hardwareAccelerated="true"
+47-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:33:9-43
+48        android:icon="@mipmap/ic_esp_rainmaker_launcher"
+48-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:34:9-57
+49        android:label="@string/app_name"
+49-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:35:9-41
+50        android:networkSecurityConfig="@xml/network_security_config"
+50-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:36:9-69
+51        android:roundIcon="@mipmap/ic_esp_rainmaker_launcher_round"
+51-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:37:9-68
+52        android:supportsRtl="true"
+52-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:38:9-35
+53        android:theme="@style/AppTheme"
+53-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:39:9-40
+54        android:usesCleartextTraffic="true" >
+54-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:40:9-44
+55        <activity
+55-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:42:9-52:20
+56            android:name="com.espressif.ui.activities.SplashActivity"
+56-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:43:13-70
+57            android:theme="@android:style/Theme.NoDisplay" >
+57-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:44:13-59
+58            <intent-filter>
+58-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:46:13-50:29
+59                <action android:name="android.intent.action.MAIN" />
+59-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:47:17-69
+59-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:47:25-66
+60
+61                <category android:name="android.intent.category.LAUNCHER" />
+61-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:49:17-77
+61-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:49:27-74
+62            </intent-filter>
+63        </activity>
+64        <activity
+64-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:54:9-75:20
+65            android:name="com.espressif.ui.activities.MainActivity"
+65-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:55:13-68
+66            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+66-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:56:13-83
+67            android:label="@string/app_name"
+67-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:57:13-45
+68            android:screenOrientation="portrait"
+68-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:58:13-49
+69            android:theme="@style/AppTheme.NoActionBar"
+69-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:59:13-56
+70            android:windowSoftInputMode="adjustPan" >
+70-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:60:13-52
+71            <intent-filter android:autoVerify="true" >
+71-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:62:13-74:29
+71-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:62:28-53
+72                <action android:name="android.intent.action.VIEW" />
+72-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:64:17-69
+72-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:64:25-66
+73
+74                <category android:name="android.intent.category.DEFAULT" />
+74-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:66:17-76
+74-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:66:27-73
+75                <category android:name="android.intent.category.BROWSABLE" />
+75-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:67:17-78
+75-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:67:27-75
+76
+77                <!-- rainmaker://com.espressif.rainmaker/success -->
+78                <data
+78-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:70:17-73:50
+79                    android:host="com.espressif.rainmaker"
+79-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:71:21-59
+80                    android:path="/success"
+80-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:72:21-44
+81                    android:scheme="rainmaker" />
+81-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:73:21-47
+82            </intent-filter>
+83        </activity>
+84
+85        <service
+85-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:77:9-83:19
+86            android:name="com.espressif.EspFcmService"
+86-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:78:13-55
+87            android:exported="false" >
+87-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:79:13-37
+88            <intent-filter>
+88-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:80:13-82:29
+89                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+89-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:81:17-78
+89-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:81:25-75
+90            </intent-filter>
+91        </service>
+92
+93        <activity
+93-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:85:9-88:59
+94            android:name="com.espressif.ui.activities.ConsentActivity"
+94-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:86:13-71
+95            android:screenOrientation="portrait"
+95-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:87:13-49
+96            android:theme="@style/AppTheme.NoActionBar" />
+96-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:88:13-56
+97        <activity
+97-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:89:9-93:59
+98            android:name="com.espressif.ui.activities.ProvisionLanding"
+98-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:90:13-72
+99            android:label="@string/title_activity_provision_landing"
+99-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:91:13-69
+100            android:screenOrientation="portrait"
+100-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:92:13-49
+101            android:theme="@style/AppTheme.NoActionBar" />
+101-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:93:13-56
+102        <activity
+102-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:94:9-98:59
+103            android:name="com.espressif.ui.activities.BLEProvisionLanding"
+103-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:95:13-75
+104            android:label="@string/title_activity_connect_device"
+104-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:96:13-66
+105            android:screenOrientation="portrait"
+105-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:97:13-49
+106            android:theme="@style/AppTheme.NoActionBar" />
+106-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:98:13-56
+107        <activity
+107-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:99:9-103:59
+108            android:name="com.espressif.ui.activities.ProvisionActivity"
+108-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:100:13-73
+109            android:label="@string/title_activity_provision"
+109-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:101:13-61
+110            android:screenOrientation="portrait"
+110-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:102:13-49
+111            android:theme="@style/AppTheme.NoActionBar" />
+111-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:103:13-56
+112        <activity
+112-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:104:9-108:59
+113            android:name="com.espressif.ui.activities.WiFiConfigActivity"
+113-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:105:13-74
+114            android:label="@string/title_activity_wifi_config"
+114-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:106:13-63
+115            android:screenOrientation="portrait"
+115-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:107:13-49
+116            android:theme="@style/AppTheme.NoActionBar" />
+116-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:108:13-56
+117        <activity
+117-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:109:9-113:59
+118            android:name="com.espressif.ui.activities.WiFiScanActivity"
+118-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:110:13-72
+119            android:label="@string/title_activity_wifi_scan_list"
+119-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:111:13-66
+120            android:screenOrientation="portrait"
+120-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:112:13-49
+121            android:theme="@style/AppTheme.NoActionBar" />
+121-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:113:13-56
+122        <activity
+122-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:114:9-118:59
+123            android:name="com.espressif.ui.activities.ProofOfPossessionActivity"
+123-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:115:13-81
+124            android:label="@string/title_activity_pop"
+124-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:116:13-55
+125            android:screenOrientation="portrait"
+125-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:117:13-49
+126            android:theme="@style/AppTheme.NoActionBar" />
+126-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:118:13-56
+127        <activity
+127-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:119:9-124:59
+128            android:name="com.espressif.ui.activities.EspMainActivity"
+128-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:120:13-71
+129            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+129-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:121:13-83
+130            android:label="@string/app_name"
+130-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:122:13-45
+131            android:screenOrientation="portrait"
+131-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:123:13-49
+132            android:theme="@style/AppTheme.NoActionBar" />
+132-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:124:13-56
+133        <activity
+133-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:125:9-129:59
+134            android:name="com.espressif.ui.activities.EspDeviceActivity"
+134-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:126:13-73
+135            android:label="@string/title_activity_esp_device"
+135-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:127:13-62
+136            android:screenOrientation="portrait"
+136-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:128:13-49
+137            android:theme="@style/AppTheme.NoActionBar" />
+137-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:129:13-56
+138        <activity
+138-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:130:9-134:59
+139            android:name="com.espressif.ui.activities.LightstickControlActivity"
+139-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:131:13-81
+140            android:label="Smart Lightstick"
+140-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:132:13-45
+141            android:screenOrientation="portrait"
+141-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:133:13-49
+142            android:theme="@style/AppTheme.NoActionBar" />
+142-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:134:13-56
+143        <activity
+143-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:135:9-139:59
+144            android:name="com.espressif.ui.activities.OrganizerEventActivity"
+144-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:136:13-78
+145            android:label="Ban tổ chức"
+145-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:137:13-40
+146            android:screenOrientation="portrait"
+146-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:138:13-49
+147            android:theme="@style/AppTheme.NoActionBar" />
+147-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:139:13-56
+148        <activity
+148-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:140:9-144:59
+149            android:name="com.espressif.ui.activities.NodeDetailsActivity"
+149-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:141:13-75
+150            android:label="@string/title_activity_node_details"
+150-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:142:13-64
+151            android:screenOrientation="portrait"
+151-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:143:13-49
+152            android:theme="@style/AppTheme.NoActionBar" />
+152-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:144:13-56
+153        <activity
+153-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:146:9-150:59
+154            android:name="com.espressif.ui.user_module.SignUpConfirmActivity"
+154-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:147:13-78
+155            android:label="@string/title_activity_sign_up_confirm"
+155-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:148:13-67
+156            android:screenOrientation="portrait"
+156-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:149:13-49
+157            android:theme="@style/AppTheme.NoActionBar" />
+157-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:150:13-56
+158        <activity
+158-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:151:9-155:59
+159            android:name="com.espressif.ui.user_module.ForgotPasswordActivity"
+159-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:152:13-79
+160            android:label="@string/title_activity_forgot_password"
+160-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:153:13-67
+161            android:screenOrientation="portrait"
+161-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:154:13-49
+162            android:theme="@style/AppTheme.NoActionBar" />
+162-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:155:13-56
+163        <activity
+163-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:156:9-160:59
+164            android:name="com.espressif.ui.user_module.ChangePasswordActivity"
+164-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:157:13-79
+165            android:label="@string/title_activity_change_password"
+165-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:158:13-67
+166            android:screenOrientation="portrait"
+166-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:159:13-49
+167            android:theme="@style/AppTheme.NoActionBar" />
+167-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:160:13-56
+168        <activity
+168-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:161:9-165:59
+169            android:name="com.espressif.ui.activities.ClaimingActivity"
+169-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:162:13-72
+170            android:label="@string/title_activity_claiming"
+170-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:163:13-60
+171            android:screenOrientation="portrait"
+171-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:164:13-49
+172            android:theme="@style/AppTheme.NoActionBar" />
+172-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:165:13-56
+173        <activity
+173-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:166:9-170:59
+174            android:name="com.espressif.ui.activities.AddDeviceActivity"
+174-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:167:13-73
+175            android:label="@string/title_activity_add_device"
+175-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:168:13-62
+176            android:screenOrientation="portrait"
+176-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:169:13-49
+177            android:theme="@style/AppTheme.NoActionBar" />
+177-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:170:13-56
+178        <activity
+178-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:171:9-175:59
+179            android:name="com.espressif.ui.activities.AddScheduleActivity"
+179-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:172:13-75
+180            android:label="@string/title_activity_add_schedule"
+180-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:173:13-64
+181            android:screenOrientation="portrait"
+181-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:174:13-49
+182            android:theme="@style/AppTheme.NoActionBar" />
+182-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:175:13-56
+183        <activity
+183-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:176:9-180:59
+184            android:name="com.espressif.ui.activities.ScheduleActionsActivity"
+184-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:177:13-79
+185            android:label="@string/title_activity_actions"
+185-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:178:13-59
+186            android:screenOrientation="portrait"
+186-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:179:13-49
+187            android:theme="@style/AppTheme.NoActionBar" />
+187-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:180:13-56
+188        <activity
+188-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:181:9-185:59
+189            android:name="com.espressif.ui.activities.SceneDetailActivity"
+189-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:182:13-75
+190            android:label="@string/title_activity_scene_details"
+190-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:183:13-65
+191            android:screenOrientation="portrait"
+191-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:184:13-49
+192            android:theme="@style/AppTheme.NoActionBar" />
+192-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:185:13-56
+193        <activity
+193-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:186:9-190:59
+194            android:name="com.espressif.ui.activities.SceneActionsActivity"
+194-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:187:13-76
+195            android:label="@string/title_activity_actions"
+195-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:188:13-59
+196            android:screenOrientation="portrait"
+196-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:189:13-49
+197            android:theme="@style/AppTheme.NoActionBar" />
+197-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:190:13-56
+198        <activity
+198-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:191:9-195:59
+199            android:name="com.espressif.ui.activities.GroupsActivity"
+199-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:192:13-70
+200            android:label="@string/title_activity_manage_groups"
+200-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:193:13-65
+201            android:screenOrientation="portrait"
+201-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:194:13-49
+202            android:theme="@style/AppTheme.NoActionBar" />
+202-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:195:13-56
+203        <activity
+203-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:196:9-200:59
+204            android:name="com.espressif.ui.activities.GroupDetailActivity"
+204-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:197:13-75
+205            android:label="@string/title_activity_create_group"
+205-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:198:13-64
+206            android:screenOrientation="portrait"
+206-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:199:13-49
+207            android:theme="@style/AppTheme.NoActionBar" />
+207-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:200:13-56
+208        <activity
+208-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:201:9-205:59
+209            android:name="com.espressif.ui.activities.GroupNodeSelectionActivity"
+209-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:202:13-82
+210            android:label="@string/title_activity_select_devices"
+210-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:203:13-66
+211            android:screenOrientation="portrait"
+211-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:204:13-49
+212            android:theme="@style/AppTheme.NoActionBar" />
+212-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:205:13-56
+213        <activity
+213-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:206:9-210:59
+214            android:name="com.espressif.ui.activities.NotificationsActivity"
+214-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:207:13-77
+215            android:label="@string/title_activity_sharing_requests"
+215-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:208:13-68
+216            android:screenOrientation="portrait"
+216-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:209:13-49
+217            android:theme="@style/AppTheme.NoActionBar" />
+217-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:210:13-56
+218        <activity
+218-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:211:9-228:20
+219            android:name="com.espressif.ui.activities.AlexaAppLinkingActivity"
+219-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:212:13-79
+220            android:label="@string/title_activity_amazon_alexa"
+220-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:213:13-64
+221            android:launchMode="singleTask"
+221-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:214:13-44
+222            android:screenOrientation="portrait"
+222-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:215:13-49
+223            android:theme="@style/AppTheme.NoActionBar" >
+223-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:216:13-56
+224            <intent-filter android:autoVerify="true" >
+224-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:218:13-227:29
+224-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:218:28-53
+225                <action android:name="android.intent.action.VIEW" />
+225-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:64:17-69
+225-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:64:25-66
+226
+227                <category android:name="android.intent.category.DEFAULT" />
+227-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:66:17-76
+227-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:66:27-73
+228                <category android:name="android.intent.category.BROWSABLE" />
+228-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:67:17-78
+228-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:67:27-75
+229
+230                <data
+230-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:70:17-73:50
+231                    android:host="your_host_value"
+231-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:71:21-59
+232                    android:scheme="https" />
+232-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:73:21-47
+233            </intent-filter>
+234        </activity>
+235        <activity
+235-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:230:9-234:59
+236            android:name="com.espressif.ui.activities.VoiceServicesActivity"
+236-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:231:13-77
+237            android:label="@string/title_activity_voice_services"
+237-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:232:13-66
+238            android:screenOrientation="portrait"
+238-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:233:13-49
+239            android:theme="@style/AppTheme.NoActionBar" />
+239-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:234:13-56
+240        <activity
+240-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:235:9-239:59
+241            android:name="com.espressif.ui.activities.AccountActivity"
+241-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:236:13-71
+242            android:label="@string/title_activity_account_settings"
+242-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:237:13-68
+243            android:screenOrientation="portrait"
+243-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:238:13-49
+244            android:theme="@style/AppTheme.NoActionBar" />
+244-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:239:13-56
+245        <activity
+245-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:240:9-244:59
+246            android:name="com.espressif.ui.user_module.DeleteUserActivity"
+246-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:241:13-75
+247            android:label="@string/title_activity_delete_user"
+247-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:242:13-63
+248            android:screenOrientation="portrait"
+248-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:243:13-49
+249            android:theme="@style/AppTheme.NoActionBar" />
+249-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:244:13-56
+250        <activity
+250-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:245:9-249:59
+251            android:name="com.espressif.ui.activities.AboutAppActivity"
+251-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:246:13-72
+252            android:label="@string/title_activity_about"
+252-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:247:13-57
+253            android:screenOrientation="portrait"
+253-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:248:13-49
+254            android:theme="@style/AppTheme.NoActionBar" />
+254-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:249:13-56
+255
+256        <receiver android:name="com.espressif.NodeSharingActionReceiver" />
+256-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:251:9-76
+256-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:251:19-73
+257
+258        <provider
+258-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:31:9-37:35
+259            android:name="androidx.work.impl.WorkManagerInitializer"
+259-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:32:13-69
+260            android:authorities="com.espressif.rainmaker.workmanager-init"
+260-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:33:13-68
+261            android:directBootAware="false"
+261-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:34:13-44
+262            android:exported="false"
+262-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:35:13-37
+263            android:multiprocess="true" />
+263-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:36:13-40
+264
+265        <service
+265-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:39:9-44:35
+266            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+266-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:40:13-88
+267            android:directBootAware="false"
+267-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:41:13-44
+268            android:enabled="@bool/enable_system_alarm_service_default"
+268-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:42:13-72
+269            android:exported="false" />
+269-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:43:13-37
+270        <service
+270-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:45:9-51:35
+271            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+271-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:46:13-84
+272            android:directBootAware="false"
+272-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:47:13-44
+273            android:enabled="@bool/enable_system_job_service_default"
+273-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:48:13-70
+274            android:exported="true"
+274-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:49:13-36
+275            android:permission="android.permission.BIND_JOB_SERVICE" />
+275-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:50:13-69
+276        <service
+276-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:52:9-57:35
+277            android:name="androidx.work.impl.foreground.SystemForegroundService"
+277-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:53:13-81
+278            android:directBootAware="false"
+278-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:54:13-44
+279            android:enabled="@bool/enable_system_foreground_service_default"
+279-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:55:13-77
+280            android:exported="false" />
+280-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:56:13-37
+281
+282        <receiver
+282-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:59:9-64:35
+283            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+283-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:60:13-88
+284            android:directBootAware="false"
+284-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:61:13-44
+285            android:enabled="true"
+285-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:62:13-35
+286            android:exported="false" />
+286-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:63:13-37
+287        <receiver
+287-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:65:9-75:20
+288            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+288-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:66:13-106
+289            android:directBootAware="false"
+289-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:67:13-44
+290            android:enabled="false"
+290-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:68:13-36
+291            android:exported="false" >
+291-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:69:13-37
+292            <intent-filter>
+292-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:71:13-74:29
+293                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+293-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:72:17-87
+293-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:72:25-84
+294                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+294-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:73:17-90
+294-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:73:25-87
+295            </intent-filter>
+296        </receiver>
+297        <receiver
+297-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:76:9-86:20
+298            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+298-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:77:13-104
+299            android:directBootAware="false"
+299-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:78:13-44
+300            android:enabled="false"
+300-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:79:13-36
+301            android:exported="false" >
+301-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:80:13-37
+302            <intent-filter>
+302-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:82:13-85:29
+303                <action android:name="android.intent.action.BATTERY_OKAY" />
+303-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:83:17-77
+303-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:83:25-74
+304                <action android:name="android.intent.action.BATTERY_LOW" />
+304-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:84:17-76
+304-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:84:25-73
+305            </intent-filter>
+306        </receiver>
+307        <receiver
+307-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:87:9-97:20
+308            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+308-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:88:13-104
+309            android:directBootAware="false"
+309-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:89:13-44
+310            android:enabled="false"
+310-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:90:13-36
+311            android:exported="false" >
+311-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:91:13-37
+312            <intent-filter>
+312-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:93:13-96:29
+313                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+313-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:94:17-83
+313-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:94:25-80
+314                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+314-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:95:17-82
+314-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:95:25-79
+315            </intent-filter>
+316        </receiver>
+317        <receiver
+317-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:98:9-107:20
+318            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+318-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:99:13-103
+319            android:directBootAware="false"
+319-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:100:13-44
+320            android:enabled="false"
+320-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:101:13-36
+321            android:exported="false" >
+321-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:102:13-37
+322            <intent-filter>
+322-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:104:13-106:29
+323                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+323-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:105:17-79
+323-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:105:25-76
+324            </intent-filter>
+325        </receiver>
+326        <receiver
+326-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:108:9-119:20
+327            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+327-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:109:13-88
+328            android:directBootAware="false"
+328-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:110:13-44
+329            android:enabled="false"
+329-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:111:13-36
+330            android:exported="false" >
+330-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:112:13-37
+331            <intent-filter>
+331-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:114:13-118:29
+332                <action android:name="android.intent.action.BOOT_COMPLETED" />
+332-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:115:17-79
+332-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:115:25-76
+333                <action android:name="android.intent.action.TIME_SET" />
+333-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:116:17-73
+333-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:116:25-70
+334                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+334-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:117:17-81
+334-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:117:25-78
+335            </intent-filter>
+336        </receiver>
+337        <receiver
+337-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:120:9-129:20
+338            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+338-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:121:13-99
+339            android:directBootAware="false"
+339-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:122:13-44
+340            android:enabled="@bool/enable_system_alarm_service_default"
+340-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:123:13-72
+341            android:exported="false" >
+341-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:124:13-37
+342            <intent-filter>
+342-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:126:13-128:29
+343                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+343-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:127:17-98
+343-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:127:25-95
+344            </intent-filter>
+345        </receiver>
+346        <receiver
+346-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:130:9-140:20
+347            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+347-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:131:13-78
+348            android:directBootAware="false"
+348-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:132:13-44
+349            android:enabled="true"
+349-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:133:13-35
+350            android:exported="true"
+350-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:134:13-36
+351            android:permission="android.permission.DUMP" >
+351-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:135:13-57
+352            <intent-filter>
+352-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:137:13-139:29
+353                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+353-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:138:17-88
+353-->[androidx.work:work-runtime:2.5.0] C:\Users\ADMIN\.gradle\caches\transforms-3\014da6f04fa6428fa94ad0a20c21a061\transformed\work-runtime-2.5.0\AndroidManifest.xml:138:25-85
+354            </intent-filter>
+355        </receiver>
+356
+357        <service
+357-->[androidx.room:room-runtime:2.2.5] C:\Users\ADMIN\.gradle\caches\transforms-3\050cb6d4f65012bb86e1144202042078\transformed\room-runtime-2.2.5\AndroidManifest.xml:25:9-28:40
+358            android:name="androidx.room.MultiInstanceInvalidationService"
+358-->[androidx.room:room-runtime:2.2.5] C:\Users\ADMIN\.gradle\caches\transforms-3\050cb6d4f65012bb86e1144202042078\transformed\room-runtime-2.2.5\AndroidManifest.xml:26:13-74
+359            android:directBootAware="true"
+359-->[androidx.room:room-runtime:2.2.5] C:\Users\ADMIN\.gradle\caches\transforms-3\050cb6d4f65012bb86e1144202042078\transformed\room-runtime-2.2.5\AndroidManifest.xml:27:13-43
+360            android:exported="false" />
+360-->[androidx.room:room-runtime:2.2.5] C:\Users\ADMIN\.gradle\caches\transforms-3\050cb6d4f65012bb86e1144202042078\transformed\room-runtime-2.2.5\AndroidManifest.xml:28:13-37
+361
+362        <receiver
+362-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:28:9-35:20
+363            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+363-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:29:13-78
+364            android:exported="true"
+364-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:30:13-36
+365            android:permission="com.google.android.c2dm.permission.SEND" >
+365-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:31:13-73
+366            <intent-filter>
+366-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:32:13-34:29
+367                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+367-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:33:17-81
+367-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:33:25-78
+368            </intent-filter>
+369        </receiver>
+370        <!--
+371             FirebaseMessagingService performs security checks at runtime,
+372             but set to not exported to explicitly avoid allowing another app to call it.
+373        -->
+374        <service
+374-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:41:9-48:19
+375            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+375-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:42:13-82
+376            android:directBootAware="true"
+376-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:43:13-43
+377            android:exported="false" >
+377-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:44:13-37
+378            <intent-filter android:priority="-500" >
+378-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:80:13-82:29
+379                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+379-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:81:17-78
+379-->E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick_app\app\src\main\AndroidManifest.xml:81:25-75
+380            </intent-filter>
+381        </service>
+382        <service
+382-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:49:9-55:19
+383            android:name="com.google.firebase.components.ComponentDiscoveryService"
+383-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:50:13-84
+384            android:directBootAware="true"
+384-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:35:13-43
+385            android:exported="false" >
+385-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:51:13-37
+386            <meta-data
+386-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:52:13-54:85
+387                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+387-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:53:17-119
+388                android:value="com.google.firebase.components.ComponentRegistrar" />
+388-->[com.google.firebase:firebase-messaging:22.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7078409ccad16c9d701cdb1f892e06c1\transformed\jetified-firebase-messaging-22.0.0\AndroidManifest.xml:54:17-82
+389            <meta-data
+389-->[com.google.firebase:firebase-crashlytics:18.2.1] C:\Users\ADMIN\.gradle\caches\transforms-3\6214ac8b2e21b2a712705d3ed00db3bd\transformed\jetified-firebase-crashlytics-18.2.1\AndroidManifest.xml:18:13-20:85
+390                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+390-->[com.google.firebase:firebase-crashlytics:18.2.1] C:\Users\ADMIN\.gradle\caches\transforms-3\6214ac8b2e21b2a712705d3ed00db3bd\transformed\jetified-firebase-crashlytics-18.2.1\AndroidManifest.xml:19:17-115
+391                android:value="com.google.firebase.components.ComponentRegistrar" />
+391-->[com.google.firebase:firebase-crashlytics:18.2.1] C:\Users\ADMIN\.gradle\caches\transforms-3\6214ac8b2e21b2a712705d3ed00db3bd\transformed\jetified-firebase-crashlytics-18.2.1\AndroidManifest.xml:20:17-82
+392            <meta-data
+392-->[com.google.firebase:firebase-datatransport:18.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\df4b44ea3123850d565572525523d276\transformed\jetified-firebase-datatransport-18.0.0\AndroidManifest.xml:28:13-30:85
+393                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+393-->[com.google.firebase:firebase-datatransport:18.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\df4b44ea3123850d565572525523d276\transformed\jetified-firebase-datatransport-18.0.0\AndroidManifest.xml:29:17-115
+394                android:value="com.google.firebase.components.ComponentRegistrar" />
+394-->[com.google.firebase:firebase-datatransport:18.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\df4b44ea3123850d565572525523d276\transformed\jetified-firebase-datatransport-18.0.0\AndroidManifest.xml:30:17-82
+395            <meta-data
+395-->[com.google.android.gms:play-services-measurement-api:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\566bb3b0978ed58e11099ca1e9b7bd07\transformed\jetified-play-services-measurement-api-19.0.1\AndroidManifest.xml:30:13-32:85
+396                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+396-->[com.google.android.gms:play-services-measurement-api:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\566bb3b0978ed58e11099ca1e9b7bd07\transformed\jetified-play-services-measurement-api-19.0.1\AndroidManifest.xml:31:17-139
+397                android:value="com.google.firebase.components.ComponentRegistrar" />
+397-->[com.google.android.gms:play-services-measurement-api:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\566bb3b0978ed58e11099ca1e9b7bd07\transformed\jetified-play-services-measurement-api-19.0.1\AndroidManifest.xml:32:17-82
+398            <meta-data
+398-->[com.google.firebase:firebase-installations:17.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\bb06bd71d6b89288136fad5e2451ae79\transformed\jetified-firebase-installations-17.0.0\AndroidManifest.xml:18:13-20:85
+399                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+399-->[com.google.firebase:firebase-installations:17.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\bb06bd71d6b89288136fad5e2451ae79\transformed\jetified-firebase-installations-17.0.0\AndroidManifest.xml:19:17-127
+400                android:value="com.google.firebase.components.ComponentRegistrar" />
+400-->[com.google.firebase:firebase-installations:17.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\bb06bd71d6b89288136fad5e2451ae79\transformed\jetified-firebase-installations-17.0.0\AndroidManifest.xml:20:17-82
+401        </service>
+402        <service
+402-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:29:9-35:19
+403            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+403-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:30:13-103
+404            android:exported="false" >
+404-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:31:13-37
+405            <meta-data
+405-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:32:13-34:39
+406                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+406-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:33:17-94
+407                android:value="cct" />
+407-->[com.google.android.datatransport:transport-backend-cct:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\6902a6dcadfbb878c86ab69ca5819acd\transformed\jetified-transport-backend-cct-3.0.0\AndroidManifest.xml:34:17-36
+408        </service>
+409
+410        <provider
+410-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:26:9-31:39
+411            android:name="com.google.firebase.provider.FirebaseInitProvider"
+411-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:27:13-77
+412            android:authorities="com.espressif.rainmaker.firebaseinitprovider"
+412-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:28:13-72
+413            android:directBootAware="true"
+413-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:29:13-43
+414            android:exported="false"
+414-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:30:13-37
+415            android:initOrder="100" />
+415-->[com.google.firebase:firebase-common:20.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\7d8e75b5738628971454ecf92d37f55c\transformed\jetified-firebase-common-20.0.0\AndroidManifest.xml:31:13-36
+416
+417        <activity
+417-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\a40848dee59afb27b76163d05c775f31\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:23:9-26:75
+418            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+418-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\a40848dee59afb27b76163d05c775f31\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:24:13-79
+419            android:exported="false"
+419-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\a40848dee59afb27b76163d05c775f31\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:25:13-37
+420            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+420-->[com.google.android.gms:play-services-base:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\a40848dee59afb27b76163d05c775f31\transformed\jetified-play-services-base-17.4.0\AndroidManifest.xml:26:13-72
+421
+422        <receiver
+422-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:29:9-33:20
+423            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+423-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:30:13-85
+424            android:enabled="true"
+424-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:31:13-35
+425            android:exported="false" >
+425-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:32:13-37
+426        </receiver>
+427
+428        <service
+428-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:35:9-38:40
+429            android:name="com.google.android.gms.measurement.AppMeasurementService"
+429-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:36:13-84
+430            android:enabled="true"
+430-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:37:13-35
+431            android:exported="false" />
+431-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:38:13-37
+432        <service
+432-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:39:9-43:72
+433            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+433-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:40:13-87
+434            android:enabled="true"
+434-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:41:13-35
+435            android:exported="false"
+435-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:42:13-37
+436            android:permission="android.permission.BIND_JOB_SERVICE" />
+436-->[com.google.android.gms:play-services-measurement:19.0.1] C:\Users\ADMIN\.gradle\caches\transforms-3\f9fe1d302026a97206901306a84ffb88\transformed\jetified-play-services-measurement-19.0.1\AndroidManifest.xml:43:13-69
+437
+438        <meta-data
+438-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\008101fcce58bcd545ca9eac11b06dfb\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:23:9-25:69
+439            android:name="com.google.android.gms.version"
+439-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\008101fcce58bcd545ca9eac11b06dfb\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:24:13-58
+440            android:value="@integer/google_play_services_version" />
+440-->[com.google.android.gms:play-services-basement:17.4.0] C:\Users\ADMIN\.gradle\caches\transforms-3\008101fcce58bcd545ca9eac11b06dfb\transformed\jetified-play-services-basement-17.4.0\AndroidManifest.xml:25:13-66
+441
+442        <service
+442-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:26:9-30:19
+443            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+443-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:27:13-117
+444            android:exported="false"
+444-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:28:13-37
+445            android:permission="android.permission.BIND_JOB_SERVICE" >
+445-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:29:13-69
+446        </service>
+447
+448        <receiver
+448-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:32:9-34:40
+449            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+449-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:33:13-132
+450            android:exported="false" />
+450-->[com.google.android.datatransport:transport-runtime:3.0.0] C:\Users\ADMIN\.gradle\caches\transforms-3\fe4d223725bf8c2106d9dd411eb6e9be\transformed\jetified-transport-runtime-3.0.0\AndroidManifest.xml:34:13-37
+451    </application>
+452
+453</manifest>

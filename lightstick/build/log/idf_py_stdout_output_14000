@@ -1,0 +1,312 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xf (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038a5e6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (25) boot: efuse block revision: v1.3[0m
+[0;32mI (29) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (60) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (73) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (86) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (109) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=5f8c0h (391360) map[0m
+[0;32mI (179) esp_image: segment 1: paddr=0007f8e8 vaddr=3fc9b200 size=00730h (  1840) load[0m
+[0;32mI (179) esp_image: segment 2: paddr=00080020 vaddr=42000020 size=127d88h (1211784) map[0m
+[0;32mI (376) esp_image: segment 3: paddr=001a7db0 vaddr=3fc9b930 size=0301ch ( 12316) load[0m
+[0;32mI (378) esp_image: segment 4: paddr=001aadd4 vaddr=40380000 size=1b158h (110936) load[0m
+[0;32mI (400) esp_image: segment 5: paddr=001c5f34 vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (408) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (408) boot: Disabling RNG early entropy source...[0m
+[0;32mI (418) cpu_start: Unicore app[0m
+[0;32mI (427) cpu_start: Pro cpu start user code[0m
+[0;32mI (427) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (427) app_init: Application information:[0m
+[0;32mI (427) app_init: Project name:     lightstick[0m
+[0;32mI (431) app_init: App version:      1.0.0[0m
+[0;32mI (435) app_init: Compile time:     Dec 11 2026 20:03:45[0m
+[0;32mI (440) app_init: ELF file SHA256:  8b6b59b0b...[0m
+[0;32mI (444) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (448) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (452) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (456) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (460) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (466) heap_init: At 3FCA6B20 len 000194E0 (101 KiB): RAM[0m
+[0;32mI (471) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (478) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (484) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (490) spi_flash: detected chip: generic[0m
+[0;32mI (493) spi_flash: flash io: dio[0m
+[0;32mI (496) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (502) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (508) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (513) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (531) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (532) coexist: coexist rom version 9387209[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (532) main_task: Calling app_main()[0m
+[0;32mI (532) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (542) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (552) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (552) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (582) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (582) settings_store: Loaded settings: mode=3 power=1 bright=100[0m
+[0;32mI (582) mode_mgr: Mode manager ready: mode=MUSIC power=1 bright=100[0m
+[0;32mI (582) button: IoT Button Version: 4.2.3[0m
+[0;32mI (592) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (602) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (612) pp: pp rom version: 9387209[0m
+[0;32mI (612) net80211: net80211 rom version: 9387209[0m
+[0;32mI (622) wifi:wifi driver task: 3fcb5938, prio:23, stack:6656, core=0[0m
+[0;32mI (632) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (632) wifi:wifi certification version: v7.0[0m
+[0;32mI (632) wifi:config NVS flash: enabled[0m
+[0;32mI (632) wifi:config nano formatting: disabled[0m
+[0;32mI (632) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (642) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (642) wifi:Init management short buffer num: 32[0m
+[0;32mI (652) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (652) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (662) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (662) wifi:Init static rx buffer num: 3[0m
+[0;32mI (662) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (672) wifi_init: accept mbox: 6[0m
+[0;32mI (672) wifi_init: tcpip mbox: 32[0m
+[0;32mI (672) wifi_init: udp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp mbox: 6[0m
+[0;32mI (682) wifi_init: tcp tx win: 5760[0m
+[0;32mI (682) wifi_init: tcp rx win: 5760[0m
+[0;32mI (682) wifi_init: tcp mss: 1440[0m
+[0;32mI (692) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (692) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (712) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (712) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (712) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (712) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (722) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (722) esp_rmaker_node: Node ID ----- Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (732) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (732) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (742) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (752) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (752) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (752) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (772) heap_metrics: free:0x20fd0 lfb:0x1c000 min_free_ever:0x20fcc[0m
+[0;32mI (772) esp_insights: =========================================[0m
+[0;32mI (782) esp_insights: Insights enabled for Node ID Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (782) esp_insights: =========================================[0m
+[1;31mE (792) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (802) app_insights: Failed to enabled insights command response[0m
+[0;32mI (802) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (812) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (812) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (822) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (832) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (832) esp_rmaker_local: Event 7[0m
+[0;32mI (842) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (882) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (882) wifi:enable tsf[0m
+[0;32mI (3302) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3302) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3312) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3322) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3422) wifi:connected with IMC Lab, aid = 6, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3422) wifi:security: WPA2-PSK, phy: bgn, rssi: -54[0m
+[0;32mI (3432) wifi:pm start, type: 1[0m
+
+[0;32mI (3432) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3442) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3492) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3492) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (4472) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4472) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4472) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4472) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4482) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4492) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4492) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4502) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4512) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4512) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4522) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4542) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4552) esp_https_server: Starting server[0m
+[0;32mI (4552) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4552) esp_rmaker_local: esp_local_ctrl service started with name : Mmo5g6UJdLJ9mNQXQJeoD4[0m
+[0;32mI (4562) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4572) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4572) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4582) esp_insights: Insights metadata changed[0m
+[0;33mW (4582) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4592) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4612) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/Mmo5g6UJdLJ9mNQXQJeoD4/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5452) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7202) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7202) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7202) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7222) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7282) lightstick: Boot complete, Wi-Fi connected, free heap=74100[0m
+[0;32mI (7282) esp_insights: Sending data to cloud[0m
+[0;32mI (7282) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=67116 min_heap=66768[0m
+[0;32mI (7292) esp_insights: Sending data to cloud[0m
+[0;32mI (7492) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7502) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7502) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"1","Power":true,"Brightness":100,"Hue":0,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF0000","event_color":"#FFE83D","event_scene":0,"event_rev":4,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-66,"active_color":"#FF0000"},"Time":{"TZ":"Asia/Singapore","TZ-POSIX":"<+08>-8"},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"ec8bc711","Type":1}}[0m
+[0;32mI (7562) esp_rmaker_ota_using_topics: Subscribing to: node/Mmo5g6UJdLJ9mNQXQJeoD4/otaurl[0m
+[0;32mI (8112) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8312) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8312) mode_mgr: Cached Event sequence (1 colors, rev=4) while in MUSIC[0m
+[0;33mW (8312) insights_adp: Event update cached while in MUSIC mode (not applied to LED)[0m
+[0;32mI (8322) lightstick: Event cached/ignored in mode=MUSIC[0m
+[0;32mI (8322) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF0000","active_color":"#FF0000"}}[0m
+[0;32mI (12562) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[1;31mE (12892) security1: Secure session not established[0m
+[1;31mE (12892) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (12892) protocomm_httpd: Data handler failed[0m
+[0;33mW (12902) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (12902) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (12942) protocomm_httpd: Closing session with ID: 3133329618[0m
+[0;32mI (13152) esp_rmaker_ota_using_topics: Upgrade Handler got:{"url":"https://esp-rainmaker-ota-315787942180-prod.s3.amazonaws.com/users/Google_jxdEeTuWfFJoAhjA2gtTQu/firmwareimages/BNCplQkOR/lightstick_v2.bin?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAUTBTNTESKTB7QUYC%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T064656Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCIEtvpQJMuNQo2gzEUTjATN67DeyEG%2FzXvczgNQe9x%2B9WAiBHZLderpozGHLk9%2FOqXFbL83moQgDL1TAWaeM3Nbzb3CrvAwhQEAQaDDMxNTc4Nzk0MjE4MCIMECIlKDnl27%2B7pQuJKswDTTtdzCbz43wMqim7%2FrS7EN0MZqvPfJg0BTIzE8mQocXv7njU2d5YIslbbPL7Biju85QS28dv%2F8mvOMj%2F%2B4vwkZ429zYWdwKXLuowz95n7kMctLOXfKPAO50DUT8f4dlKINjbYIktRtxlim6uy7%2BZM95L4X73x2oSAUDGoMPmNpv4Ut0Zh2FacbeH82ZR2NENdg7x5a1D2da68HLD7gnbc2r8N%2FgoB5VhSwzgVGNdQLrnJq8apc5EURQFjw6X69v8fEo7lZO%2F86xlphGNTo%2FywkmbAVg2bSvRb5lUfsuOKDGumH2yauk4Os%2F9%2BQ5Cf0ftAU8tLM9Q6SxWF5nsPaSerBZiIoGyTxRzb2RxX0GWrvmKo1dlDHUuLll6jGnFmWvngAFS%2FwHEY4eP3ffyv3rzyh3ScVAXHJSZe7CbLv5jWEu4FYIx3fAKA%2FCS%2F1NU1RGjSLyfWz9xZzSvsqhca63iJp%2B5GQ2bzGO3uCuS3Iw%2BcdBR9aeGwiq6Nm5bpDbeUKBiNpXlcoqR%2BfFHH0swsuGS5zFsb%2FOFcjOuB%2F8h1zP5nB8Q47JP09yVQRsYAynl2lYu4yKXYw%2Bnwb4urqG7LUKpOnib6otJlIOA7rus8TCE%2BPjYBjqiAbtIeSTGgRbZilMOzw%2FEsuRkG7QeYUjwSgHMfO3qVBQezVztxF%2BuXEr6MPNztF9pmHRHkmBhweGOmOXMH56G1BgG9mhc5dJnkayQV9nstLWaf9WTz3hbeymtUbL5XdmHyrAruZyDWd2npczDzCe%2B18PaJ%2BwxJ%2Fts5vznyraW7Y7nV%2FVLXpIuwFXgiXM3y%2BrtEIbGy2ckwtQmYcglKbNpr77gGA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=eb92afea27051139bb1354d6a8ca417418a4efabd1d89b3b9a6f862362cf5a2c","file_md5":"fbcc17ca99a144f5546717a4290dc9f9","fw_version":"1.0.1","ota_job_id":"66EBtANC83qwTC4iLDFnKv","file_size":1728384,"stream_id":"K22NEQKHMSCyMWsnYSmhbB"}[0m
+ on node/Mmo5g6UJdLJ9mNQXQJeoD4/otaurl topic
+
+[0;32mI (13312) esp_rmaker_ota_using_topics: OTA Job ID: 66EBtANC83qwTC4iLDFnKv[0m
+[0;32mI (13322) esp_rmaker_ota_using_topics: URL: https://esp-rainmaker-ota-315787942180-prod.s3.amazonaws.com/users/Google_jxdEeTuWfFJoAhjA2gtTQu/firmwareimages/BNCplQkOR/lightstick_v2.bin?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAUTBTNTESKTB7QUYC%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T064656Z&X-Amz-Expires=86400&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJGMEQCIEtvpQJMuNQo2gzEUTjATN67DeyEG%2FzXvczgNQe9x%2B9WAiBHZLderpozGHLk9%2FOqXFbL83moQgDL1TAWaeM3Nbzb3CrvAwhQEAQaDDMxNTc4Nzk0MjE4MCIMECIlKDnl27%2B7pQuJKswDTTtdzCbz43wMqim7%2FrS7EN0MZqvPfJg0BTIzE8mQocXv7njU2d5YIslbbPL7Biju85QS28dv%2F8mvOMj%2F%2B4vwkZ429zYWdwKXLuowz95n7kMctLOXfKPAO50DUT8f4dlKINjbYIktRtxlim6uy7%2BZM95L4X73x2oSAUDGoMPmNpv4Ut0Zh2FacbeH82ZR2NENdg7x5a1D2da68HLD7gnbc2r8N%2FgoB5VhSwzgVGNdQLrnJq8apc5EURQFjw6X69v8fEo7lZO%2F86xlphGNTo%2FywkmbAVg2bSvRb5lUfsuOKDGumH2yauk4Os%2F9%2BQ5Cf0ftAU8tLM9Q6SxWF5nsPaSerBZiIoGyTxRzb2RxX0GWrvmKo1dlDHUuLll6jGnFmWvngAFS%2FwHEY4eP3ffyv3rzyh3ScVAXHJSZe7CbLv5jWEu4FYIx3fAKA%2FCS%2F1NU1RGjSLyfWz9xZzSvsqhca63iJp%2B5GQ2bzGO3uCuS3Iw%2BcdBR9aeGwiq6Nm5bpDbeUKBiNpXlcoqR%2BfFHH0swsuGS5zFsb%2FOFcjOuB%2F8h1zP5nB8Q47JP09yVQRsYAynl2lYu4yKXYw%2Bnwb4urqG7LUKpOnib6otJlIOA7rus8TCE%2BPjYBjqiAbtIeSTGgRbZilMOzw%2FEsuRkG7QeYUjwSgHMfO3qVBQezVztxF%2BuXEr6MPNztF9pmHRHkmBhweGOmOXMH56G1BgG9mhc5dJnkayQV9nstLWaf9WTz3hbeymtUbL5XdmHyrAruZyDWd2npczDzCe%2B18PaJ%2BwxJ%2Fts5vznyraW7Y7nV%2FVLXpIuwFXgiXM3y%2BrtEIbGy2ckwtQmYcglKbNpr77gGA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=eb92afea27051139bb1354d6a8ca417418a4efabd1d89b3b9a6f862362cf5a2c[0m
+[0;32mI (13452) esp_rmaker_ota_using_topics: File MD5: fbcc17ca99a144f5546717a4290dc9f9[0m
+[0;32mI (13462) esp_rmaker_ota_using_topics: File Size: 1728384[0m
+[0;32mI (13462) esp_rmaker_ota_using_topics: Firmware version: 1.0.1[0m
+[0;32mI (13472) esp_rmaker_ota: Reporting in-progress: Starting OTA Upgrade (HTTPS attempt 1/3)[0m
+[0;32mI (13482) esp_rmaker_ota_using_topics: {"ota_job_id":"66EBtANC83qwTC4iLDFnKv","status":"in-progress","additional_info":"Starting OTA Upgrade (HTTPS attempt 1/3)","ts":1797144415}[0m
+[0;33mW (13512) esp_rmaker_ota: Starting HTTPS OTA attempt 1/3. This may take time.[0m
+[0;33mW (13512) esp_rmaker_https_ota: Starting OTA. This may take time.[0m
+[0;33mW (13562) protocomm_httpd: Closing session with ID: 315333899[0m
+[1;31mE (13562) security1: Secure session not established[0m
+[1;31mE (13562) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (13562) protocomm_httpd: Data handler failed[0m
+[0;33mW (13572) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (13582) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (14072) protocomm_httpd: Closing session with ID: 1111515100[0m
+[0;33mW (14502) protocomm_httpd: Closing session with ID: 1516716566[0m
+[1;31mE (14502) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (14502) security1: Session setup error 259[0m
+[1;31mE (14512) protocomm_httpd: Data handler failed[0m
+[0;33mW (14512) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (14522) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (14582) protocomm_httpd: Closing session with ID: 460530934[0m
+[1;31mE (14582) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (14582) security1: Session setup error 259[0m
+[1;31mE (14582) protocomm_httpd: Data handler failed[0m
+[0;33mW (14592) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (14602) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (14632) protocomm_httpd: Closing session with ID: 3744115761[0m
+[1;31mE (14632) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (14632) security1: Session setup error 259[0m
+[1;31mE (14632) protocomm_httpd: Data handler failed[0m
+[0;33mW (14632) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (14642) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (14672) protocomm_httpd: Closing session with ID: 5854229[0m
+[1;31mE (14672) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (14672) security1: Session setup error 259[0m
+[1;31mE (14672) protocomm_httpd: Data handler failed[0m
+[0;33mW (14682) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (14692) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (14952) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (16622) protocomm_httpd: Closing session with ID: 1460324396[0m
+[0;33mW (17062) protocomm_httpd: Closing session with ID: 707750144[0m
+[0;32mI (17372) esp_https_ota: Starting OTA...[0m
+[0;32mI (17372) esp_https_ota: Writing to <ota_1> partition at offset 0x200000[0m
+[0;32mI (17372) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;33mW (17512) protocomm_httpd: Closing session with ID: 1350740772[0m
+[1;31mE (17512) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17522) security1: Session setup error 259[0m
+[1;31mE (17522) protocomm_httpd: Data handler failed[0m
+[0;33mW (17522) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17532) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (17542) protocomm_httpd: Closing session with ID: 2228887218[0m
+[1;31mE (17542) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17552) security1: Session setup error 259[0m
+[1;31mE (17552) protocomm_httpd: Data handler failed[0m
+[0;33mW (17552) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17562) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (17572) protocomm_httpd: Closing session with ID: 2370067469[0m
+[1;31mE (17572) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17582) security1: Session setup error 259[0m
+[1;31mE (17582) protocomm_httpd: Data handler failed[0m
+[0;33mW (17582) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17592) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (17602) protocomm_httpd: Closing session with ID: 1384615973[0m
+[1;31mE (17602) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17612) security1: Session setup error 259[0m
+[1;31mE (17612) protocomm_httpd: Data handler failed[0m
+[0;33mW (17622) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17622) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (17652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=38068 min_heap=23204[0m
+[0;33mW (18122) esp_rmaker_ota: Current running version is same as the new. We will not continue the update.[0m
+[0;32mI (18122) esp_rmaker_ota: Reporting rejected: Same version received[0m
+[0;32mI (18132) esp_rmaker_ota_using_topics: {"ota_job_id":"66EBtANC83qwTC4iLDFnKv","status":"rejected","additional_info":"Same version received","ts":1797144420}[0m
+[0;32mI (18142) wifi:Set ps type: 1, coexist: 0[0m
+
+[0;32mI (27652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76332 min_heap=23204[0m
+[0;32mI (30772) heap_metrics: free:0x12a2c lfb:0xb800 min_free_ever:0x5aa4[0m
+[0;32mI (30772) wifi_metrics: rssi:-54 min_rssi_ever:-54[0m
+[0;32mI (37652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76312 min_heap=23204[0m
+[0;32mI (47652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76312 min_heap=23204[0m
+[0;32mI (57652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76312 min_heap=23204[0m
+[0;32mI (60592) mpu6050: No motion for 60 s -> entering Light Sleep[0m
+[0;32mI (60592) app_pm: Entering Light Sleep (LED off, press GPIO9 to wake)...[0m
+[0;32mI (60712) wifi:state: run -> init (0x0)[0m
+[0;32mI (60722) wifi:pm stop, total sleep time: 48278385 us / 57287138 us[0m
+
+[0;32mI (60722) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (60722) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (60732) Dynamic Impl: mbedtls_ssl_fetch_input error=76[0m
+[1;31mE (60732) esp-tls-mbedtls: read error :-0x004C[0m
+[1;31mE (60732) transport_base: esp_tls_conn_read error, errno=Software caused connection abort[0m
+[1;31mE (60742) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=113[0m
+[1;31mE (60752) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x0, esp_tls_stack_err=0x4c, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[1;31mE (60732) transport_base: tcp_read error, errno=Software caused connection abort[0m
+[1;31mE (60772) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=113[0m
+[1;31mE (60782) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[1;31mE (60772) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;33mW (60792) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;33mW (60802) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (60812) wifi:flush txq[0m
+[0;32mI (60812) wifi:stop sw txq[0m
+[0;32mI (60812) wifi:lmac stop hw txq[0m
+[0;32mI (60822) heap_metrics: free:0x16e0c lfb:0xb800 min_free_ever:0x5aa4[0m
+[0;32mI (60972) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (60972) wifi:enable tsf[0m
+[0;32mI (60972) app_pm: Woke up from Light Sleep![0m
+[0;32mI (63382) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (63392) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (63402) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (63412) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (63522) wifi:connected with IMC Lab, aid = 6, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (63522) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (63522) wifi:pm start, type: 1[0m
+
+[0;32mI (63522) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (63592) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (63602) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (64562) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (64562) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (67652) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=89436 min_heap=23204[0m
+[0;32mI (67652) esp_insights: Sending data to cloud[0m

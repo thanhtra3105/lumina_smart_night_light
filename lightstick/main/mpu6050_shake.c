@@ -55,6 +55,12 @@ static void mpu_task(void *arg)
     s_last_activity_ms = esp_timer_get_time() / 1000;
 
     while (1) {
+        if (mode_manager_is_sleeping()) {
+            vTaskDelay(pdMS_TO_TICKS(200));
+            s_last_activity_ms = esp_timer_get_time() / 1000;
+            continue;
+        }
+
         uint8_t raw[6] = {0};
         esp_err_t err = mpu_read_regs(MPU_REG_ACCEL_XOUT, raw, sizeof(raw));
         int64_t now_ms = esp_timer_get_time() / 1000;
@@ -85,7 +91,7 @@ static void mpu_task(void *arg)
             }
 
             if ((now_ms - s_last_activity_ms) >= INACTIVITY_SLEEP_MS) {
-                ESP_LOGI(TAG, "No motion for %d s -> entering Light Sleep",
+                ESP_LOGI(TAG, "No motion for %d s -> entering Auto Light Sleep",
                          INACTIVITY_SLEEP_MS / 1000);
                 app_pm_enter_light_sleep();
                 s_last_activity_ms = esp_timer_get_time() / 1000;
