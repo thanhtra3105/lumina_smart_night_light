@@ -67,4 +67,18 @@ menu "Smart Lightstick Configuration"
         help
             Default RSSI enter threshold for BLE Proximity Sync.
 
+    config LIGHTSTICK_BATT_ADC_GPIO
+        int "Battery Voltage Divider ADC1 GPIO"
+        default 3
+        range 0 4
+        help
+            GPIO connected to battery voltage divider midpoint (GPIO2 = ADC1_CH2 or GPIO3 = ADC1_CH3).
+
+    config LIGHTSTICK_BATT_DIVIDER_X100
+        int "Battery Divider Ratio x100 (e.g. 200 = 2.00x for R1=R2)"
+        default 200
+        range 100 500
+        help
+            Ratio (R1+R2)/R2 multiplied by 100. For 100k+100k equal resistors, use 200.
+
 endmenu

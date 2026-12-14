@@ -35,6 +35,8 @@ void mode_manager_set_personal_sat(uint8_t sat);
 void mode_manager_set_personal_color_hex(const char *hex);
 void mode_manager_set_manual_effect(ls_manual_effect_t effect);
 ls_manual_effect_t mode_manager_get_manual_effect(void);
+void mode_manager_set_shake_enabled(bool enabled);
+bool mode_manager_get_shake_enabled(void);
 
 /* Event controls (cached if not currently in EVENT mode) */
 void mode_manager_set_event_color_hex(const char *hex);

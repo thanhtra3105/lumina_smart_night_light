@@ -1,0 +1,443 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x7 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (361) button: IoT Button Version: 4.2.3[0m
+[0;32mI (361) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (371) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (381) pp: pp rom version: 9387209[0m
+[0;32mI (381) net80211: net80211 rom version: 9387209[0m
+[0;32mI (391) wifi:wifi driver task: 3fcb4ab8, prio:23, stack:6656, core=0[0m
+[0;32mI (401) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (401) wifi:wifi certification version: v7.0[0m
+[0;32mI (401) wifi:config NVS flash: enabled[0m
+[0;32mI (401) wifi:config nano formatting: disabled[0m
+[0;32mI (401) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (411) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (411) wifi:Init management short buffer num: 32[0m
+[0;32mI (421) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (421) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (431) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (431) wifi:Init static rx buffer num: 3[0m
+[0;32mI (431) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (441) wifi_init: accept mbox: 6[0m
+[0;32mI (441) wifi_init: tcpip mbox: 32[0m
+[0;32mI (441) wifi_init: udp mbox: 6[0m
+[0;32mI (451) wifi_init: tcp mbox: 6[0m
+[0;32mI (451) wifi_init: tcp tx win: 5760[0m
+[0;32mI (451) wifi_init: tcp rx win: 5760[0m
+[0;32mI (461) wifi_init: tcp mss: 1440[0m
+[0;32mI (461) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (461) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (481) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (481) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (481) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (481) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (491) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (491) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (501) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (501) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (511) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (511) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (521) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (521) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (551) heap_metrics: free:0x21dbc lfb:0x1c000 min_free_ever:0x21db8[0m
+[0;32mI (551) esp_insights: =========================================[0m
+[0;32mI (551) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (551) esp_insights: =========================================[0m
+[1;31mE (561) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (571) app_insights: Failed to enabled insights command response[0m
+[0;32mI (571) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (581) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (581) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (591) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (601) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (601) esp_rmaker_local: Event 7[0m
+[0;32mI (611) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (651) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (691) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (701) wifi:enable tsf[0m
+[0;32mI (3111) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3111) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3121) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3131) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3241) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3241) wifi:security: WPA2-PSK, phy: bgn, rssi: -53[0m
+[0;32mI (3241) wifi:pm start, type: 1[0m
+
+[0;32mI (3241) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3251) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3311) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3311) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (4281) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4281) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4281) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4281) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4291) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4301) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4301) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4311) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4321) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4321) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4331) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4341) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4341) esp_https_server: Starting server[0m
+[0;32mI (4351) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4351) esp_rmaker_local: esp_local_ctrl service started with name : VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (4361) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4371) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4371) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4381) esp_insights: Insights metadata changed[0m
+[0;33mW (4381) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4401) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4411) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (4441) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (5051) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (5821) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (6181) wifi_metrics: Wi-Fi RSSI crossed threshold -56[0m
+[0;32mI (6281) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (7621) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7621) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7621) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7631) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (7651) lightstick: Boot complete, Wi-Fi connected, free heap=77448[0m
+[0;32mI (7651) esp_insights: Sending data to cloud[0m
+[0;32mI (7651) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=6106mV (100%) free_heap=70476 min_heap=70128[0m
+[0;32mI (7661) esp_insights: Sending data to cloud[0m
+[0;32mI (7931) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7941) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7941) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"1","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","event_color":"#FFB54F","event_scene":0,"event_rev":7,"manual_effect":"MUSIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":100},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"63b31a5d","Type":1}}[0m
+[0;32mI (7981) esp_insights: Insights metadata changed[0m
+[0;32mI (8331) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (8351) esp_rmaker_ota_using_topics: Subscribing to: node/VMz6JKjpgcaTrRp8MKm5yY/otaurl[0m
+[0;32mI (8541) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8851) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8851) mode_mgr: Cached Event sequence (1 colors, rev=7) while in MANUAL[0m
+[0;33mW (8851) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8861) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8871) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (13361) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (17661) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1636mV (0%) free_heap=82128 min_heap=55784[0m
+[0;32mI (17661) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (27671) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=2130mV (0%) free_heap=82012 min_heap=55784[0m
+[0;32mI (30551) heap_metrics: free:0x14038 lfb:0x10000 min_free_ever:0xd9e8[0m
+[0;32mI (30551) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;32mI (30551) wifi_metrics: rssi:-59 min_rssi_ever:-59[0m
+[0;32mI (325) mode_mgr: Mode manager ready: mode=MANUAL power=1 brightI (695) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (695) wifi:enable tsf[0m
+[0;32mI (3115) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3115) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3115) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3125) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3245) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3245) wifi:security: WPA2-PSK, phy: bgn, rssi: -49[0m
+[0;32mI (3255) wifi:pm start, type: 1[0m
+
+[0;32mI (3255) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3255) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3345) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4325) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4325) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4325) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4325) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4335) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4345) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4345) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4355) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4365) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4365) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4375) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4385) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4385) esp_https_server: Starting server[0m
+[0;32mI (4395) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4395) esp_rmaker_local: esp_local_ctrl service started with name : VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (4405) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4415) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4415) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4425) esp_insights: Insights metadata changed[0m
+[0;33mW (4435) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4445) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4455) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5435) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7145) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7145) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7145) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7165) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (7265) lightstick: Boot complete, Wi-Fi connected, free heap=71740[0m
+[0;32mI (7265) esp_insights: Sending data to cloud[0m
+[0;32mI (7275) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3902mV (54%) free_heap=64536 min_heap=64408[0m
+[0;32mI (7275) esp_insights: Sending data to cloud[0m
+[0;32mI (7465) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7475) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7475) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"1","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","event_color":"#FFB54F","event_scene":0,"event_rev":7,"manual_effect":"MUSIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":54},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"63b31a5d","Type":1}}[0m
+[0;32mI (7625) esp_rmaker_ota_using_topics: Subscribing to: node/VMz6JKjpgcaTrRp8MKm5yY/otaurl[0m
+[0;32mI (8275) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8685) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8685) mode_mgr: Cached Event sequence (1 colors, rev=7) while in MANUAL[0m
+[0;33mW (8685) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8695) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8695) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":56}}[0m
+[0;32mI (12625) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (17275) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3912mV (56%) free_heap=78084 min_heap=61196[0m
+[0;32mI (17275) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":56}}[0m
+[0;32mI (27285) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3914mV (57%) free_heap=77968 min_heap=61196[0m
+[0;32mI (30585) heap_metrics: free:0x13064 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (30585) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (37285) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3920mV (57%) free_heap=77968 min_heap=61196[0m
+[0;32mI (47285) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3914mV (57%) free_heap=77968 min_heap=61196[0m
+[0;32mI (57285) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3918mV (57%) free_heap=77968 min_heap=61196[0m
+[0;32mI (60585) heap_metrics: free:0x13064 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (60585) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (67285) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3914mV (57%) free_heap=77860 min_heap=61196[0m
+[0;32mI (67285) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":57}}[0m
+[0;32mI (67295) esp_insights: Sending data to cloud[0m
+[0;32mI (77305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3918mV (57%) free_heap=77860 min_heap=61196[0m
+[0;32mI (87305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3920mV (57%) free_heap=77860 min_heap=61196[0m
+[0;32mI (90585) heap_metrics: free:0x13024 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (90585) wifi_metrics: rssi:-49 min_rssi_ever:-50[0m
+[0;32mI (97305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3920mV (57%) free_heap=77860 min_heap=61196[0m
+[0;32mI (100315) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (100315) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (107305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3920mV (58%) free_heap=77860 min_heap=61196[0m
+[0;33mW (112055) protocomm_httpd: Closing session with ID: 36833910[0m
+[0;33mW (112495) protocomm_httpd: Closing session with ID: 4129167053[0m
+[1;31mE (112495) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (112495) security1: Session setup error 259[0m
+[1;31mE (112495) protocomm_httpd: Data handler failed[0m
+[0;33mW (112495) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (112505) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (112555) protocomm_httpd: Closing session with ID: 4165110512[0m
+[1;31mE (112565) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (112565) security1: Session setup error 259[0m
+[1;31mE (112565) protocomm_httpd: Data handler failed[0m
+[0;33mW (112565) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (112575) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (112585) protocomm_httpd: Closing session with ID: 3908206231[0m
+[1;31mE (112585) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (112595) security1: Session setup error 259[0m
+[1;31mE (112595) protocomm_httpd: Data handler failed[0m
+[0;33mW (112605) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (112605) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (112635) protocomm_httpd: Closing session with ID: 2416906187[0m
+[1;31mE (112635) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (112635) security1: Session setup error 259[0m
+[1;31mE (112645) protocomm_httpd: Data handler failed[0m
+[0;33mW (112645) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (112655) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (117305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3922mV (57%) free_heap=77032 min_heap=61196[0m
+[0;32mI (120585) heap_metrics: free:0x12ce8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (120585) wifi_metrics: rssi:-49 min_rssi_ever:-50[0m
+[0;32mI (127305) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3920mV (57%) free_heap=77052 min_heap=61196[0m
+[0;32mI (127305) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":57}}[0m
+[0;32mI (127315) esp_insights: Sending data to cloud[0m
+[0;33mW (132895) protocomm_httpd: Closing session with ID: 1972642902[0m
+[0;33mW (133315) protocomm_httpd: Closing session with ID: 2421606953[0m
+[0;33mW (133765) protocomm_httpd: Closing session with ID: 2882818535[0m
+[1;31mE (133765) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (133765) security1: Session setup error 259[0m
+[1;31mE (133765) protocomm_httpd: Data handler failed[0m
+[0;33mW (133775) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133775) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (133835) protocomm_httpd: Closing session with ID: 869356455[0m
+[1;31mE (133835) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (133835) security1: Session setup error 259[0m
+[1;31mE (133835) protocomm_httpd: Data handler failed[0m
+[0;33mW (133835) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133845) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (133855) protocomm_httpd: Closing session with ID: 3808048740[0m
+[1;31mE (133855) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (133865) security1: Session setup error 259[0m
+[1;31mE (133865) protocomm_httpd: Data handler failed[0m
+[0;33mW (133875) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133875) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (133915) protocomm_httpd: Closing session with ID: 3671915538[0m
+[1;31mE (133915) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (133915) security1: Session setup error 259[0m
+[1;31mE (133915) protocomm_httpd: Data handler failed[0m
+[0;33mW (133915) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133925) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (137325) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=3918mV (57%) free_heap=76208 min_heap=61196[0m
+[0;32mI (138015) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (138015) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (138015) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (138015) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (138035) lightstick: Mode changed to MUSIC[0m
+[0;32mI (138035) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (147325) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3918mV (58%) free_heap=76332 min_heap=61196[0m
+[0;32mI (150585) heap_metrics: free:0x12a2c lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (150585) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (150585) wifi_metrics: rssi:-53 min_rssi_ever:-53[0m
+[0;32mI (157325) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=76304 min_heap=61196[0m
+[0;32mI (167325) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=76304 min_heap=61196[0m
+[0;32mI (177325) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (57%) free_heap=76312 min_heap=61196[0m
+[0;32mI (180585) heap_metrics: free:0x12a18 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (180585) wifi_metrics: rssi:-37 min_rssi_ever:-53[0m
+[0;32mI (187325) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=76312 min_heap=61196[0m
+[0;32mI (187325) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":57}}[0m
+[0;32mI (187335) esp_insights: Sending data to cloud[0m
+[0;32mI (197345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=76312 min_heap=61196[0m
+[0;32mI (207345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3924mV (57%) free_heap=76312 min_heap=61196[0m
+[0;32mI (210585) heap_metrics: free:0x12a18 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (210585) wifi_metrics: rssi:-36 min_rssi_ever:-53[0m
+[0;32mI (217345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3924mV (58%) free_heap=76312 min_heap=61196[0m
+[0;32mI (227345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=76312 min_heap=61196[0m
+[0;32mI (237345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=77160 min_heap=61196[0m
+[0;32mI (240585) heap_metrics: free:0x12d68 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (240585) wifi_metrics: rssi:-53 min_rssi_ever:-53[0m
+[0;32mI (247345) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=77160 min_heap=61196[0m
+[0;32mI (247345) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":57}}[0m
+[0;32mI (247355) esp_insights: Sending data to cloud[0m
+[0;32mI (257365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (267365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3924mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (270585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (270585) wifi_metrics: rssi:-52 min_rssi_ever:-53[0m
+[0;32mI (277365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3914mV (57%) free_heap=77992 min_heap=61196[0m
+[0;32mI (287365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (291545) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (291545) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (297365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (300585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (300585) wifi_metrics: rssi:-52 min_rssi_ever:-53[0m
+[0;32mI (307365) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (307365) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":58}}[0m
+[0;32mI (307375) esp_insights: Sending data to cloud[0m
+[0;32mI (317385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (327385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (330585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (330585) wifi_metrics: rssi:-52 min_rssi_ever:-53[0m
+[0;32mI (337385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (347385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (357385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (360585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (360585) wifi_metrics: rssi:-50 min_rssi_ever:-53[0m
+[0;32mI (367385) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78000 min_heap=61196[0m
+[0;32mI (367385) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":58}}[0m
+[0;32mI (367395) esp_insights: Sending data to cloud[0m
+[0;32mI (377395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78020 min_heap=61196[0m
+[0;32mI (387395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78020 min_heap=61196[0m
+[0;32mI (390585) heap_metrics: free:0x130c4 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (390585) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (390585) wifi_metrics: rssi:-54 min_rssi_ever:-54[0m
+[0;32mI (397395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3918mV (57%) free_heap=78020 min_heap=61196[0m
+[0;32mI (407395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3918mV (57%) free_heap=78020 min_heap=61196[0m
+[0;32mI (417395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=78020 min_heap=61196[0m
+[0;32mI (420585) heap_metrics: free:0x130c4 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (420585) wifi_metrics: rssi:-50 min_rssi_ever:-54[0m
+[0;32mI (427395) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (427395) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":58}}[0m
+[0;32mI (427405) esp_insights: Sending data to cloud[0m
+[0;32mI (437415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=77992 min_heap=61196[0m
+[0;32mI (447415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3918mV (57%) free_heap=78028 min_heap=61196[0m
+[0;32mI (450585) heap_metrics: free:0x130cc lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (450585) wifi_metrics: rssi:-49 min_rssi_ever:-54[0m
+[0;32mI (457415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (467415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (477415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3918mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (480585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (480585) wifi_metrics: rssi:-38 min_rssi_ever:-54[0m
+[0;32mI (487415) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (487415) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":57}}[0m
+[0;32mI (487425) esp_insights: Sending data to cloud[0m
+[0;32mI (497435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (507435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78008 min_heap=61196[0m
+[0;32mI (510585) heap_metrics: free:0x130b8 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (510585) wifi_metrics: rssi:-50 min_rssi_ever:-54[0m
+[0;32mI (517435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=78008 min_heap=61196[0m
+[0;32mI (527435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (537435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (540585) heap_metrics: free:0x130cc lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (540585) wifi_metrics: rssi:-51 min_rssi_ever:-54[0m
+[0;32mI (547435) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (547435) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":58}}[0m
+[0;32mI (547445) esp_insights: Sending data to cloud[0m
+[0;32mI (557455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (567455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (570585) heap_metrics: free:0x130cc lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (570585) wifi_metrics: rssi:-53 min_rssi_ever:-54[0m
+[0;32mI (577455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78028 min_heap=61196[0m
+[0;32mI (587455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=78028 min_heap=61196[0m
+[0;33mW (593575) protocomm_httpd: Closing session with ID: 3297458812[0m
+[0;32mI (594165) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (597455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3922mV (58%) free_heap=77552 min_heap=61196[0m
+[0;32mI (600585) heap_metrics: free:0x12ef0 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (600585) wifi_metrics: rssi:-49 min_rssi_ever:-54[0m
+[0;32mI (607455) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (58%) free_heap=77552 min_heap=61196[0m
+[0;32mI (607455) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":58}}[0m
+[0;32mI (607465) esp_insights: Sending data to cloud[0m
+[0;32mI (617475) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3924mV (58%) free_heap=75992 min_heap=61196[0m
+[0;32mI (627475) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3914mV (57%) free_heap=77884 min_heap=61196[0m
+[0;33mW (630255) protocomm_httpd: Closing session with ID: 430965766[0m
+[0;33mW (630695) protocomm_httpd: Closing session with ID: 2154009856[0m
+[0;33mW (631125) protocomm_httpd: Closing session with ID: 2864128290[0m
+[1;31mE (631125) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (631125) security1: Session setup error 259[0m
+[1;31mE (631125) protocomm_httpd: Data handler failed[0m
+[0;33mW (631135) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (631145) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (631145) heap_metrics: free:0x12124 lfb:0xf800 min_free_ever:0xef0c[0m
+[0;32mI (631155) wifi_metrics: rssi:-50 min_rssi_ever:-54[0m
+[0;33mW (631205) protocomm_httpd: Closing session with ID: 4155979719[0m
+[1;31mE (631205) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (631205) security1: Session setup error 259[0m
+[1;31mE (631205) protocomm_httpd: Data handler failed[0m
+[0;33mW (631205) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (631215) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (631225) protocomm_httpd: Closing session with ID: 2969683935[0m
+[1;31mE (631225) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (631235) security1: Session setup error 259[0m
+[1;31mE (631235) protocomm_httpd: Data handler failed[0m
+[0;33mW (631245) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (631245) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (631265) protocomm_httpd: Closing session with ID: 1474236802[0m
+[1;31mE (631265) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (631265) security1: Session setup error 259[0m
+[1;31mE (631275) protocomm_httpd: Data handler failed[0m
+[0;33mW (631275) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (631285) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (635575) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (635575) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (635575) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (635575) mode_mgr: Mode change: MUSIC -> PROXIMITY[0m
+[0;32mI (635585) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (635595) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (635595) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (635605) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (635615) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (635625) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (635625) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (635625) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (635635) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (635635) NimBLE: disc_mode=2[0m
+[0;32mI (635635) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (635645) NimBLE: [0m
+
+[0;32mI (635655) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (635655) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (635665) NimBLE: duration=forever[0m
+[0;32mI (635665) NimBLE: [0m
+
+[0;32mI (635675) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (635715) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (635715) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (636725) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (636725) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (636725) NimBLE: disc_mode=2[0m
+[0;32mI (636725) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (636735) NimBLE: [0m
+
+[0;32mI (637475) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=3920mV (57%) free_heap=13000 min_heap=4932[0m
+[0;32mI (637715) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (637715) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (637725) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (637725) mode_mgr: Mode change: PROXIMITY -> MUSIC[0m
+[0;32mI (637735) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (637735) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (637755) lightstick: Mode changed to MUSIC[0m
+[0;32mI (637755) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (647475) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=3920mV (57%) free_heap=12996 min_heap=4932[0m

@@ -1,0 +1,2124 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com10 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com10'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038a5e6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (25) boot: efuse block revision: v1.3[0m
+[0;32mI (29) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (60) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (73) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (86) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (109) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=601b4h (393652) map[0m
+[0;32mI (179) esp_image: segment 1: paddr=000801dc vaddr=3fc9b200 size=03774h ( 14196) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00083958 vaddr=40380000 size=0c6c0h ( 50880) load[0m
+[0;32mI (192) esp_image: segment 3: paddr=00090020 vaddr=42000020 size=1290c0h (1216704) map[0m
+[0;32mI (386) esp_image: segment 4: paddr=001b90e8 vaddr=4038c6c0 size=0eadch ( 60124) load[0m
+[0;32mI (398) esp_image: segment 5: paddr=001c7bcc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (406) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (406) boot: Disabling RNG early entropy source...[0m
+[0;32mI (416) cpu_start: Unicore app[0m
+[0;32mI (425) cpu_start: Pro cpu start user code[0m
+[0;32mI (425) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (425) app_init: Application information:[0m
+[0;32mI (425) app_init: Project name:     lightstick[0m
+[0;32mI (429) app_init: App version:      1.0.1[0m
+[0;32mI (433) app_init: Compile time:     Dec 13 2026 19:11:57[0m
+[0;32mI (438) app_init: ELF file SHA256:  1d317d2ec...[0m
+[0;32mI (442) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (447) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (450) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (454) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (458) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (465) heap_init: At 3FCA6B70 len 00019490 (101 KiB): RAM[0m
+[0;32mI (470) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (476) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (482) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (488) spi_flash: detected chip: generic[0m
+[0;32mI (491) spi_flash: flash io: dio[0m
+[0;32mI (494) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (500) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (507) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (512) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (529) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (530) coexist: coexist rom version 9387209[0m
+[0;32mI (530) main_task: Started on CPU0[0m
+[0;32mI (530) main_task: Calling app_main()[0m
+[0;32mI (530) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (540) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (550) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (550) settings_store: Loaded settings: mode=1 power=1 bright=25[0m
+[0;32mI (560) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (560) mode_mgr: Mode manager ready: mode=PROXIMITY power=1 bright=25[0m
+[0;32mI (570) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (570) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (600) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (600) button: IoT Button Version: 4.2.3[0m
+[0;32mI (600) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (600) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (610) pp: pp rom version: 9387209[0m
+[0;32mI (620) net80211: net80211 rom version: 9387209[0m
+[0;32mI (630) wifi:wifi driver task: 3fcb5af8, prio:23, stack:6656, core=0[0m
+[0;32mI (640) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (640) wifi:wifi certification version: v7.0[0m
+[0;32mI (640) wifi:config NVS flash: enabled[0m
+[0;32mI (640) wifi:config nano formatting: disabled[0m
+[0;32mI (640) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (650) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (650) wifi:Init management short buffer num: 32[0m
+[0;32mI (650) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (660) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (660) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (670) wifi:Init static rx buffer num: 3[0m
+[0;32mI (670) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (680) wifi_init: accept mbox: 6[0m
+[0;32mI (680) wifi_init: tcpip mbox: 32[0m
+[0;32mI (680) wifi_init: udp mbox: 6[0m
+[0;32mI (680) wifi_init: tcp mbox: 6[0m
+[0;32mI (690) wifi_init: tcp tx win: 5760[0m
+[0;32mI (690) wifi_init: tcp rx win: 5760[0m
+[0;32mI (690) wifi_init: tcp mss: 1440[0m
+[0;32mI (690) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (700) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (710) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (720) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (720) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (720) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (720) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (730) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (740) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (740) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (740) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (750) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (760) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (760) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (780) heap_metrics: free:0x20d7c lfb:0x1c000 min_free_ever:0x20d78[0m
+[0;32mI (780) esp_insights: =========================================[0m
+[0;32mI (780) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (790) esp_insights: =========================================[0m
+[1;31mE (790) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (800) app_insights: Failed to enabled insights command response[0m
+[0;32mI (810) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (810) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (820) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (820) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (830) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (840) esp_rmaker_local: Event 7[0m
+[0;32mI (840) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (880) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (880) wifi:enable tsf[0m
+[0;32mI (3300) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3300) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4310) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4320) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4320) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6730) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (9150) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9150) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10160) wifi:state: auth -> init (0x200)[0m
+[0;32mI (10170) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10170) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12580) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (15000) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15000) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (15890) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15890) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15890) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (15900) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (15900) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (15910) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (15920) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (15930) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15930) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (15930) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (15940) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15940) NimBLE: disc_mode=2[0m
+[0;32mI (15950) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (15950) NimBLE: [0m
+
+[0;32mI (15960) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (15960) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (15970) NimBLE: duration=forever[0m
+[0;32mI (15970) NimBLE: [0m
+
+[0;32mI (15980) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15980) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15980) NimBLE: disc_mode=2[0m
+[0;32mI (15990) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (16000) NimBLE: [0m
+
+[0;32mI (16000) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1612mV (0%) free_heap=62304 min_heap=62212[0m
+[0;32mI (16010) wifi:state: auth -> init (0x200)[0m
+[0;32mI (16020) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (16020) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16030) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (17050) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17050) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17050) NimBLE: disc_mode=2[0m
+[0;32mI (17050) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17060) NimBLE: [0m
+
+[0;32mI (18110) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (18110) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (18110) NimBLE: disc_mode=2[0m
+[0;32mI (18110) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (18120) NimBLE: [0m
+
+[0;32mI (19170) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (19170) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (19170) NimBLE: disc_mode=2[0m
+[0;32mI (19170) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (19180) NimBLE: [0m
+
+[0;32mI (20230) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (20230) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (20230) NimBLE: disc_mode=2[0m
+[0;32mI (20230) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (20240) NimBLE: [0m
+
+[0;32mI (20850) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (20850) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (21290) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (21290) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (21290) NimBLE: disc_mode=2[0m
+[0;32mI (21290) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (21300) NimBLE: [0m
+
+[0;32mI (22350) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (22350) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (22350) NimBLE: disc_mode=2[0m
+[0;32mI (22350) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (22360) NimBLE: [0m
+
+[0;32mI (23410) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (23410) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (23410) NimBLE: disc_mode=2[0m
+[0;32mI (23410) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (23420) NimBLE: [0m
+
+[0;32mI (24470) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (24470) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (24470) NimBLE: disc_mode=2[0m
+[0;32mI (24470) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (24480) NimBLE: [0m
+
+[0;32mI (25530) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (25530) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (25530) NimBLE: disc_mode=2[0m
+[0;32mI (25530) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (25540) NimBLE: [0m
+
+[0;32mI (25670) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (25670) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (26010) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1538mV (0%) free_heap=62296 min_heap=62016[0m
+[0;32mI (26590) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (26590) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (26590) NimBLE: disc_mode=2[0m
+[0;32mI (26590) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (26600) NimBLE: [0m
+
+[0;32mI (26690) wifi:state: auth -> init (0x200)[0m
+[0;32mI (26700) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (26700) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (26700) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (27650) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (27650) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (27650) NimBLE: disc_mode=2[0m
+[0;32mI (27650) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (27660) NimBLE: [0m
+
+[0;32mI (28710) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (28710) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (28710) NimBLE: disc_mode=2[0m
+[0;32mI (28710) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (28720) NimBLE: [0m
+
+[0;32mI (29770) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (29770) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (29770) NimBLE: disc_mode=2[0m
+[0;32mI (29770) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (29780) NimBLE: [0m
+
+[0;32mI (30830) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (30830) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (30830) NimBLE: disc_mode=2[0m
+[0;32mI (30830) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (30840) NimBLE: [0m
+
+[0;32mI (31520) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (31530) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (31890) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (31890) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (31890) NimBLE: disc_mode=2[0m
+[0;32mI (31890) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (31900) NimBLE: [0m
+
+[0;32mI (32950) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (32950) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (32950) NimBLE: disc_mode=2[0m
+[0;32mI (32950) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (32960) NimBLE: [0m
+
+[0;32mI (34010) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (34010) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (34010) NimBLE: disc_mode=2[0m
+[0;32mI (34010) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (34020) NimBLE: [0m
+
+[0;32mI (35070) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (35070) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (35070) NimBLE: disc_mode=2[0m
+[0;32mI (35070) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (35080) NimBLE: [0m
+
+[0;32mI (36010) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1628mV (0%) free_heap=62304 min_heap=62004[0m
+[0;32mI (36130) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (36130) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (36130) NimBLE: disc_mode=2[0m
+[0;32mI (36130) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (36140) NimBLE: [0m
+
+[0;32mI (36350) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (36350) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (36370) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (37190) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37190) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (37190) NimBLE: disc_mode=2[0m
+[0;32mI (37190) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (37200) NimBLE: [0m
+
+[0;32mI (37370) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (37380) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (37380) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (37380) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (38250) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38250) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38250) NimBLE: disc_mode=2[0m
+[0;32mI (38250) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38260) NimBLE: [0m
+
+[0;32mI (39310) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39310) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (39310) NimBLE: disc_mode=2[0m
+[0;32mI (39310) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (39320) NimBLE: [0m
+
+[0;32mI (40370) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (40370) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (40370) NimBLE: disc_mode=2[0m
+[0;32mI (40370) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (40380) NimBLE: [0m
+
+[0;32mI (41430) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (41430) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (41430) NimBLE: disc_mode=2[0m
+[0;32mI (41430) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (41440) NimBLE: [0m
+
+[0;32mI (42210) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (42210) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (42490) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (42490) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (42490) NimBLE: disc_mode=2[0m
+[0;32mI (42490) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (42500) NimBLE: [0m
+
+[0;32mI (43550) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (43550) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (43550) NimBLE: disc_mode=2[0m
+[0;32mI (43550) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (43560) NimBLE: [0m
+
+[0;32mI (44610) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (44610) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (44610) NimBLE: disc_mode=2[0m
+[0;32mI (44610) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (44620) NimBLE: [0m
+
+[0;32mI (45670) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (45670) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (45670) NimBLE: disc_mode=2[0m
+[0;32mI (45670) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (45680) NimBLE: [0m
+
+[0;32mI (46010) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1616mV (0%) free_heap=62304 min_heap=61904[0m
+[0;32mI (46730) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (46730) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (46730) NimBLE: disc_mode=2[0m
+[0;32mI (46730) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (46740) NimBLE: [0m
+
+[0;32mI (47030) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (47030) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (47050) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (47790) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (47790) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47790) NimBLE: disc_mode=2[0m
+[0;32mI (47790) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47800) NimBLE: [0m
+
+[0;32mI (48050) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (48060) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (48060) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (48060) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (48850) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (48850) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (48850) NimBLE: disc_mode=2[0m
+[0;32mI (48850) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (48860) NimBLE: [0m
+
+[0;32mI (49910) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (49910) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (49910) NimBLE: disc_mode=2[0m
+[0;32mI (49910) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (49920) NimBLE: [0m
+
+[0;32mI (50970) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50970) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50970) NimBLE: disc_mode=2[0m
+[0;32mI (50970) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50980) NimBLE: [0m
+
+[0;32mI (373) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (373) button: IoT Button Version: 4.2.3[0m
+[0;32mI (373) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (393) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb5af8, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (413) wifi:config nano formatting: disabled[0m
+[0;32mI (413) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (423) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (433) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (433) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (443) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (453) wifi_init: udp mbox: 6[0m
+[0;32mI (453) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (463) wifi_init: tcp rx win: 5760[0m
+[0;32mI (463) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (473) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (483) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (493) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (493) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (493) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (493) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (503) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (513) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (513) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (513) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (523) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (533) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (553) heap_metrics: free:0x20d7c lfb:0x1c000 min_free_ever:0x20d78[0m
+[0;32mI (553) esp_insights: =========================================[0m
+[0;32mI (553) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (573) app_insights: Failed to enabled insights command response[0m
+[0;32mI (583) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (583) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (593) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (603) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (613) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (663) wifi:enable tsf[0m
+[0;32mI (3083) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3083) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3113) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4113) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (4133) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4133) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6543) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8963) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8963) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8973) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9983) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (9993) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9993) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12403) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (13353) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (13353) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (13393) lightstick: Mode changed to MANUAL[0m
+[0;32mI (13393) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (13403) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (14853) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14863) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (14873) wifi:state: auth -> assoc (0x0)[0m
+[0;33mW (15673) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15673) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15673) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1492mV (0%) free_heap=125384 min_heap=124844[0m
+[0;32mI (15873) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (15883) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15883) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18293) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (363) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (363) button: IoT Button Version: 4.2.3[0m
+[0;32mI (363) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (363) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (373) pp: pp rom version: 9387209[0m
+[0;32mI (383) net80211: net80211 rom version: 9387209[0m
+[0;32mI (393) wifi:wifi driver task: 3fcb5a74, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formatting: disabled[0m
+[0;32mI (403) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (413) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (413) wifi:Init management short buffer num: 32[0m
+[0;32mI (413) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (423) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (423) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (433) wifi:Init static rx buffer num: 3[0m
+[0;32mI (433) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (443) wifi_init: accept mbox: 6[0m
+[0;32mI (443) wifi_init: tcpip mbox: 32[0m
+[0;32mI (443) wifi_init: udp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp mbox: 6[0m
+[0;32mI (453) wifi_init: tcp tx win: 5760[0m
+[0;32mI (453) wifi_init: tcp rx win: 5760[0m
+[0;32mI (453) wifi_init: tcp mss: 1440[0m
+[0;32mI (453) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (463) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (473) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (483) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (483) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (483) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (483) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (493) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (503) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (503) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (503) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (513) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (523) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (523) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (543) heap_metrics: free:0x20e00 lfb:0x1c000 min_free_ever:0x20dfc[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[0;32mI (543) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (553) esp_insights: =========================================[0m
+[1;31mE (553) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (563) app_insights: Failed to enabled insights command response[0m
+[0;32mI (573) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (573) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (583) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (583) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (593) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (603) esp_rmaker_local: Event 7[0m
+[0;32mI (603) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (653) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (653) wifi:enable tsf[0m
+[0;32mI (3063) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3073) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3123) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4123) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (4143) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4143) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (5943) mpu6050: >>> SHAKE DETECTED! (mag=7.61g, delta=6.67g)[0m
+[0;32mI (5943) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (5943) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (5953) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (6553) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8973) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8973) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9983) wifi:state: auth -> init (0x200)[0m
+[0;32mI (9993) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9993) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (10883) mpu6050: >>> SHAKE DETECTED! (mag=1.93g, delta=1.23g)[0m
+[0;32mI (10883) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (10893) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","active_color":"#00FF00","battery_level":0}}[0m
+[0;33mW (10903) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (12403) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14823) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14823) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (15653) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15653) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15653) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1622mV (0%) free_heap=125160 min_heap=124856[0m
+[0;32mI (15833) wifi:state: auth -> init (0x200)[0m
+[0;32mI (15843) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15843) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18253) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (20673) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20673) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (21683) wifi:state: auth -> init (0x200)[0m
+[0;32mI (21693) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21693) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (826) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (826) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (836) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (846) esp_rmaker_local: Event 7[0m
+[0;32mI (846) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (896) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (896) wifi:enable tsf[0m
+[0;32mI (3316) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3316) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4326) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4336) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4336) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6746) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (9166) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9166) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10176) wifi:state: auth -> init (0x200)[0m
+[0;32mI (10186) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10186) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12596) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (15016) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15016) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (15896) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15896) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15896) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1544mV (0%) free_heap=126416 min_heap=126084[0m
+[0;32mI (16026) wifi:state: auth -> init (0x200)[0m
+[0;32mI (16036) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16036) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18446) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (20866) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20866) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (21876) wifi:state: auth -> init (0x200)[0m
+[0;32mI (21886) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21886) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (24296) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (25906) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1574mV (0%) free_heap=126412 min_heap=126084[0m
+[0;32mI (26716) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (26716) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (27726) wifi:state: auth -> init (0x200)[0m
+[0;32mI (27736) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (27736) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (30146) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (32566) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (32566) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (33576) wifi:state: auth -> init (0x200)[0m
+[0;32mI (33586) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (33586) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (35906) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1694mV (0%) free_heap=126400 min_heap=126084[0m
+[0;32mI (35996) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (38416) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (38416) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (39426) wifi:state: auth -> init (0x200)[0m
+[0;32mI (39436) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (39436) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (41846) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (44266) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (44266) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (45276) wifi:state: auth -> init (0x200)[0m
+[0;32mI (45286) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (45286) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (45906) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1560mV (0%) free_heap=126400 min_heap=126084[0m
+[0;32mI (47696) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (50116) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (50116) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (51126) wifi:state: auth -> init (0x200)[0m
+[0;32mI (51136) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (51136) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (53546) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (55906) lightstick_main: Status: mode=MANUAL color=#00FF00 batt=1554mV (0%) free_heap=126412 min_heap=126084[0m
+[0;32mI (55966) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (55966) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56976) wifi:state: auth -> init (0x200)[0m
+[0;32mI (56986) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (56986) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (59396) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (60016) mpu6050: >>> SHAKE DETECTED! (mag=0.20g, delta=1.06g)[0m
+[0;32mI (60016) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (60026) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":100}}[0m
+[0;33mW (60036) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (61816) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61816) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (61836) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (62836) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (62846) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (62846) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (65256) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (65736) app_reset: Release button now for Wi-Fi reset. Keep pressed for factory reset.[0m
+[0;32mI (65906) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=850mV (0%) free_heap=125172 min_heap=124772[0m
+[0;33mW (66886) mqtt_client: Client asked to stop, but was not started[0m
+[1;31mE (66886) esp_mqtt_glue: Failed to disconnect from MQTT[0m
+[0;32mI (67676) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (67676) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (68686) wifi:state: auth -> init (0x200)[0m
+[0;32mI (68696) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (68696) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (68886) wifi:flush txq[0m
+[0;32mI (68886) wifi:stop sw txq[0m
+[0;32mI (68886) wifi:lmac stop hw txq[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038d1da
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (24) boot: chip revision: v0.4[0m
+[0;32mI (24) boot: efuse block revision: v1.3[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (59) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (72) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (85) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (98) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (108) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=601b4h (393652) map[0m
+[0;32mI (178) esp_image: segment 1: paddr=000801dc vaddr=3fc9b200 size=03774h ( 14196) load[0m
+[0;32mI (181) esp_image: segment 2: paddr=00083958 vaddr=40380000 size=0c6c0h ( 50880) load[0m
+[0;32mI (192) esp_image: segment 3: paddr=00090020 vaddr=42000020 size=1290c0h (1216704) map[0m
+[0;32mI (386) esp_image: segment 4: paddr=001b90e8 vaddr=4038c6c0 size=0eadch ( 60124) load[0m
+[0;32mI (397) esp_image: segment 5: paddr=001c7bcc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (406) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (406) boot: Disabling RNG early entropy source...[0m
+[0;32mI (416) cpu_start: Unicore app[0m
+[0;32mI (424) cpu_start: Pro cpu start user code[0m
+[0;32mI (424) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (425) app_init: Application information:[0m
+[0;32mI (425) app_init: Project name:     lightstick[0m
+[0;32mI (429) app_init: App version:      1.0.1[0m
+[0;32mI (432) app_init: Compile time:     Dec 13 2026 19:11:57[0m
+[0;32mI (437) app_init: ELF file SHA256:  1d317d2ec...[0m
+[0;32mI (442) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (446) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (450) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (454) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (458) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (464) heap_init: At 3FCA6B70 len 00019490 (101 KiB): RAM[0m
+[0;32mI (469) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (475) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (481) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (487) spi_flash: detected chip: generic[0m
+[0;32mI (490) spi_flash: flash io: dio[0m
+[0;32mI (494) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (499) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (506) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (511) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (529) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (529) coexist: coexist rom version 9387209[0m
+[0;32mI (530) main_task: Started on CPU0[0m
+[0;32mI (530) main_task: Calling app_main()[0m
+[0;32mI (530) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (550) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (550) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (560) settings_store: Loaded settings: mode=2 power=1 bright=25[0m
+[0;32mI (560) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (570) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (580) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (600) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (600) button: IoT Button Version: 4.2.3[0m
+[0;32mI (600) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (600) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (610) pp: pp rom version: 9387209[0m
+[0;32mI (620) net80211: net80211 rom version: 9387209[0m
+[0;32mI (630) wifi:wifi driver task: 3fcb5c00, prio:23, stack:6656, core=0[0m
+[0;32mI (640) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (650) wifi:wifi certification version: v7.0[0m
+[0;32mI (650) wifi:config NVS flash: enabled[0m
+[0;32mI (650) wifi:config nano formatting: disabled[0m
+[0;32mI (650) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (650) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (660) wifi:Init management short buffer num: 32[0m
+[0;32mI (660) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (670) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (670) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (680) wifi:Init static rx buffer num: 3[0m
+[0;32mI (680) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (680) wifi_init: accept mbox: 6[0m
+[0;32mI (690) wifi_init: tcpip mbox: 32[0m
+[0;32mI (690) wifi_init: udp mbox: 6[0m
+[0;32mI (690) wifi_init: tcp mbox: 6[0m
+[0;32mI (690) wifi_init: tcp tx win: 5760[0m
+[0;32mI (700) wifi_init: tcp rx win: 5760[0m
+[0;32mI (700) wifi_init: tcp mss: 1440[0m
+[0;32mI (700) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (710) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (720) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (730) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (730) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (730) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (730) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (740) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (750) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (750) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (750) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (760) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (760) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (770) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (790) heap_metrics: free:0x20c74 lfb:0x1c000 min_free_ever:0x20c70[0m
+[0;32mI (790) esp_insights: =========================================[0m
+[0;32mI (790) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (800) esp_insights: =========================================[0m
+[1;31mE (800) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (810) app_insights: Failed to enabled insights command response[0m
+[0;32mI (820) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (820) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (830) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (830) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (840) app_wifi: Starting provisioning[0m
+[0;32mI (860) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (900) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (920) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (920) wifi:enable tsf[0m
+[0;32mI (920) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (920) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (920) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (930) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (940) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (950) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (950) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (950) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (960) NimBLE: disc_mode=2[0m
+[0;32mI (960) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (970) NimBLE: [0m
+
+[0;32mI (970) network_prov_mgr: Provisioning started with service name : PROV_079d00 [0m
+[0;32mI (980) app_wifi: Provisioning started[0m
+[0;32mI (980) esp_rmaker_local: Event 1[0m
+[0;32mI (980) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (990) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (1000) QRCODE: {"ver":"v1","name":"PROV_079d00","pop":"2b1086a2","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀▄▄▀   ▀ █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄█▀ █ ▀  █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀▄▄▀▀▀ ▄█ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █ █ ▀ █ ▀▀▀▀▀▀▀   
+  █▀ █▀▄▀▄ ▀▄ ▀▄ ▄▀▀▀█  ▀▄▄ ▀▄▄ ▄▄▀   
+  █ █▄ ▀▀█▄▀  ▀▀▀▀▄▄▄▄▀▀▄▀ █  ▄█▄█▀   
+  █▄  █▄▀▀▀▀█ ▄▄██▄ ▄▀▄ █  ▄▀█ ▀▄▄▀   
+   ▀ ▄ █▀██▄█ ▄ ▄█▄ ▀█▄▀█▄▀▄▄█  ▄     
+  ▄█ ▄▄▄▀█▄▄▄█▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀█▀█▄▀█  █▄▀▄███ █▀█ ▀█ █▀▀ ▀▄▄▀   
+  ██▄▄▀ ▀██▄█▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █▄▀▀▀▀ █▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀ ▀▀▀ ▄▄▀▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █ █▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▀▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄██▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (1250) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_079d00","pop":"2b1086a2","transport":"ble"}
+[0;32mI (1260) app_wifi: Provisioning Started. Name : PROV_079d00, POP : 2b1086a2[0m
+[0;32mI (45890) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (45890) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (45890) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (46130) esp_rmaker_chal_resp: Setting up response with node_id: epzXnX3MooxEztHdFqxmVU, binary signature len: 71[0m
+[0;32mI (46130) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (47870) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (47950) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (53930) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (53930) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (54940) wifi:state: auth -> init (0x200)[0m
+[0;32mI (54950) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (54950) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (54950) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (54960) network_prov_mgr: STA Disconnected[0m
+[1;31mE (54960) network_prov_mgr: Disconnect reason : 2[0m
+[1;31mE (54960) wifi:sta is connecting, return error[0m
+[0;32mI (59770) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (59780) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (59780) network_prov_mgr: STA Disconnected[0m
+[1;31mE (59780) network_prov_mgr: Disconnect reason : 205[0m
+[1;31mE (59780) wifi:sta is connecting, return error[0m
+[0;32mI (60610) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (60610) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (64600) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (64600) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (65610) wifi:state: auth -> init (0x200)[0m
+[0;32mI (65620) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (65620) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (65620) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (65630) network_prov_mgr: STA Disconnected[0m
+[1;31mE (65630) network_prov_mgr: Disconnect reason : 2[0m
+[1;31mE (65630) wifi:sta is connecting, return error[0m
+[0;32mI (69630) lightstick_main: Woke up from Auto Light Sleep via GPIO9[0m
+[0;32mI (70440) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (70450) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (70450) network_prov_mgr: STA Disconnected[0m
+[1;31mE (70450) network_prov_mgr: Disconnect reason : 205[0m
+[1;31mE (70450) wifi:sta is connecting, return error[0m
+[0;32mI (73880) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (73880) NimBLE: disc_mode=2[0m
+[0;32mI (73880) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (73890) NimBLE: [0m
+
+[0;32mI (75270) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (75270) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (75280) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (76280) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (76290) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (76290) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (76290) app_wifi: Disconnected. Connecting to the AP again...[0m
+[1;31mE (76300) network_prov_mgr: STA Disconnected[0m
+[1;31mE (76300) network_prov_mgr: Disconnect reason : 4[0m
+[1;31mE (76310) wifi:sta is connecting, return error[0m
+[0;32mI (373) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (373) button: IoT Button Version: 4.2.3[0m
+[0;32mI (373) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (393) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb5b7c, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (423) wifi:config nano formatting: disabled[0m
+[0;32mI (423) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (433) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (443) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (453) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (463) wifi_init: udp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (473) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (493) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (503) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (503) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (503) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (503) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (513) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (523) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (523) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (523) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (533) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (543) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (563) heap_metrics: free:0x20cf8 lfb:0x1c000 min_free_ever:0x20cf4[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[0;32mI (563) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (573) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (583) app_insights: Failed to enabled insights command response[0m
+[0;32mI (593) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (593) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (603) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (603) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (613) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (623) esp_rmaker_local: Event 7[0m
+[0;32mI (623) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (673) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (693) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (693) wifi:enable tsf[0m
+[0;32mI (3103) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3113) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3163) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3193) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (6293) wifi:state: run -> init (0xf00)[0m
+[0;32mI (6303) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6303) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8713) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (11133) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (11133) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (12143) wifi:state: auth -> init (0x200)[0m
+[0;32mI (12153) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (12153) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14563) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;33mW (15693) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15693) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15693) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1554mV (0%) free_heap=125912 min_heap=121988[0m
+[0;32mI (15703) mpu6050: >>> SHAKE DETECTED! (mag=4.20g, delta=3.19g)[0m
+[0;32mI (15713) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (15713) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (15733) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (16983) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16983) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (17003) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (17033) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3093) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3093) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3203) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3223) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3583) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3583) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (3593) wifi:pm start, type: 1[0m
+
+[0;32mI (3593) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3603) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3613) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3613) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (8283) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (8283) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (8283) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (8283) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (8293) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (8303) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (8303) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (8313) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (8323) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (8323) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (8333) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (8343) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (8343) esp_https_server: Starting server[0m
+[0;32mI (8353) esp_https_server: Server listening on port 8080[0m
+[0;32mI (8353) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (8363) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (8373) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (8373) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (8383) esp_insights: Insights metadata changed[0m
+[0;33mW (8383) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (8403) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (8413) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (9593) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (13273) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (13273) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (13273) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (13283) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (13413) lightstick: Boot complete, Wi-Fi connected, free heap=77572[0m
+[0;32mI (13413) esp_insights: Sending data to cloud[0m
+[0;32mI (13423) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1466mV (0%) free_heap=70556 min_heap=70208[0m
+[0;32mI (13423) esp_insights: Sending data to cloud[0m
+[0;32mI (13573) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (13573) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (13573) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","event_color":"#FF0000","event_scene":0,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"92d2d229","Type":1}}[0m
+[0;32mI (13953) esp_rmaker_ota_using_topics: Subscribing to: node/epzXnX3MooxEztHdFqxmVU/otaurl[0m
+[0;32mI (14483) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (14773) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (14773) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MANUAL[0m
+[0;33mW (14773) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (14773) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (14783) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (18953) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (23423) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1308mV (0%) free_heap=81936 min_heap=63420[0m
+[0;32mI (30553) heap_metrics: free:0x14010 lfb:0x10000 min_free_ever:0xf7bc[0m
+[0;32mI (30553) wifi_metrics: rssi:-52 min_rssi_ever:-54[0m
+[0;32mI (31683) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (31683) esp_rmaker_time: The current time is: Mon Dec 14 15:46:00 2026 +0800[CST], DST: No.[0m
+[0;32mI (33423) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1330mV (0%) free_heap=81936 min_heap=63420[0m
+[0;32mI (43423) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1682mV (0%) free_heap=81936 min_heap=63420[0m
+[0;32mI (53423) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1616mV (0%) free_heap=81936 min_heap=63420[0m
+[0;32mI (59493) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (59503) lightstick: Mode changed to MUSIC[0m
+[0;32mI (59513) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (60053) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (60553) heap_metrics: free:0x13dac lfb:0x10000 min_free_ever:0xf7bc[0m
+[0;32mI (60553) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[0;32mI (60553) wifi_metrics: rssi:-57 min_rssi_ever:-57[0m
+[0;32mI (63423) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=1600mV (0%) free_heap=81324 min_heap=63420[0m
+[0;32mI (64433) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (71503) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (73423) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=2200mV (0%) free_heap=81200 min_heap=63420[0m
+[0;32mI (73423) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (73433) esp_insights: Sending data to cloud[0m
+[0;32mI (78103) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (83053) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (83063) lightstick: Mode changed to EVENT[0m
+[0;32mI (83063) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (83443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1512mV (0%) free_heap=68984 min_heap=63292[0m
+[0;32mI (90553) heap_metrics: free:0x10c00 lfb:0xf000 min_free_ever:0xf73c[0m
+[0;32mI (90553) wifi_metrics: rssi:-43 min_rssi_ever:-57[0m
+[0;32mI (93443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1520mV (0%) free_heap=68404 min_heap=63292[0m
+[0;33mW (99963) transport_base: Poll timeout or error, errno=Connection already in progress, fd=57, timeout_ms=10000[0m
+[1;31mE (99963) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (99963) mqtt_client: Error to resend data [0m
+[0;33mW (99973) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (103443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1648mV (0%) free_heap=83452 min_heap=63292[0m
+[0;33mW (109983) transport_base: Poll timeout or error, errno=Connection already in progress, fd=-1, timeout_ms=10000[0m
+[1;31mE (109983) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (109983) mqtt_client: Error sending ping[0m
+[1;31mE (109993) mqtt_client: Can't send ping, disconnected[0m
+[0;33mW (109993) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (113443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1580mV (0%) free_heap=84420 min_heap=63292[0m
+[0;32mI (120553) heap_metrics: free:0x14310 lfb:0xf000 min_free_ever:0xf73c[0m
+[0;32mI (120553) wifi_metrics: rssi:-44 min_rssi_ever:-57[0m
+[0;32mI (123443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1508mV (0%) free_heap=82704 min_heap=63292[0m
+[1;31mE (127003) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (127003) esp-tls: Failed to open new connection[0m
+[1;31mE (127003) transport_base: Failed to open a new connection[0m
+[1;31mE (127013) mqtt_client: Error transport connect[0m
+[1;31mE (127013) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (127033) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (133443) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1678mV (0%) free_heap=84716 min_heap=63292[0m
+[0;32mI (133443) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (133453) esp_insights: Sending data to cloud[0m
+[0;32mI (143453) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1514mV (0%) free_heap=80336 min_heap=63292[0m
+[1;31mE (149033) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (149033) esp-tls: Failed to open new connection[0m
+[1;31mE (149033) transport_base: Failed to open a new connection[0m
+[1;31mE (149043) mqtt_client: Error transport connect[0m
+[1;31mE (149043) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (149063) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (150553) heap_metrics: free:0x14240 lfb:0xf000 min_free_ever:0xf73c[0m
+[0;32mI (150553) wifi_metrics: rssi:-50 min_rssi_ever:-57[0m
+[0;32mI (373) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (373) button: IoT Button Version: 4.2.3[0m
+[0;32mI (373) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (393) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb5c2c, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (413) wifi:config nano formatting: disabled[0m
+[0;32mI (423) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (433) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (443) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (453) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (463) wifi_init: udp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (473) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (493) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (503) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (503) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (503) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (503) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (513) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (523) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (523) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (523) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (533) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (543) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (563) heap_metrics: free:0x20c48 lfb:0x1c000 min_free_ever:0x20c44[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[0;32mI (563) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (573) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (583) app_insights: Failed to enabled insights command response[0m
+[0;32mI (593) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (593) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (603) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (613) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (623) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (713) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (713) wifi:enable tsf[0m
+[0;32mI (3123) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3133) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4133) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4143) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4143) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6553) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8973) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8973) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8993) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9993) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (10003) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10003) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12413) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14833) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14833) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (15713) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15713) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15713) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1486mV (0%) free_heap=126156 min_heap=125772[0m
+[0;32mI (15843) wifi:state: auth -> init (0x200)[0m
+[0;32mI (15853) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15853) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18263) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (20053) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (20053) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (20053) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (20053) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (20063) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (20073) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (20083) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (20083) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (20083) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (20093) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (20103) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (20113) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (20123) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (20123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (20133) NimBLE: disc_mode=2[0m
+[0;32mI (20133) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (20143) NimBLE: [0m
+
+[0;32mI (20143) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (20153) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (20153) NimBLE: duration=forever[0m
+[0;32mI (20163) NimBLE: [0m
+
+[0;32mI (21043) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21043) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (21213) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (21213) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (21213) NimBLE: disc_mode=2[0m
+[0;32mI (21213) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (21223) NimBLE: [0m
+
+[0;32mI (22053) wifi:state: auth -> init (0x200)[0m
+[0;32mI (22063) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy[0m
+
+[0;32mI (22063) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (22063) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (22273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (22273) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (22273) NimBLE: disc_mode=2[0m
+[0;32mI (22273) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (22283) NimBLE: [0m
+
+[0;32mI (23123) mpu6050: >>> SHAKE DETECTED! (mag=2.76g, delta=1.72g)[0m
+[0;32mI (23333) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (23333) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (23333) NimBLE: disc_mode=2[0m
+[0;32mI (23333) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (23343) NimBLE: [0m
+
+[0;32mI (24393) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (24393) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (24393) NimBLE: disc_mode=2[0m
+[0;32mI (24393) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (24403) NimBLE: [0m
+
+[0;32mI (3133) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3133) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4143) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4153) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4153) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6563) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8983) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8983) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8993) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9003) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (9123) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (9123) wifi:security: WPA2-PSK, phy: bgn, rssi: -53[0m
+[0;32mI (9133) wifi:pm start, type: 1[0m
+
+[0;32mI (9133) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (9143) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (9223) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (9223) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+[0;32mI (10183) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (10183) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (10183) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (10183) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (10193) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (10203) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (10203) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (10213) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (10223) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (10223) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (10233) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (10243) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (10243) esp_https_server: Starting server[0m
+[0;32mI (10253) esp_https_server: Server listening on port 8080[0m
+[0;32mI (10263) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (10263) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (10273) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (10273) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (10283) esp_insights: Insights metadata changed[0m
+[0;33mW (10293) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (10303) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (10313) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (11293) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (13023) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (13023) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (13023) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (13053) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (13113) lightstick: Boot complete, Wi-Fi connected, free heap=73664[0m
+[0;32mI (13113) esp_insights: Sending data to cloud[0m
+[0;32mI (13113) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (13113) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (13123) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (13123) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (13133) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (13153) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (13153) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (13153) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (13153) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (13163) NimBLE: disc_mode=2[0m
+[0;32mI (13163) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (13173) NimBLE: [0m
+
+[0;32mI (13173) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (13183) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (13183) NimBLE: duration=forever[0m
+[0;32mI (13193) NimBLE: [0m
+
+[0;32mI (13203) heap_metrics: free:0x1490 lfb:0x780 min_free_ever:0x1370[0m
+[0;32mI (13203) heap: alloc_fail size:0xc00 func:heap_caps_malloc[0m
+[0;32mI (13213) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1342mV (0%) free_heap=5468 min_heap=4976[0m
+[0;32mI (13213) esp_insights: Sending data to cloud[0m
+[0;32mI (13313) heap_metrics: free:0xf68 lfb:0x600 min_free_ever:0xf68[0m
+[0;32mI (13313) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (13313) heap_metrics: free:0xf68 lfb:0x600 min_free_ever:0xf68[0m
+[0;32mI (13323) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (13353) heap_metrics: free:0x2d60 lfb:0x780 min_free_ever:0xf68[0m
+[0;32mI (13353) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (13353) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (13363) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (13363) transport_base: esp_tls_conn_write error, errno=Success[0m
+[1;31mE (13373) mqtt_client: Writing failed: errno=0[0m
+[1;31mE (13373) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (13393) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (13393) esp_mqtt_glue: MQTT Publish failed[0m
+[1;31mE (13403) esp_rmaker_core: esp_rmaker_report_node_config failed. Aborting!!![0m
+[0;32mI (13653) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (13853) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (14143) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (14143) mode_mgr: Cached Event sequence (1 colors, rev=3) while in PROXIMITY[0m
+[0;33mW (14143) insights_adp: Event update cached while in PROXIMITY mode (not applied to LED)[0m
+[0;32mI (14153) lightstick: Event cached/ignored in mode=PROXIMITY[0m
+[0;32mI (14163) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (14183) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (23223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=744mV (0%) free_heap=30856 min_heap=3944[0m
+[0;32mI (24303) heap_metrics: free:0x564 lfb:0x180 min_free_ever:0x3e8[0m
+[0;32mI (24303) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[1;31mE (24303) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (24303) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (24313) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (24323) heap_metrics: free:0x1974 lfb:0x880 min_free_ever:0x3e8[0m
+[0;32mI (24323) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (24333) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (24333) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (24343) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (24343) esp-tls: Failed to open new connection[0m
+[1;31mE (24353) transport_base: Failed to open a new connection[0m
+[1;31mE (24363) mqtt_client: Error transport connect[0m
+[1;31mE (24363) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (24383) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (30553) heap_metrics: free:0x7880 lfb:0x1b00 min_free_ever:0x3e8[0m
+[0;32mI (30553) wifi_metrics: rssi:-48 min_rssi_ever:-51[0m
+[0;32mI (33223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=2098mV (0%) free_heap=30848 min_heap=1000[0m
+[0;32mI (40863) wifi_metrics: Wi-Fi RSSI crossed threshold -52[0m
+[0;32mI (41173) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (41413) heap_metrics: free:0x550 lfb:0x100 min_free_ever:0x2c4[0m
+[0;32mI (41413) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[1;31mE (41413) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (41413) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (41423) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (41433) heap_metrics: free:0x1974 lfb:0xa00 min_free_ever:0x2c4[0m
+[0;32mI (41433) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (41443) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (41443) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (41453) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (41453) esp-tls: Failed to open new connection[0m
+[1;31mE (41463) transport_base: Failed to open a new connection[0m
+[1;31mE (41473) mqtt_client: Error transport connect[0m
+[1;31mE (41473) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (41483) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (43223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=564mV (0%) free_heap=30848 min_heap=708[0m
+[0;32mI (53223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1904mV (0%) free_heap=36144 min_heap=708[0m
+[0;32mI (60553) heap_metrics: free:0x82cc lfb:0x1b00 min_free_ever:0x2c4[0m
+[0;32mI (60553) wifi_metrics: rssi:-37 min_rssi_ever:-53[0m
+[0;33mW (60553) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (60563) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (60583) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (60593) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (63223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1746mV (0%) free_heap=33484 min_heap=708[0m
+[0;32mI (66103) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (67703) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (67703) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (67703) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[1;31mE (70573) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[1;31mE (70573) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=119[0m
+[1;31mE (70573) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8008, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[1;31mE (70593) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;33mW (70603) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (73223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=442mV (0%) free_heap=34544 min_heap=708[0m
+[0;32mI (73223) esp_insights: Sending data to cloud[0m
+[0;32mI (83223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=406mV (0%) free_heap=34524 min_heap=708[0m
+[0;32mI (86563) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (88383) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (88383) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (88383) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (90553) heap_metrics: free:0x4808 lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (90553) wifi_metrics: rssi:-46 min_rssi_ever:-53[0m
+[0;32mI (93223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=2058mV (0%) free_heap=20988 min_heap=708[0m
+[0;32mI (103223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=784mV (0%) free_heap=20988 min_heap=708[0m
+[0;32mI (113223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1306mV (0%) free_heap=20988 min_heap=708[0m
+[0;32mI (120553) heap_metrics: free:0x51fc lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (120553) wifi_metrics: rssi:-37 min_rssi_ever:-53[0m
+[0;32mI (123223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=926mV (0%) free_heap=20988 min_heap=708[0m
+[0;32mI (133223) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=2036mV (0%) free_heap=21008 min_heap=708[0m
+[0;32mI (133223) esp_insights: Sending data to cloud[0m
+[0;32mI (143233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1352mV (0%) free_heap=21020 min_heap=708[0m
+[0;32mI (150553) heap_metrics: free:0x5210 lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (150553) wifi_metrics: rssi:-46 min_rssi_ever:-53[0m
+[0;32mI (153233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1282mV (0%) free_heap=21008 min_heap=708[0m
+[0;32mI (163233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=508mV (0%) free_heap=21008 min_heap=708[0m
+[0;32mI (173233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=390mV (0%) free_heap=21028 min_heap=708[0m
+[0;32mI (180553) heap_metrics: free:0x5224 lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (180553) wifi_metrics: rssi:-44 min_rssi_ever:-53[0m
+[0;32mI (183233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=836mV (0%) free_heap=21032 min_heap=708[0m
+[0;32mI (193233) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1478mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (193233) esp_insights: Sending data to cloud[0m
+[0;32mI (203243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=496mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (210553) heap_metrics: free:0x52fc lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (210553) wifi_metrics: rssi:-37 min_rssi_ever:-53[0m
+[0;32mI (213243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=956mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (223243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1110mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (233243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=574mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (240553) heap_metrics: free:0x52fc lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (240553) wifi_metrics: rssi:-36 min_rssi_ever:-53[0m
+[0;32mI (243243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=756mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (253243) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1282mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (253243) esp_insights: Sending data to cloud[0m
+[0;32mI (263253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=2502mV (0%) free_heap=21256 min_heap=708[0m
+[0;32mI (270553) heap_metrics: free:0x5308 lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (270553) wifi_metrics: rssi:-45 min_rssi_ever:-53[0m
+[0;32mI (273253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=484mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (283253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=760mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (293253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1400mV (0%) free_heap=21224 min_heap=708[0m
+[0;32mI (300553) heap_metrics: free:0x52fc lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (300553) wifi_metrics: rssi:-47 min_rssi_ever:-53[0m
+[0;32mI (303253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=998mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (313253) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=500mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (313253) esp_insights: Sending data to cloud[0m
+[0;32mI (323263) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1786mV (0%) free_heap=20416 min_heap=708[0m
+[0;32mI (330553) heap_metrics: free:0x52fc lfb:0x1400 min_free_ever:0x2c4[0m
+[0;32mI (330553) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (330553) wifi_metrics: rssi:-58 min_rssi_ever:-58[0m
+[0;32mI (333263) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1792mV (0%) free_heap=21244 min_heap=708[0m
+[0;32mI (343263) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=5838mV (100%) free_heap=21244 min_heap=708[0m
+[0;32mI (333) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (333) mode_mgr: Mode manager ready: mode=PROXIMITY power=1 bright=25[0m
+[0;32mI (343) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (353) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (353) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (363) button: IoT Button Version: 4.2.3[0m
+[0;32mI (363) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (383) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb4b3c, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (413) wifi:config nano formatting: disabled[0m
+[0;32mI (423) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (433) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (443) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (453) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (463) wifi_init: udp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (473) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (493) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (493) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (503) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (503) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (503) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (513) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (523) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (523) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (523) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (533) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (543) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (563) heap_metrics: free:0x21d38 lfb:0x1c000 min_free_ever:0x21d34[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[0;32mI (563) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (573) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (583) app_insights: Failed to enabled insights command response[0m
+[0;32mI (593) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (593) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (603) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (603) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (613) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (623) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (683) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (683) wifi:enable tsf[0m
+[0;32mI (3093) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3093) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3103) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3143) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3273) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3273) wifi:security: WPA2-PSK, phy: bgn, rssi: -42[0m
+[0;32mI (3273) wifi:pm start, type: 1[0m
+
+[0;32mI (3273) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3283) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3323) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3423) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+[0;32mI (3833) wifi_metrics: Wi-Fi RSSI crossed threshold -54[0m
+[0;32mI (4323) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (4323) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4323) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4323) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4333) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4343) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4343) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4353) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4363) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4363) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4373) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4383) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4383) esp_https_server: Starting server[0m
+[0;32mI (4393) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4393) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (4403) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4413) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4413) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4423) esp_insights: Insights metadata changed[0m
+[0;33mW (4423) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4443) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4453) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (4963) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (5733) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (9063) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (9063) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (9063) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (9083) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (9553) lightstick: Boot complete, Wi-Fi connected, free heap=77420[0m
+[0;32mI (9553) esp_insights: Sending data to cloud[0m
+[0;32mI (9553) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (9553) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (9563) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (9563) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (9573) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (9583) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","event_color":"#FF0000","event_scene":0,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":100},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"92d2d229","Type":1}}[0m
+[0;32mI (9633) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (9633) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (9643) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9643) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (9653) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (9653) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (9663) NimBLE: disc_mode=2[0m
+[0;32mI (9663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (9673) NimBLE: [0m
+
+[0;32mI (9673) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (9673) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (9683) NimBLE: duration=forever[0m
+[0;32mI (9683) NimBLE: [0m
+
+[0;32mI (9693) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9693) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (9703) NimBLE: disc_mode=2[0m
+[0;32mI (9703) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (9713) NimBLE: [0m
+
+[0;32mI (9713) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1398mV (0%) free_heap=6364 min_heap=6284[0m
+[0;32mI (9723) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (9983) heap_metrics: free:0x18e8 lfb:0x680 min_free_ever:0x188c[0m
+[0;32mI (9983) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (9983) heap_metrics: free:0x192c lfb:0x680 min_free_ever:0x188c[0m
+[0;32mI (9983) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (10183) heap_metrics: free:0x27a0 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (10183) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (10183) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (10183) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (10193) transport_base: esp_tls_conn_write error, errno=Success[0m
+[1;31mE (10193) mqtt_client: Writing failed: errno=0[0m
+[1;31mE (10203) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;32mI (10193) heap_metrics: free:0x2134 lfb:0x680 min_free_ever:0x1480[0m
+[0;32mI (10223) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (10233) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (10233) esp_mqtt_glue: MQTT Publish failed[0m
+[1;31mE (10233) mqtt_client: Poll read error: 9, aborting connection[0m
+[0;33mW (10243) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (10243) esp_rmaker_ota_using_topics: Subscribing to: node/epzXnX3MooxEztHdFqxmVU/otaurl[0m
+[0;32mI (10263) esp_insights: Sending data to cloud[0m
+[0;32mI (10703) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (10763) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (10763) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (10763) NimBLE: disc_mode=2[0m
+[0;32mI (10763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (10773) NimBLE: [0m
+
+[0;32mI (11823) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (11823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (11823) NimBLE: disc_mode=2[0m
+[0;32mI (11823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (11833) NimBLE: [0m
+
+[0;32mI (12263) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (12263) mode_mgr: Cached Event sequence (1 colors, rev=3) while in PROXIMITY[0m
+[0;33mW (12263) insights_adp: Event update cached while in PROXIMITY mode (not applied to LED)[0m
+[0;32mI (12273) lightstick: Event cached/ignored in mode=PROXIMITY[0m
+[0;32mI (12273) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (12893) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (12893) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (12893) NimBLE: disc_mode=2[0m
+[0;32mI (12893) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (12903) NimBLE: [0m
+
+[0;32mI (13953) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (13953) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (13953) NimBLE: disc_mode=2[0m
+[0;32mI (13953) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (13963) NimBLE: [0m
+
+[0;32mI (15013) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15013) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15013) NimBLE: disc_mode=2[0m
+[0;32mI (15013) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (15023) NimBLE: [0m
+
+[0;33mW (15263) esp_rmaker_ota_using_topics: MQTT not connected. Cannot fetch OTA.[0m
+[0;33mW (15263) esp_rmaker_ota_using_topics: OTA fetch attempt failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (15263) esp_rmaker_ota_using_topics: OTA fetch failed, retry 1 in 30 seconds[0m
+[0;32mI (16073) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (16073) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (16073) NimBLE: disc_mode=2[0m
+[0;32mI (16073) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (16083) NimBLE: [0m
+
+[0;32mI (17133) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17133) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17133) NimBLE: disc_mode=2[0m
+[0;32mI (17133) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17143) NimBLE: [0m
+
+[0;32mI (18193) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (18193) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (18193) NimBLE: disc_mode=2[0m
+[0;32mI (18193) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (18203) NimBLE: [0m
+
+[0;32mI (19253) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (19253) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (19253) NimBLE: disc_mode=2[0m
+[0;32mI (19253) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (19263) NimBLE: [0m
+
+[0;32mI (20263) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=1358mV (0%) free_heap=23172 min_heap=5248[0m
+[0;32mI (20313) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (20313) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (20313) NimBLE: disc_mode=2[0m
+[0;32mI (20313) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (20323) NimBLE: [0m
+
+[0;32mI (20883) heap_metrics: free:0x4838 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (20883) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (20883) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (20883) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (20893) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (20893) esp-tls: Failed to open new connection[0m
+[1;31mE (20903) transport_base: Failed to open a new connection[0m
+[1;31mE (20913) mqtt_client: Error transport connect[0m
+[1;31mE (20913) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (20933) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (21383) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (21383) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (21383) NimBLE: disc_mode=2[0m
+[0;32mI (21383) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (21393) NimBLE: [0m
+
+[0;32mI (22443) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (22443) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (22443) NimBLE: disc_mode=2[0m
+[0;32mI (22443) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (22453) NimBLE: [0m
+
+[0;32mI (23503) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (23503) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (23503) NimBLE: disc_mode=2[0m
+[0;32mI (23503) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (23513) NimBLE: [0m
+
+[0;32mI (24563) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (24563) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (24563) NimBLE: disc_mode=2[0m
+[0;32mI (24563) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (24573) NimBLE: [0m
+
+[0;32mI (25623) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (25623) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (25623) NimBLE: disc_mode=2[0m
+[0;32mI (25623) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (25633) NimBLE: [0m
+
+[0;32mI (26713) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (26713) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (26713) NimBLE: disc_mode=2[0m
+[0;32mI (26713) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (26723) NimBLE: [0m
+
+[0;32mI (27533) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (27533) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (27533) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (27553) lightstick: Mode changed to MANUAL[0m
+[0;32mI (27553) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (28183) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (28183) heap_metrics: free:0x5280 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (28183) heap: alloc_fail size:0xe4d func:heap_caps_malloc[0m
+[1;31mE (28183) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (28193) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (28193) protocomm_httpd: Data handler failed[0m
+[0;33mW (28203) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (28513) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (28523) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (28523) protocomm_httpd: Data handler failed[0m
+[0;33mW (28523) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (28623) protocomm_httpd: Closing session with ID: 3749765519[0m
+[0;32mI (29753) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (29763) heap_metrics: free:0x50d8 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (29763) heap: alloc_fail size:0xe4d func:heap_caps_malloc[0m
+[1;31mE (29763) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (29773) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (29773) protocomm_httpd: Data handler failed[0m
+[0;33mW (29783) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (30113) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (30113) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (30113) protocomm_httpd: Data handler failed[0m
+[0;33mW (30123) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (30263) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=1450mV (0%) free_heap=24420 min_heap=5248[0m
+[0;32mI (30563) heap_metrics: free:0x5dc4 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (30563) wifi_metrics: rssi:-49 min_rssi_ever:-55[0m
+[0;33mW (30633) protocomm_httpd: Closing session with ID: 2373344615[0m
+[0;32mI (32003) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (32003) heap_metrics: free:0x4f30 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (32013) heap: alloc_fail size:0xe4d func:heap_caps_malloc[0m
+[1;31mE (32013) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (32013) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (32023) protocomm_httpd: Data handler failed[0m
+[0;33mW (32023) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (32483) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (32493) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (32493) protocomm_httpd: Data handler failed[0m
+[0;33mW (32493) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32973) protocomm_httpd: Closing session with ID: 924574414[0m
+[0;32mI (34623) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (34623) heap_metrics: free:0x4d84 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (34633) heap: alloc_fail size:0xe4d func:heap_caps_malloc[0m
+[1;31mE (34633) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (34633) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (34643) protocomm_httpd: Data handler failed[0m
+[0;33mW (34643) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (39633) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (39643) lightstick: Mode changed to MUSIC[0m
+[0;32mI (39643) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (39653) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/epzXnX3MooxEztHdFqxmVU/params/local: MQTT connect in progress[0m
+[0;32mI (40263) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=1656mV (0%) free_heap=20712 min_heap=5248[0m
+[0;33mW (42263) protocomm_httpd: Closing session with ID: 2801809146[0m
+[0;32mI (42293) heap_metrics: free:0x37bc lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (42293) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (42293) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (42293) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (42303) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (42303) esp-tls: Failed to open new connection[0m
+[1;31mE (42313) transport_base: Failed to open a new connection[0m
+[1;31mE (42323) mqtt_client: Error transport connect[0m
+[1;31mE (42323) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (42333) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (43573) wifi_metrics: Wi-Fi RSSI crossed threshold -56[0m
+[0;32mI (43683) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (43683) heap_metrics: free:0x67c0 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (43683) heap: alloc_fail size:0xe4c func:heap_caps_malloc[0m
+[1;31mE (43683) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (43693) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (43693) protocomm_httpd: Data handler failed[0m
+[0;33mW (43703) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (44083) wifi_metrics: Wi-Fi RSSI crossed threshold -57[0m
+[1;31mE (44393) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (44393) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (44393) protocomm_httpd: Data handler failed[0m
+[0;33mW (44403) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (44493) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (44693) wifi_metrics: Wi-Fi RSSI crossed threshold -59[0m
+[0;33mW (44703) protocomm_httpd: Closing session with ID: 1541749425[0m
+[0;33mW (45273) esp_rmaker_ota_using_topics: MQTT not connected. Cannot fetch OTA.[0m
+[0;33mW (45273) esp_rmaker_ota_using_topics: OTA fetch attempt failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (45273) esp_rmaker_ota_using_topics: OTA fetch failed, retry 2 in 60 seconds[0m
+[0;32mI (45513) wifi_metrics: Wi-Fi RSSI crossed threshold -60[0m
+[0;32mI (46123) wifi_metrics: Wi-Fi RSSI crossed threshold -61[0m
+[0;32mI (46273) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (46273) heap_metrics: free:0x5e80 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (46273) heap: alloc_fail size:0xe4c func:heap_caps_malloc[0m
+[1;31mE (46273) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (46283) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (46293) protocomm_httpd: Data handler failed[0m
+[0;33mW (46293) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (46543) wifi_metrics: Wi-Fi RSSI crossed threshold -62[0m
+[0;32mI (46943) wifi_metrics: Wi-Fi RSSI crossed threshold -64[0m
+[1;31mE (47003) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (47003) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (47003) protocomm_httpd: Data handler failed[0m
+[0;33mW (47013) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (49453) protocomm_httpd: Closing session with ID: 3209469280[0m
+[0;32mI (50263) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=4874mV (0%) free_heap=25968 min_heap=5248[0m
+[0;32mI (52443) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (52443) heap_metrics: free:0x52ec lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (52443) heap: alloc_fail size:0xe4c func:heap_caps_malloc[0m
+[1;31mE (52443) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (52453) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (52463) protocomm_httpd: Data handler failed[0m
+[0;33mW (52463) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (52643) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (52643) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (52643) protocomm_httpd: Data handler failed[0m
+[0;33mW (52643) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (52693) heap_metrics: free:0x4e78 lfb:0xd00 min_free_ever:0x1480[0m
+[0;32mI (52693) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (52693) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (52703) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (52703) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (52713) esp-tls: Failed to open new connection[0m
+[1;31mE (52713) transport_base: Failed to open a new connection[0m
+[1;31mE (52723) mqtt_client: Error transport connect[0m
+[1;31mE (52723) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (52743) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (523) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (523) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (533) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (553) heap_metrics: free:0x21cb4 lfb:0x1c000 min_free_ever:0x21cb0[0m
+[0;32mI (553) esp_insights: =========================================[0m
+[0;32mI (553) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[1;31mE (563) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (573) app_insights: Failed to enabled insights command response[0m
+[0;32mI (583) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (583) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (593) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (603) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (603) esp_rmaker_local: Event 7[0m
+[0;32mI (613) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (713) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (713) wifi:enable tsf[0m
+[0;32mI (3123) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3133) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3223) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3253) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3413) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3413) wifi:security: WPA2-PSK, phy: bgn, rssi: -46[0m
+[0;32mI (3423) wifi:pm start, type: 1[0m
+
+[0;32mI (3423) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3423) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3483) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4563) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (4563) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4563) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4563) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4573) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4583) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4583) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4593) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4603) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4603) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4613) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4633) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4633) esp_https_server: Starting server[0m
+[0;32mI (4633) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4643) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (4643) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4653) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4663) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4663) esp_insights: Insights metadata changed[0m
+[0;33mW (4673) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4683) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4693) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (11663) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (11663) esp-tls: Failed to open new connection[0m
+[1;31mE (11663) transport_base: Failed to open a new connection[0m
+[1;31mE (11673) mqtt_client: Error transport connect[0m
+[1;31mE (11673) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (11693) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (24633) lightstick: Boot complete, Wi-Fi connected, free heap=105784[0m
+[0;32mI (24633) esp_insights: Sending data to cloud[0m
+[0;32mI (24643) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=1734mV (0%) free_heap=97552 min_heap=97444[0m
+[0;32mI (24993) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+[0;32mI (25543) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (25823) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (25823) mode_mgr: Cached Event sequence (1 colors, rev=3) while in MUSIC[0m
+[0;33mW (25823) insights_adp: Event update cached while in MUSIC mode (not applied to LED)[0m
+[0;32mI (25833) lightstick: Event cached/ignored in mode=MUSIC[0m
+[0;32mI (25843) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FFA100","active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (25853) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (27783) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (29723) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (29723) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (29723) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (29743) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (30113) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (30133) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (30133) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FFA100","event_color":"#FF0000","event_scene":0,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"92d2d229","Type":1}}[0m
+[0;32mI (30173) esp_rmaker_ota_using_topics: Subscribing to: node/epzXnX3MooxEztHdFqxmVU/otaurl[0m
+[0;32mI (30583) heap_metrics: free:0x136a8 lfb:0x10000 min_free_ever:0xea24[0m
+[0;32mI (30593) wifi_metrics: rssi:-44 min_rssi_ever:-51[0m
+[0;32mI (34643) lightstick_main: Status: mode=MUSIC color=#FFA100 batt=84mV (0%) free_heap=81896 min_heap=59940[0m
+[0;32mI (34643) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (35173) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (40723) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (40733) lightstick: Mode changed to EVENT[0m
+[0;32mI (40733) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (44653) lightstick_main: Status: mode=EVENT color=#FF0000 batt=992mV (0%) free_heap=81504 min_heap=59940[0m
+[0;32mI (54653) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1786mV (0%) free_heap=81504 min_heap=59940[0m
+[0;32mI (60553) heap_metrics: free:0x13e60 lfb:0x10000 min_free_ever:0xea24[0m
+[0;32mI (60553) wifi_metrics: rssi:-44 min_rssi_ever:-51[0m
+[0;33mW (62793) protocomm_httpd: Closing session with ID: 2152445255[0m
+[0;32mI (63393) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (64653) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1300mV (0%) free_heap=72640 min_heap=59940[0m
+[0;33mW (65353) protocomm_httpd: Closing session with ID: 4238327223[0m
+[0;33mW (65943) protocomm_httpd: Closing session with ID: 3396598580[0m
+[0;33mW (66393) protocomm_httpd: Closing session with ID: 940679466[0m
+[1;31mE (66393) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (66393) security1: Session setup error 259[0m
+[1;31mE (66393) protocomm_httpd: Data handler failed[0m
+[0;33mW (66403) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (66403) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (66413) protocomm_httpd: Closing session with ID: 1753434384[0m
+[1;31mE (66413) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (66423) security1: Session setup error 259[0m
+[1;31mE (66423) protocomm_httpd: Data handler failed[0m
+[0;33mW (66433) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (66433) protocomm_httpd: Resetting socket session id as socket 61was closed[0m
+[0;33mW (67103) protocomm_httpd: Closing session with ID: 3233151073[0m
+[1;31mE (67103) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (67103) security1: Session setup error 259[0m
+[1;31mE (67103) protocomm_httpd: Data handler failed[0m
+[0;33mW (67113) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (67113) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (67563) protocomm_httpd: Closing session with ID: 4278485916[0m
+[1;31mE (67563) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (67563) security1: Session setup error 259[0m
+[1;31mE (67563) protocomm_httpd: Data handler failed[0m
+[0;33mW (67573) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (67573) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (67583) protocomm_httpd: Closing session with ID: 3768861209[0m
+[1;31mE (67583) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (67593) security1: Session setup error 259[0m
+[1;31mE (67593) protocomm_httpd: Data handler failed[0m
+[0;33mW (67603) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (67603) protocomm_httpd: Resetting socket session id as socket 62was closed[0m
+[0;33mW (68773) protocomm_httpd: Closing session with ID: 10564864[0m
+[0;33mW (69213) protocomm_httpd: Closing session with ID: 3834621665[0m
+[1;31mE (69213) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (69213) security1: Session setup error 259[0m
+[1;31mE (69213) protocomm_httpd: Data handler failed[0m
+[0;33mW (69223) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (69223) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (71093) protocomm_httpd: Closing session with ID: 2176351482[0m
+[1;31mE (71093) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (71093) security1: Session setup error 259[0m
+[1;31mE (71103) protocomm_httpd: Data handler failed[0m
+[0;33mW (71103) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (71113) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (71403) protocomm_httpd: Closing session with ID: 1702585769[0m
+[1;31mE (71403) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (71403) security1: Session setup error 259[0m
+[1;31mE (71413) protocomm_httpd: Data handler failed[0m
+[0;33mW (71413) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (71423) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (74653) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1174mV (0%) free_heap=69052 min_heap=59012[0m
+[0;33mW (79183) transport_base: Poll timeout or error, errno=Connection already in progress, fd=58, timeout_ms=10000[0m
+[1;31mE (79183) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (79183) mqtt_client: Error to resend data [0m
+[0;33mW (79193) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (84653) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1776mV (0%) free_heap=83688 min_heap=59012[0m
+[0;32mI (84653) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (84663) esp_insights: Sending data to cloud[0m
+[0;33mW (88513) protocomm_httpd: Closing session with ID: 2821490795[0m
+[0;32mI (89213) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (90553) heap_metrics: free:0x1264c lfb:0xd800 min_free_ever:0xe684[0m
+[0;32mI (90553) wifi_metrics: rssi:-36 min_rssi_ever:-51[0m
+[0;33mW (94363) protocomm_httpd: Closing session with ID: 3322052104[0m
+[0;32mI (94803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1406mV (0%) free_heap=73172 min_heap=59012[0m
+[0;32mI (96193) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[1;31mE (100633) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (100633) esp-tls: Failed to open new connection[0m
+[1;31mE (100633) transport_base: Failed to open a new connection[0m
+[1;31mE (100643) mqtt_client: Error transport connect[0m
+[1;31mE (100643) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (100663) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;33mW (101403) protocomm_httpd: Closing session with ID: 2423977378[0m
+[0;32mI (103323) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (104803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1272mV (0%) free_heap=66824 min_heap=59012[0m
+[0;33mW (113053) protocomm_httpd: Closing session with ID: 2890723246[0m
+[0;32mI (113973) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (114803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1138mV (0%) free_heap=61936 min_heap=54172[0m
+[0;32mI (120553) heap_metrics: free:0xf04c lfb:0xb800 min_free_ever:0xd39c[0m
+[0;32mI (120553) wifi_metrics: rssi:-46 min_rssi_ever:-51[0m
+[0;33mW (121483) protocomm_httpd: Closing session with ID: 3449115903[0m
+[1;31mE (122663) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (122663) esp-tls: Failed to open new connection[0m
+[1;31mE (122663) transport_base: Failed to open a new connection[0m
+[1;31mE (122673) mqtt_client: Error transport connect[0m
+[1;31mE (122673) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (122693) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (124803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1484mV (0%) free_heap=60340 min_heap=54172[0m
+[0;33mW (126483) protocomm_httpd: Resetting socket session id as socket 58was closed[0m
+[0;32mI (134803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1128mV (0%) free_heap=63876 min_heap=54172[0m
+[1;31mE (144693) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (144693) esp-tls: Failed to open new connection[0m
+[1;31mE (144693) transport_base: Failed to open a new connection[0m
+[1;31mE (144703) mqtt_client: Error transport connect[0m
+[1;31mE (144703) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (144723) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (144803) lightstick_main: Status: mode=EVENT color=#FF0000 batt=984mV (0%) free_heap=63888 min_heap=54172[0m
+[0;32mI (144803) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (144813) esp_insights: Sending data to cloud[0m
+[1;31mE (146053) mqtt_client: No PING_RESP, disconnected[0m
+[0;33mW (146053) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (150553) heap_metrics: free:0xf55c lfb:0xb800 min_free_ever:0xd39c[0m
+[0;32mI (150553) wifi_metrics: rssi:-49 min_rssi_ever:-51[0m
+[0;32mI (154813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1344mV (0%) free_heap=62728 min_heap=54172[0m
+[0;32mI (164813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1004mV (0%) free_heap=60564 min_heap=54172[0m
+[1;31mE (166723) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (166723) esp-tls: Failed to open new connection[0m
+[1;31mE (166723) transport_base: Failed to open a new connection[0m
+[1;31mE (166733) mqtt_client: Error transport connect[0m
+[1;31mE (166733) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (166753) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (167723) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (167723) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (167723) mqtt_client: Error transport connect[0m
+[0;33mW (167723) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (174813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=938mV (0%) free_heap=62820 min_heap=54172[0m
+[0;32mI (180553) heap_metrics: free:0xf798 lfb:0xb800 min_free_ever:0xd39c[0m
+[0;32mI (180553) wifi_metrics: rssi:-48 min_rssi_ever:-51[0m
+[0;33mW (184663) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (184733) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (184733) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (184733) mqtt_client: Error transport connect[0m
+[0;33mW (184733) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (184813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=950mV (0%) free_heap=62148 min_heap=54172[0m
+[1;31mE (188733) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (188733) esp-tls: Failed to open new connection[0m
+[1;31mE (188733) transport_base: Failed to open a new connection[0m
+[1;31mE (188743) mqtt_client: Error transport connect[0m
+[1;31mE (188743) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (188763) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (194813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=1612mV (0%) free_heap=70568 min_heap=54172[0m
+[1;31mE (201743) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (201743) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (201743) mqtt_client: Error transport connect[0m
+[0;33mW (201743) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (204813) lightstick_main: Status: mode=EVENT color=#FF0000 batt=978mV (0%) free_heap=68148 min_heap=54172[0m
+[0;32mI (204813) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (204813) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/epzXnX3MooxEztHdFqxmVU/params/local: MQTT connect in progress[0m
+[0;32mI (204833) esp_insights: Sending data to cloud[0m
+[0;33mW (204833) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m

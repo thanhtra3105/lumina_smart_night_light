@@ -17,6 +17,7 @@
 #include "app_storage.h"
 #include "app_wifi.h"
 #include "audio_i2s.h"
+#include "battery_adc.h"
 #include "ble_proximity.h"
 #include "event_broadcast.h"
 #include "insights_adapter.h"
@@ -134,6 +135,7 @@ void app_main(void)
     ESP_ERROR_CHECK(app_pm_init());
     ESP_ERROR_CHECK(led_strip_driver_init());
     ESP_ERROR_CHECK(mode_manager_init());
+    battery_adc_init();
     audio_i2s_init();
     mpu6050_shake_init();
     init_buttons();
@@ -164,6 +166,7 @@ void app_main(void)
     validate_ota_image();
 
     uint32_t loop_cnt = 0;
+    int last_reported_batt = -1;
     while (1) {
         if (s_wifi_got_ip && !s_insights_wifi_notified) {
             insights_adapter_on_wifi_ready();
@@ -173,11 +176,21 @@ void app_main(void)
         char active_hex[8];
         mode_manager_get_active_color_hex(active_hex, sizeof(active_hex));
         const char *mode_str = mode_manager_mode_to_str(mode_manager_get_mode());
+        int batt_mv = battery_adc_get_mv();
+        uint8_t batt_pct = battery_adc_get_pct();
 
-        ESP_LOGI(TAG, "Status: mode=%s color=%s free_heap=%lu min_heap=%lu",
-                 mode_str, active_hex,
+        ESP_LOGI(TAG, "Status: mode=%s color=%s batt=%dmV (%u%%) free_heap=%lu min_heap=%lu",
+                 mode_str, active_hex, batt_mv, batt_pct,
                  (unsigned long)esp_get_free_heap_size(),
                  (unsigned long)esp_get_minimum_free_heap_size());
+
+        int diff_batt = (int)batt_pct - last_reported_batt;
+        if (diff_batt < 0) diff_batt = -diff_batt;
+        if (s_rmaker_mqtt_connected &&
+            (last_reported_batt < 0 || diff_batt >= 2 || (loop_cnt % 6 == 0))) {
+            rainmaker_adapter_update_battery(batt_pct);
+            last_reported_batt = (int)batt_pct;
+        }
 
         /* Report to ESP Insights every 60s to avoid exhausting RainMaker MQTT budget */
         if (s_rmaker_mqtt_connected && (loop_cnt % 6 == 0)) {

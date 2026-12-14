@@ -242,7 +242,7 @@ void mode_manager_on_shake(void)
 {
     bool need_sync = false;
     xSemaphoreTake(s_mutex, portMAX_DELAY);
-    if (s_cfg.power &&
+    if (s_cfg.power && s_cfg.shake_enabled &&
         (s_cfg.control_mode == LS_MODE_MANUAL ||
          (s_cfg.control_mode == LS_MODE_PROXIMITY && s_prox_paired && ble_proximity_is_leader()))) {
         cycle_preset_color_locked();
@@ -389,6 +389,23 @@ ls_manual_effect_t mode_manager_get_manual_effect(void)
     eff = s_cfg.manual_effect;
     xSemaphoreGive(s_mutex);
     return eff;
+}
+
+void mode_manager_set_shake_enabled(bool enabled)
+{
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    s_cfg.shake_enabled = enabled;
+    settings_store_save(&s_cfg);
+    xSemaphoreGive(s_mutex);
+}
+
+bool mode_manager_get_shake_enabled(void)
+{
+    bool en;
+    xSemaphoreTake(s_mutex, portMAX_DELAY);
+    en = s_cfg.shake_enabled;
+    xSemaphoreGive(s_mutex);
+    return en;
 }
 
 void mode_manager_set_event_color_hex(const char *hex)

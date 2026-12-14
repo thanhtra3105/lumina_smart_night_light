@@ -29,6 +29,8 @@ void settings_store_get_defaults(ls_settings_t *out)
 
     out->proximity_enabled = true;
     out->proximity_threshold = CONFIG_LIGHTSTICK_PROXIMITY_DEFAULT_RSSI;
+
+    out->shake_enabled = true;
 }
 
 esp_err_t settings_store_init(void)

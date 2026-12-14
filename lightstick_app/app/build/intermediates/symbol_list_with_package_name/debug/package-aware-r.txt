@@ -2651,6 +2651,7 @@ id swatchesProximity
 id swipe_container
 id switchPower
 id switchProximity
+id switchShake
 id switchWidget
 id switch_name
 id tabMode
@@ -2811,6 +2812,7 @@ id tv_trigger_name
 id tv_use_email_id
 id tv_verification_code_msg
 id tv_wifi_name
+id txtBatteryLevel
 id txtBrightness
 id txtBroadcastStatus
 id txtColorCount

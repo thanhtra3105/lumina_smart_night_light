@@ -10,12 +10,13 @@ set(srcs
     "insights_adapter.c"
     "event_broadcast.c"
     "mpu6050_shake.c"
+    "battery_adc.c"
 )
 
 set(include_dirs "include")
 
 idf_component_register(
-    SRCS "mpu6050_shake.c" "event_broadcast.c" "${srcs}"
+    SRCS "battery_adc.c" "mpu6050_shake.c" "event_broadcast.c" "${srcs}"
     INCLUDE_DIRS "${include_dirs}"
 )
 

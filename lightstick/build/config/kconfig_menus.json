@@ -5995,6 +5995,32 @@
                 ],
                 "title": "Default BLE Proximity RSSI Threshold (dBm)",
                 "type": "int"
+            },
+            {
+                "children": [],
+                "depends_on": null,
+                "help": "GPIO connected to battery voltage divider midpoint (GPIO2 = ADC1_CH2 or GPIO3 = ADC1_CH3).",
+                "id": "LIGHTSTICK_BATT_ADC_GPIO",
+                "name": "LIGHTSTICK_BATT_ADC_GPIO",
+                "range": [
+                    0,
+                    4
+                ],
+                "title": "Battery Voltage Divider ADC1 GPIO",
+                "type": "int"
+            },
+            {
+                "children": [],
+                "depends_on": null,
+                "help": "Ratio (R1+R2)/R2 multiplied by 100. For 100k+100k equal resistors, use 200.",
+                "id": "LIGHTSTICK_BATT_DIVIDER_X100",
+                "name": "LIGHTSTICK_BATT_DIVIDER_X100",
+                "range": [
+                    100,
+                    500
+                ],
+                "title": "Battery Divider Ratio x100 (e.g. 200 = 2.00x for R1=R2)",
+                "type": "int"
             }
         ],
         "depends_on": null,

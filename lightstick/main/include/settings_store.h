@@ -30,6 +30,9 @@ typedef struct {
     /* Proximity settings */
     bool proximity_enabled;
     int8_t proximity_threshold;
+
+    /* Motion / Shake settings */
+    bool shake_enabled;
 } ls_settings_t;
 
 esp_err_t settings_store_init(void);

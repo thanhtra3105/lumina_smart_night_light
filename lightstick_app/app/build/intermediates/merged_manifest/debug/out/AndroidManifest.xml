@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.espressif.rainmaker"
     android:versionCode="50"
-    android:versionName="2.5.0 - 8a1dbea" >
+    android:versionName="2.5.0 - 00079a44" >
 
     <uses-sdk
         android:minSdkVersion="23"

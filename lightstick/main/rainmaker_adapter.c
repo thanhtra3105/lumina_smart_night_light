@@ -14,6 +14,7 @@
 #include "esp_rmaker_standard_types.h"
 
 #include "app_priv.h"
+#include "battery_adc.h"
 #include "insights_adapter.h"
 #include "mode_manager.h"
 
@@ -28,6 +29,8 @@ static const char *TAG = "rmaker_adp";
 #define PARAM_PROX_ENABLED     "proximity_enabled"
 #define PARAM_PROX_THRESHOLD   "proximity_threshold"
 #define PARAM_ACTIVE_COLOR     "active_color"
+#define PARAM_BATTERY_LEVEL    "battery_level"
+#define PARAM_SHAKE_ENABLED    "shake_enabled"
 
 static esp_rmaker_device_t *s_device = NULL;
 static bool s_in_write_cb = false;
@@ -81,6 +84,8 @@ static esp_err_t write_cb(const esp_rmaker_device_t *device,
         mode_manager_set_proximity_enabled(val.val.b);
     } else if (strcmp(pname, PARAM_PROX_THRESHOLD) == 0) {
         mode_manager_set_proximity_threshold((int8_t)val.val.i);
+    } else if (strcmp(pname, PARAM_SHAKE_ENABLED) == 0) {
+        mode_manager_set_shake_enabled(val.val.b);
     } else {
         s_in_write_cb = false;
         return ESP_OK;
@@ -162,6 +167,11 @@ esp_err_t rainmaker_adapter_init_and_start(void)
     esp_rmaker_param_add_ui_type(p_prox_en, ESP_RMAKER_UI_TOGGLE);
     esp_rmaker_device_add_param(s_device, p_prox_en);
 
+    esp_rmaker_param_t *p_shake_en = esp_rmaker_param_create(
+        PARAM_SHAKE_ENABLED, NULL, esp_rmaker_bool(cfg.shake_enabled), PROP_FLAG_READ | PROP_FLAG_WRITE);
+    esp_rmaker_param_add_ui_type(p_shake_en, ESP_RMAKER_UI_TOGGLE);
+    esp_rmaker_device_add_param(s_device, p_shake_en);
+
     esp_rmaker_param_t *p_thresh = esp_rmaker_param_create(
         PARAM_PROX_THRESHOLD, NULL, esp_rmaker_int(cfg.proximity_threshold), PROP_FLAG_READ | PROP_FLAG_WRITE);
     esp_rmaker_param_add_bounds(p_thresh, esp_rmaker_int(-95), esp_rmaker_int(-30), esp_rmaker_int(1));
@@ -172,6 +182,12 @@ esp_err_t rainmaker_adapter_init_and_start(void)
         PARAM_ACTIVE_COLOR, NULL, esp_rmaker_str(active_hex), PROP_FLAG_READ);
     esp_rmaker_param_add_ui_type(p_active, ESP_RMAKER_UI_TEXT);
     esp_rmaker_device_add_param(s_device, p_active);
+
+    esp_rmaker_param_t *p_batt = esp_rmaker_param_create(
+        PARAM_BATTERY_LEVEL, NULL, esp_rmaker_int(battery_adc_get_pct()), PROP_FLAG_READ);
+    esp_rmaker_param_add_bounds(p_batt, esp_rmaker_int(0), esp_rmaker_int(100), esp_rmaker_int(1));
+    esp_rmaker_param_add_ui_type(p_batt, ESP_RMAKER_UI_TEXT);
+    esp_rmaker_device_add_param(s_device, p_batt);
 
     esp_rmaker_node_add_device(node, s_device);
 
@@ -218,5 +234,20 @@ void rainmaker_adapter_sync_status(void)
     esp_rmaker_param_t *p_active = esp_rmaker_device_get_param_by_name(s_device, PARAM_ACTIVE_COLOR);
     if (p_active) esp_rmaker_param_update(p_active, esp_rmaker_str(active_hex));
 
+    esp_rmaker_param_t *p_batt = esp_rmaker_device_get_param_by_name(s_device, PARAM_BATTERY_LEVEL);
+    if (p_batt) esp_rmaker_param_update(p_batt, esp_rmaker_int(battery_adc_get_pct()));
+
+    esp_rmaker_param_t *p_shake = esp_rmaker_device_get_param_by_name(s_device, PARAM_SHAKE_ENABLED);
+    if (p_shake) esp_rmaker_param_update(p_shake, esp_rmaker_bool(cfg.shake_enabled));
+
     esp_rmaker_report_updated_params();
+}
+
+void rainmaker_adapter_update_battery(uint8_t pct)
+{
+    if (!s_device) return;
+    esp_rmaker_param_t *p_batt = esp_rmaker_device_get_param_by_name(s_device, PARAM_BATTERY_LEVEL);
+    if (p_batt) {
+        esp_rmaker_param_update_and_report(p_batt, esp_rmaker_int(pct));
+    }
 }

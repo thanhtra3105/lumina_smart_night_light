@@ -47,10 +47,10 @@ public class LightstickControlActivity extends AppCompatActivity {
     private Handler handler;
     private boolean isUpdatingUi = false;
 
-    private TextView txtDeviceTitle, txtDeviceStatus, txtBrightness, txtHue, txtSaturation, txtRssi, txtProximitySaturation;
+    private TextView txtDeviceTitle, txtDeviceStatus, txtBatteryLevel, txtBrightness, txtHue, txtSaturation, txtRssi, txtProximitySaturation;
     private TextView modeEvent, modeProximity, modeManual, modeMusic;
     private LightstickPreviewView stickPreview;
-    private SwitchCompat switchPower, switchProximity;
+    private SwitchCompat switchPower, switchProximity, switchShake;
     private SeekBar seekBrightness, seekSaturation, seekRssi, seekProximitySaturation;
     private LinearLayout panelManual, panelProximity, panelEvent, panelMusic, swatchesManual, swatchesProximity;
     private RadioGroup groupEffect;
@@ -110,6 +110,7 @@ public class LightstickControlActivity extends AppCompatActivity {
     private void bindViews() {
         txtDeviceTitle = findViewById(R.id.txtDeviceTitle);
         txtDeviceStatus = findViewById(R.id.txtDeviceStatus);
+        txtBatteryLevel = findViewById(R.id.txtBatteryLevel);
         txtBrightness = findViewById(R.id.txtBrightness);
         txtHue = findViewById(R.id.txtHue);
         txtSaturation = findViewById(R.id.txtSaturation);
@@ -124,6 +125,7 @@ public class LightstickControlActivity extends AppCompatActivity {
         stickPreview = findViewById(R.id.stickPreview);
         switchPower = findViewById(R.id.switchPower);
         switchProximity = findViewById(R.id.switchProximity);
+        switchShake = findViewById(R.id.switchShake);
         seekBrightness = findViewById(R.id.seekBrightness);
         seekSaturation = findViewById(R.id.seekSaturation);
         seekRssi = findViewById(R.id.seekRssi);
@@ -231,6 +233,10 @@ public class LightstickControlActivity extends AppCompatActivity {
 
         switchProximity.setOnCheckedChangeListener((b, checked) -> {
             if (!isUpdatingUi) sendSingleParam("proximity_enabled", checked);
+        });
+
+        switchShake.setOnCheckedChangeListener((b, checked) -> {
+            if (!isUpdatingUi) sendSingleParam("shake_enabled", checked);
         });
 
         seekRssi.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
@@ -347,6 +353,8 @@ public class LightstickControlActivity extends AppCompatActivity {
                 currentEffect = p.getLabelValue();
             } else if ("proximity_enabled".equals(name)) {
                 switchProximity.setChecked(p.getSwitchStatus());
+            } else if ("shake_enabled".equals(name)) {
+                switchShake.setChecked(p.getSwitchStatus());
             } else if ("proximity_threshold".equals(name)) {
                 int dbm = (int) p.getValue();
                 seekRssi.setProgress(Math.max(0, Math.min(65, dbm + 95)));
@@ -355,6 +363,22 @@ public class LightstickControlActivity extends AppCompatActivity {
                 try {
                     currentColor = Color.parseColor(p.getLabelValue());
                 } catch (IllegalArgumentException ignored) {}
+            } else if ("battery_level".equals(name)) {
+                int battPct = (int) p.getValue();
+                if (p.getLabelValue() != null && !p.getLabelValue().isEmpty()) {
+                    try {
+                        battPct = Integer.parseInt(p.getLabelValue().trim());
+                    } catch (NumberFormatException ignored) {}
+                }
+                battPct = Math.max(0, Math.min(100, battPct));
+                txtBatteryLevel.setText("🔋 " + battPct + "%");
+                if (battPct < 15) {
+                    txtBatteryLevel.setTextColor(Color.parseColor("#DC2626"));
+                } else if (battPct < 30) {
+                    txtBatteryLevel.setTextColor(Color.parseColor("#D97706"));
+                } else {
+                    txtBatteryLevel.setTextColor(Color.parseColor("#16A34A"));
+                }
             }
         }
 

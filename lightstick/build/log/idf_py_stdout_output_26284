@@ -1,0 +1,1370 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com11'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e0
+waiting for download
+[0;32mI (243) heap_init: At 3FCC0000 len 0001C710 (113 KiB): RetentionI (331) settings_store: Loaded settings: mode=1 power=1 bright=25[0m
+[0;32mI (331) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (341) mode_mgr: Mode manager ready: mode=PROXIMITY power=1 bright=25[0m
+[0;32mI (341) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (351) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (381) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (381) button: IoT Button Version: 4.2.3[0m
+[0;32mI (381) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (381) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (391) pp: pp rom version: 9387209[0m
+[0;32mI (401) net80211: net80211 rom version: 9387209[0m
+[0;32mI (411) wifi:wifi driver task: 3fcb5af8, prio:23, stack:6656, core=0[0m
+[0;32mI (421) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (421) wifi:wifi certification version: v7.0[0m
+[0;32mI (421) wifi:config NVS flash: enabled[0m
+[0;32mI (421) wifi:config nano formatting: disabled[0m
+[0;32mI (421) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (431) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (431) wifi:Init management short buffer num: 32[0m
+[0;32mI (441) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (441) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (441) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (451) wifi:Init static rx buffer num: 3[0m
+[0;32mI (451) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (461) wifi_init: accept mbox: 6[0m
+[0;32mI (461) wifi_init: tcpip mbox: 32[0m
+[0;32mI (461) wifi_init: udp mbox: 6[0m
+[0;32mI (461) wifi_init: tcp mbox: 6[0m
+[0;32mI (471) wifi_init: tcp tx win: 5760[0m
+[0;32mI (471) wifi_init: tcp rx win: 5760[0m
+[0;32mI (471) wifi_init: tcp mss: 1440[0m
+[0;32mI (481) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (481) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (491) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (501) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|ACEBE66D9E74[0m
+[0;32mI (501) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (501) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (501) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (511) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (521) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (521) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (521) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (531) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (541) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (541) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (561) heap_metrics: free:0x20d24 lfb:0x1c000 min_free_ever:0x20d20[0m
+[0;32mI (561) esp_insights: =========================================[0m
+[0;32mI (561) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (571) esp_insights: =========================================[0m
+[1;31mE (581) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (581) app_insights: Failed to enabled insights command response[0m
+[0;32mI (591) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (591) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (601) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (601) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (611) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (621) esp_rmaker_local: Event 7[0m
+[0;32mI (621) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (661) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (701) wifi:mode : sta (ac:eb:e6:6d:9e:74)[0m
+[0;32mI (701) wifi:enable tsf[0m
+[0;32mI (3121) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3121) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3131) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3151) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3251) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3251) wifi:security: WPA2-PSK, phy: bgn, rssi: -41[0m
+[0;32mI (3251) wifi:pm start, type: 1[0m
+
+[0;32mI (3261) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3261) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3341) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4291) app_wifi: Connected with IP Address:192.168.110.199[0m
+[0;32mI (4291) esp_netif_handlers: sta ip: 192.168.110.199, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4291) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4291) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4301) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4311) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4311) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4321) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4331) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4331) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4341) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4351) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4351) esp_https_server: Starting server[0m
+[0;32mI (4361) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4361) esp_rmaker_local: esp_local_ctrl service started with name : 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (4371) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4381) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4381) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4391) esp_insights: Insights metadata changed[0m
+[0;33mW (4391) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4411) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4421) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5321) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7141) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7141) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7141) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7151) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (7421) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7421) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7421) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"3","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","event_color":"#FF0000","event_scene":0,"event_rev":8,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#FFA100","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"8c6a07e2","Type":1}}[0m
+[0;32mI (7471) esp_rmaker_ota_using_topics: Subscribing to: node/64G39xFYc3uaPq3VCqnFdi/otaurl[0m
+[0;32mI (8131) lightstick: Boot complete, Wi-Fi connected, free heap=85128[0m
+[0;32mI (8131) esp_insights: Sending data to cloud[0m
+[0;32mI (8131) esp_insights: Insights metadata changed[0m
+[0;32mI (8161) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (8161) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (8161) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (8161) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (8171) BLE_INIT: Bluetooth MAC: ac:eb:e6:6d:9e:76[0m
+[0;32mI (8181) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8191) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (8191) ble_prox: NimBLE synced (self_id=0xE66D9E74)[0m
+[0;32mI (8191) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (8201) NimBLE: disc_mode=2[0m
+[0;32mI (8201) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (8211) NimBLE: [0m
+
+[0;32mI (8211) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (8211) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (8221) NimBLE: duration=forever[0m
+[0;32mI (8231) NimBLE: [0m
+
+[0;32mI (8231) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8231) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (8241) NimBLE: disc_mode=2[0m
+[0;32mI (8241) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (8251) NimBLE: [0m
+
+[0;32mI (8261) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=5836 min_heap=5604[0m
+[0;32mI (8261) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (8471) heap_metrics: free:0x73c lfb:0x600 min_free_ever:0x73c[0m
+[0;32mI (8471) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (8481) heap_metrics: free:0x1c50 lfb:0xd80 min_free_ever:0x708[0m
+[0;32mI (8481) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (8481) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (8481) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (8491) transport_base: esp_tls_conn_write error, errno=Success[0m
+[1;31mE (8491) mqtt_client: Writing failed: errno=0[0m
+[1;31mE (8501) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (8511) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (8521) esp_mqtt_glue: MQTT Publish failed[0m
+[0;32mI (8521) esp_insights: Sending data to cloud[0m
+[0;32mI (8881) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (9091) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (9091) mode_mgr: Cached Event sequence (3 colors, rev=8) while in PROXIMITY[0m
+[0;33mW (9091) insights_adp: Event update cached while in PROXIMITY mode (not applied to LED)[0m
+[0;32mI (9101) lightstick: Event cached/ignored in mode=PROXIMITY[0m
+[0;32mI (9111) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (9301) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9301) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (9301) NimBLE: disc_mode=2[0m
+[0;32mI (9301) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (9311) NimBLE: [0m
+
+[0;32mI (10361) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (10361) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (10361) NimBLE: disc_mode=2[0m
+[0;32mI (10361) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (10371) NimBLE: [0m
+
+[0;32mI (11421) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (11421) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (11421) NimBLE: disc_mode=2[0m
+[0;32mI (11421) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (11431) NimBLE: [0m
+
+[0;33mW (12471) esp_rmaker_ota_using_topics: MQTT not connected. Cannot fetch OTA.[0m
+[0;33mW (12471) esp_rmaker_ota_using_topics: OTA fetch attempt failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (12471) esp_rmaker_ota_using_topics: OTA fetch failed, retry 1 in 30 seconds[0m
+[0;32mI (12481) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (12481) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (12491) NimBLE: disc_mode=2[0m
+[0;32mI (12491) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (12501) NimBLE: [0m
+
+[0;32mI (13551) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (13551) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (13551) NimBLE: disc_mode=2[0m
+[0;32mI (13551) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (13561) NimBLE: [0m
+
+[0;32mI (14611) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (14611) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (14611) NimBLE: disc_mode=2[0m
+[0;32mI (14611) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (14621) NimBLE: [0m
+
+[0;32mI (15671) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15671) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15671) NimBLE: disc_mode=2[0m
+[0;32mI (15671) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (15681) NimBLE: [0m
+
+[0;32mI (16731) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (16731) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (16731) NimBLE: disc_mode=2[0m
+[0;32mI (16731) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (16741) NimBLE: [0m
+
+[0;32mI (17791) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17791) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17791) NimBLE: disc_mode=2[0m
+[0;32mI (17791) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17801) NimBLE: [0m
+
+[0;32mI (18531) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=25092 min_heap=1800[0m
+[0;32mI (18851) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (18851) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (18851) NimBLE: disc_mode=2[0m
+[0;32mI (18851) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (18861) NimBLE: [0m
+
+[0;32mI (19911) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (19911) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (19911) NimBLE: disc_mode=2[0m
+[0;32mI (19911) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (19921) NimBLE: [0m
+
+[0;32mI (20971) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (20971) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (20971) NimBLE: disc_mode=2[0m
+[0;32mI (20971) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (20981) NimBLE: [0m
+
+[0;32mI (22031) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (22031) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (22031) NimBLE: disc_mode=2[0m
+[0;32mI (22031) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (22041) NimBLE: [0m
+
+[0;32mI (23091) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (23091) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (23091) NimBLE: disc_mode=2[0m
+[0;32mI (23091) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (23101) NimBLE: [0m
+
+[0;32mI (24131) heap_metrics: free:0xff0 lfb:0x600 min_free_ever:0x708[0m
+[0;32mI (24131) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (24131) heap_metrics: free:0xff0 lfb:0x600 min_free_ever:0x708[0m
+[0;32mI (24141) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (24161) heap_metrics: free:0x29c lfb:0x160 min_free_ever:0x280[0m
+[0;32mI (24161) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (24161) heap_metrics: free:0x29c lfb:0x160 min_free_ever:0x280[0m
+[0;32mI (24161) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (24171) heap_metrics: free:0xf4 lfb:0x70 min_free_ever:0xe4[0m
+[0;32mI (24171) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (24181) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (24181) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (24191) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (24201) heap_metrics: free:0x12d4 lfb:0xb80 min_free_ever:0xe4[0m
+[0;32mI (24201) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (24211) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (24211) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (24221) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (24221) esp-tls: Failed to open new connection[0m
+[1;31mE (24231) transport_base: Failed to open a new connection[0m
+[1;31mE (24231) mqtt_client: Error transport connect[0m
+[1;31mE (24241) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (24251) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (24261) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (24271) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (24271) NimBLE: disc_mode=2[0m
+[0;32mI (24271) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (24281) NimBLE: [0m
+
+[0;32mI (25341) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (25341) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (25341) NimBLE: disc_mode=2[0m
+[0;32mI (25341) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (25351) NimBLE: [0m
+
+[0;32mI (26401) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (26401) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (26401) NimBLE: disc_mode=2[0m
+[0;32mI (26401) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (26411) NimBLE: [0m
+
+[0;32mI (27461) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (27461) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (27461) NimBLE: disc_mode=2[0m
+[0;32mI (27461) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (27471) NimBLE: [0m
+
+[0;32mI (28521) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (28521) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (28521) NimBLE: disc_mode=2[0m
+[0;32mI (28521) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (28531) NimBLE: [0m
+
+[0;32mI (28531) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=25072 min_heap=228[0m
+[0;32mI (29581) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (29581) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (29581) NimBLE: disc_mode=2[0m
+[0;32mI (29581) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (29591) NimBLE: [0m
+
+[0;32mI (30561) heap_metrics: free:0x61f4 lfb:0x2000 min_free_ever:0xe4[0m
+[0;32mI (30561) wifi_metrics: rssi:-42 min_rssi_ever:-50[0m
+[0;32mI (30641) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (30641) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (30641) NimBLE: disc_mode=2[0m
+[0;32mI (30641) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (30651) NimBLE: [0m
+
+[0;32mI (31511) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (31691) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (31691) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (31691) NimBLE: disc_mode=2[0m
+[0;32mI (31691) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (31701) NimBLE: [0m
+
+[0;32mI (32751) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (32751) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (32751) NimBLE: disc_mode=2[0m
+[0;32mI (32751) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (32761) NimBLE: [0m
+
+[0;32mI (33811) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (33811) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (33811) NimBLE: disc_mode=2[0m
+[0;32mI (33811) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (33821) NimBLE: [0m
+
+[0;32mI (34871) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (34871) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (34871) NimBLE: disc_mode=2[0m
+[0;32mI (34871) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (34881) NimBLE: [0m
+
+[0;33mW (34901) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (34901) heap: alloc_fail size:0x105b func:heap_caps_calloc[0m
+[1;31mE (34901) Dynamic Impl: alloc(4187 bytes) failed[0m
+[1;31mE (34901) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (34911) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (34911) esp-tls: Failed to open new connection[0m
+[1;31mE (34921) transport_base: Failed to open a new connection[0m
+[1;31mE (34921) mqtt_client: Error transport connect[0m
+[1;31mE (34921) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (34941) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (35931) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (35931) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (35931) NimBLE: disc_mode=2[0m
+[0;32mI (35931) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (35941) NimBLE: [0m
+
+[0;32mI (36991) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (36991) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (36991) NimBLE: disc_mode=2[0m
+[0;32mI (36991) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (37001) NimBLE: [0m
+
+[0;32mI (38051) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38051) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38051) NimBLE: disc_mode=2[0m
+[0;32mI (38051) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38061) NimBLE: [0m
+
+[0;32mI (38541) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=24604 min_heap=228[0m
+[0;32mI (39111) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (39111) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (39111) NimBLE: disc_mode=2[0m
+[0;32mI (39111) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (39121) NimBLE: [0m
+
+[0;32mI (40171) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (40171) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (40171) NimBLE: disc_mode=2[0m
+[0;32mI (40171) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (40181) NimBLE: [0m
+
+[0;32mI (41231) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (41231) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (41231) NimBLE: disc_mode=2[0m
+[0;32mI (41231) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (41241) NimBLE: [0m
+
+[0;32mI (42291) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (42291) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (42291) NimBLE: disc_mode=2[0m
+[0;32mI (42291) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (42301) NimBLE: [0m
+
+[0;33mW (42501) esp_rmaker_ota_using_topics: MQTT not connected. Cannot fetch OTA.[0m
+[0;33mW (42501) esp_rmaker_ota_using_topics: OTA fetch attempt failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (42501) esp_rmaker_ota_using_topics: OTA fetch failed, retry 2 in 60 seconds[0m
+[0;32mI (43351) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (43351) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (43351) NimBLE: disc_mode=2[0m
+[0;32mI (43351) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (43361) NimBLE: [0m
+
+[0;32mI (44411) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (44411) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (44411) NimBLE: disc_mode=2[0m
+[0;32mI (44411) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (44421) NimBLE: [0m
+
+[1;31mE (44531) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (44531) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (44531) protocomm_httpd: Data handler failed[0m
+[0;33mW (44541) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (44611) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (44611) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (44611) protocomm_httpd: Data handler failed[0m
+[0;33mW (44611) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (44651) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (44651) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (44651) protocomm_httpd: Data handler failed[0m
+[0;33mW (44651) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (44661) protocomm_httpd: Closing session with ID: 1853800061[0m
+[0;33mW (45111) protocomm_httpd: Closing session with ID: 1404259135[0m
+[0;33mW (45561) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (45561) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45561) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (45571) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45571) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (45581) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45581) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (45591) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45591) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (45601) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (45611) esp_insights: Insights metadata changed[0m
+[0;33mW (45621) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45631) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45651) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (45661) esp_insights: Insights metadata changed[0m
+[0;32mI (45661) heap_metrics: free:0x1ae4 lfb:0x600 min_free_ever:0xe4[0m
+[0;32mI (45661) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45671) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45681) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45691) protocomm_httpd: Closing session with ID: 2404661038[0m
+[0;33mW (45701) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (45711) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (45721) security1: Session setup error 259[0m
+[1;31mE (45731) protocomm_httpd: Data handler failed[0m
+[0;33mW (45731) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (45721) esp_insights: Insights metadata changed[0m
+[0;33mW (45741) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (45741) heap_metrics: free:0x1990 lfb:0x600 min_free_ever:0xe4[0m
+[0;32mI (45751) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (45761) heap_metrics: free:0x1990 lfb:0x600 min_free_ever:0xe4[0m
+[0;32mI (45761) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (45771) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45781) protocomm_httpd: Closing session with ID: 149291077[0m
+[0;33mW (45791) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45801) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (45821) esp_insights: Insights metadata changed[0m
+[0;33mW (45831) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45831) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45851) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (45871) esp_insights: Insights metadata changed[0m
+[0;33mW (45871) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45881) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45901) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (45911) esp_insights: Insights metadata changed[0m
+[0;33mW (45921) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45931) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45941) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (45961) esp_insights: Insights metadata changed[0m
+[0;33mW (45961) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45971) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (45991) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (46011) esp_insights: Insights metadata changed[0m
+[0;33mW (46011) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (46021) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (46031) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (46361) protocomm_httpd: Closing session with ID: 4293903382[0m
+[0;32mI (46561) heap_metrics: free:0xbc8 lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46561) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46561) heap_metrics: free:0xc04 lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46561) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46611) heap_metrics: free:0xa7c lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46611) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46681) heap_metrics: free:0xafc lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46681) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46781) heap_metrics: free:0xafc lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46781) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46781) heap_metrics: free:0xafc lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46781) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (46821) heap_metrics: free:0x1248 lfb:0x5c0 min_free_ever:0x6c[0m
+[0;32mI (46821) heap: alloc_fail size:0x5fc func:heap_caps_malloc[0m
+[0;32mI (46821) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (46831) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (46831) NimBLE: disc_mode=2[0m
+[0;32mI (46841) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (46841) NimBLE: [0m
+
+[0;32mI (47801) heap_metrics: free:0x14f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (47801) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (47801) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (47801) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (47811) esp_insights: Insights metadata changed[0m
+[0;33mW (47821) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (47831) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (47841) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (47901) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (47901) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47901) NimBLE: disc_mode=2[0m
+[0;32mI (47901) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47911) NimBLE: [0m
+
+[0;32mI (48301) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (48301) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (48301) esp_insights: Insights metadata changed[0m
+[0;33mW (48311) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48321) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48331) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (48541) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=5620 min_heap=108[0m
+[0;32mI (48711) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (48711) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (48711) esp_insights: Insights metadata changed[0m
+[0;33mW (48711) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48731) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48741) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (48811) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (48811) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (48811) esp_insights: Insights metadata changed[0m
+[0;33mW (48821) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48831) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (48851) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (48961) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (48961) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (48961) NimBLE: disc_mode=2[0m
+[0;32mI (48961) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (48971) NimBLE: [0m
+
+[0;32mI (49331) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (49331) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (49331) esp_insights: Insights metadata changed[0m
+[0;33mW (49341) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (49351) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (49371) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50021) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (50021) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (50021) NimBLE: disc_mode=2[0m
+[0;32mI (50021) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (50031) NimBLE: [0m
+
+[0;32mI (50041) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50041) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50041) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50051) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50051) heap_metrics: free:0x14ec lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50061) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50061) heap_metrics: free:0x146c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50071) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50081) heap_metrics: free:0x13ec lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50081) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50091) esp_insights: Insights metadata changed[0m
+[0;33mW (50091) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50101) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50121) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50131) esp_insights: Insights metadata changed[0m
+[0;33mW (50141) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50151) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50161) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50181) esp_insights: Insights metadata changed[0m
+[0;33mW (50181) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50201) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50211) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50221) esp_insights: Insights metadata changed[0m
+[0;33mW (50231) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50241) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50251) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (50251) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50271) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50281) esp_insights: Insights metadata changed[0m
+[0;33mW (50291) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50301) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50311) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50331) esp_insights: Insights metadata changed[0m
+[0;33mW (50331) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50341) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50361) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50551) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50551) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50561) esp_insights: Insights metadata changed[0m
+[0;33mW (50561) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50571) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50591) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50761) heap_metrics: free:0x14f0 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50761) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50761) esp_insights: Insights metadata changed[0m
+[0;33mW (50771) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50781) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50791) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (50961) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50961) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50961) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (50971) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (50971) esp_insights: Insights metadata changed[0m
+[0;33mW (50981) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (50991) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51011) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51021) esp_insights: Insights metadata changed[0m
+[0;33mW (51021) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51041) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51051) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51061) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51071) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51081) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51081) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51091) esp_insights: Insights metadata changed[0m
+[0;33mW (51091) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51111) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51121) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51131) esp_insights: Insights metadata changed[0m
+[0;33mW (51141) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51151) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51161) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51171) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (51181) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51191) esp_insights: Insights metadata changed[0m
+[0;33mW (51201) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51211) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51221) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51241) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (51241) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (51251) NimBLE: disc_mode=2[0m
+[0;32mI (51251) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (51261) NimBLE: [0m
+
+[0;32mI (51271) heap_metrics: free:0x1570 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51271) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51271) heap_metrics: free:0x14f0 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51281) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51281) esp_insights: Insights metadata changed[0m
+[0;32mI (51291) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51291) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (51301) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51311) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51331) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51341) esp_insights: Insights metadata changed[0m
+[0;33mW (51341) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51361) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51371) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51391) esp_insights: Insights metadata changed[0m
+[0;33mW (51391) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51401) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51421) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51471) heap_metrics: free:0x1570 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51471) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51471) esp_insights: Insights metadata changed[0m
+[0;33mW (51481) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51481) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51501) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (51501) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51521) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51531) esp_insights: Insights metadata changed[0m
+[0;33mW (51531) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51551) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51561) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51581) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51581) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51591) heap_metrics: free:0x1570 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51591) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51601) esp_insights: Insights metadata changed[0m
+[0;33mW (51601) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51621) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51631) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51641) esp_insights: Insights metadata changed[0m
+[0;33mW (51651) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51661) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51681) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51781) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51781) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51781) esp_insights: Insights metadata changed[0m
+[0;33mW (51781) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51801) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (51811) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (51991) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (51991) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (51991) esp_insights: Insights metadata changed[0m
+[0;33mW (51991) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52011) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52021) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52091) heap_metrics: free:0x1570 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52091) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52091) heap_metrics: free:0x14f0 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52091) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52101) esp_insights: Insights metadata changed[0m
+[0;33mW (52101) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52121) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52131) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52141) esp_insights: Insights metadata changed[0m
+[0;33mW (52151) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52161) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52181) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52231) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52231) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52231) esp_insights: Insights metadata changed[0m
+[0;33mW (52231) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52251) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52261) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52291) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52291) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52291) heap_metrics: free:0x1570 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52301) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52301) heap_metrics: free:0x14f0 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52311) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52321) esp_insights: Insights metadata changed[0m
+[0;33mW (52321) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52331) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52351) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52361) esp_insights: Insights metadata changed[0m
+[0;33mW (52371) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52381) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52391) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52401) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52411) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52421) esp_insights: Insights metadata changed[0m
+[0;33mW (52421) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52441) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52451) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52461) esp_insights: Insights metadata changed[0m
+[0;33mW (52471) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52481) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52501) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52511) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (52511) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (52521) NimBLE: disc_mode=2[0m
+[0;32mI (52521) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (52531) NimBLE: [0m
+
+[0;32mI (52811) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52811) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52811) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52821) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52821) heap_metrics: free:0x14ec lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (52831) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (52831) esp_insights: Insights metadata changed[0m
+[0;33mW (52841) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52851) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52871) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52881) esp_insights: Insights metadata changed[0m
+[0;33mW (52881) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52901) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52911) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (52921) esp_insights: Insights metadata changed[0m
+[0;33mW (52931) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52941) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (52961) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (53111) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (53111) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (53111) esp_insights: Insights metadata changed[0m
+[0;33mW (53121) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53131) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53141) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (53211) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (53211) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (53221) heap_metrics: free:0x15bc lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (53221) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (53221) esp_insights: Insights metadata changed[0m
+[0;33mW (53231) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53241) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53261) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (53271) esp_insights: Insights metadata changed[0m
+[0;33mW (53281) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53291) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53301) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (53521) heap_metrics: free:0x15f4 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (53521) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (53521) esp_insights: Insights metadata changed[0m
+[0;33mW (53531) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53541) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53551) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (53621) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (53621) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (53621) NimBLE: disc_mode=2[0m
+[0;32mI (53621) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (53631) NimBLE: [0m
+
+[0;32mI (53931) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (53941) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (53941) esp_insights: Insights metadata changed[0m
+[0;33mW (53941) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53951) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (53971) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (54131) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (54131) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (54141) esp_insights: Insights metadata changed[0m
+[0;33mW (54141) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54151) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54171) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (54341) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (54341) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (54341) esp_insights: Insights metadata changed[0m
+[0;33mW (54351) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54361) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54371) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (54541) heap_metrics: free:0x15f8 lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (54541) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (54551) esp_insights: Insights metadata changed[0m
+[0;33mW (54551) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54561) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (54581) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (54691) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (54691) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (54691) NimBLE: disc_mode=2[0m
+[0;32mI (54691) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (54701) NimBLE: [0m
+
+[0;32mI (55161) heap_metrics: free:0x156c lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (55161) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (55161) heap_metrics: free:0x14ec lfb:0x680 min_free_ever:0x6c[0m
+[0;32mI (55171) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (55171) esp_insights: Insights metadata changed[0m
+[0;33mW (55181) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (55191) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (55201) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (55221) esp_insights: Insights metadata changed[0m
+[0;33mW (55221) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (55231) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (55251) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (55631) esp-tls: Failed to open new connection in specified timeout[0m
+[1;31mE (55631) transport_base: Failed to open a new connection[0m
+[1;31mE (55631) mqtt_client: Error transport connect[0m
+[1;31mE (55631) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (55651) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (55751) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (55751) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (55751) NimBLE: disc_mode=2[0m
+[0;32mI (55751) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (55761) NimBLE: [0m
+
+[0;33mW (55791) httpd_txrx: httpd_sock_err: error in recv : 104[0m
+[0;33mW (55791) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (56811) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (56811) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (56811) NimBLE: disc_mode=2[0m
+[0;32mI (56811) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (56821) NimBLE: [0m
+
+[0;33mW (56831) httpd_txrx: httpd_sock_err: error in recv : 104[0m
+[0;32mI (57871) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (57871) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (57871) NimBLE: disc_mode=2[0m
+[0;32mI (57871) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (57881) NimBLE: [0m
+
+[0;33mW (58341) httpd_txrx: httpd_sock_err: error in recv : 104[0m
+[0;32mI (58541) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=27860 min_heap=108[0m
+[0;32mI (58931) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (58931) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (58931) NimBLE: disc_mode=2[0m
+[0;32mI (58931) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (58941) NimBLE: [0m
+
+[0;32mI (59991) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (59991) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (59991) NimBLE: disc_mode=2[0m
+[0;32mI (59991) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (60001) NimBLE: [0m
+
+[0;32mI (60561) heap_metrics: free:0x6cd4 lfb:0x2000 min_free_ever:0x6c[0m
+[0;32mI (60561) wifi_metrics: rssi:-43 min_rssi_ever:-50[0m
+[0;32mI (61051) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (61051) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (61051) NimBLE: disc_mode=2[0m
+[0;32mI (61051) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (61061) NimBLE: [0m
+
+[0;32mI (62111) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (62111) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (62111) NimBLE: disc_mode=2[0m
+[0;32mI (62111) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (62121) NimBLE: [0m
+
+[0;32mI (63171) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (63171) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (63171) NimBLE: disc_mode=2[0m
+[0;32mI (63171) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63181) NimBLE: [0m
+
+[0;32mI (64231) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64231) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64231) NimBLE: disc_mode=2[0m
+[0;32mI (64231) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64241) NimBLE: [0m
+
+[0;32mI (64391) esp_insights: Insights metadata changed[0m
+[0;32mI (65291) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (65291) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (65291) NimBLE: disc_mode=2[0m
+[0;32mI (65291) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (65301) NimBLE: [0m
+
+[0;32mI (66351) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66351) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (66351) NimBLE: disc_mode=2[0m
+[0;32mI (66351) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (66361) NimBLE: [0m
+
+[0;32mI (67411) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (67411) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (67411) NimBLE: disc_mode=2[0m
+[0;32mI (67411) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (67421) NimBLE: [0m
+
+[0;32mI (68471) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68471) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (68471) NimBLE: disc_mode=2[0m
+[0;32mI (68471) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (68481) NimBLE: [0m
+
+[0;32mI (68541) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=24004 min_heap=108[0m
+[0;32mI (68541) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (68541) esp_insights: Sending data to cloud[0m
+[0;32mI (68831) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (68831) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (68831) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (68851) lightstick: Mode changed to MANUAL[0m
+[0;32mI (68851) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (71361) heap_metrics: free:0x210 lfb:0xf8 min_free_ever:0x6c[0m
+[0;32mI (71361) heap: alloc_fail size:0x100 func:heap_caps_calloc[0m
+[0;32mI (71361) heap_metrics: free:0x210 lfb:0xf8 min_free_ever:0x6c[0m
+[0;32mI (71371) heap: alloc_fail size:0x100 func:heap_caps_calloc[0m
+[0;32mI (71371) heap_metrics: free:0x174 lfb:0xf0 min_free_ever:0x6c[0m
+[0;32mI (71381) heap: alloc_fail size:0x100 func:heap_caps_calloc[0m
+[1;31mE (71381) esp-x509-crt-bundle: PK verify failed with error 0x10[0m
+[1;31mE (71391) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (71401) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (71401) heap_metrics: free:0x594 lfb:0x200 min_free_ever:0x6c[0m
+[0;32mI (71411) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (71411) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (71421) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (71421) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (71431) esp-tls: Failed to open new connection[0m
+[1;31mE (71431) transport_base: Failed to open a new connection[0m
+[1;31mE (71441) mqtt_client: Error transport connect[0m
+[1;31mE (71441) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (71461) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;33mW (75251) protocomm_httpd: Closing session with ID: 1134807419[0m
+[0;33mW (75681) protocomm_httpd: Closing session with ID: 3045990581[0m
+[0;33mW (76111) protocomm_httpd: Closing session with ID: 2846189284[0m
+[1;31mE (76111) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (76111) security1: Session setup error 259[0m
+[1;31mE (76111) protocomm_httpd: Data handler failed[0m
+[0;33mW (76121) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (76121) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (76181) protocomm_httpd: Closing session with ID: 3885366619[0m
+[1;31mE (76181) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (76181) security1: Session setup error 259[0m
+[1;31mE (76191) protocomm_httpd: Data handler failed[0m
+[0;33mW (76191) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (76201) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (76211) protocomm_httpd: Closing session with ID: 4132431528[0m
+[1;31mE (76211) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (76211) security1: Session setup error 259[0m
+[1;31mE (76221) protocomm_httpd: Data handler failed[0m
+[0;33mW (76221) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (76231) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (76301) protocomm_httpd: Closing session with ID: 2048812541[0m
+[1;31mE (76301) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (76301) security1: Session setup error 259[0m
+[1;31mE (76301) protocomm_httpd: Data handler failed[0m
+[0;33mW (76301) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (76311) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (78551) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=0mV (0%) free_heap=22692 min_heap=108[0m
+[0;32mI (82101) heap_metrics: free:0xc80 lfb:0x600 min_free_ever:0x6c[0m
+[0;32mI (82101) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (82101) heap_metrics: free:0xc00 lfb:0x600 min_free_ever:0x6c[0m
+[0;32mI (82101) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (82121) heap_metrics: free:0x188 lfb:0x7c min_free_ever:0x6c[0m
+[0;32mI (82121) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (82121) heap_metrics: free:0x168 lfb:0x7c min_free_ever:0x6c[0m
+[0;32mI (82131) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (82131) heap_metrics: free:0x1b0 lfb:0x78 min_free_ever:0x6c[0m
+[0;33mW (82141) heap_metrics: Failed to add heap metric key:free[0m
+[0;33mW (82181) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (88551) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=0mV (0%) free_heap=372 min_heap=108[0m
+[0;33mW (90561) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (98551) lightstick_main: Status: mode=MANUAL color=#FFA100 batt=0mV (0%) free_heap=344 min_heap=108[0m
+[0;32mI (101361) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;33mW (102511) esp_rmaker_ota_using_topics: MQTT not connected. Cannot fetch OTA.[0m
+[0;33mW (102511) esp_rmaker_ota_using_topics: OTA fetch attempt failed: ESP_ERR_INVALID_STATE[0m
+[0;32mI (102511) esp_rmaker_ota_using_topics: OTA fetch failed, retry 3 in 120 seconds[0m
+[0;33mW (120711) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (333) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (333) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (343) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (353) button: IoT Button Version: 4.2.3[0m
+[0;32mI (353) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (363) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (373) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (383) wifi:wifi driver task: 3fcb4ab8, prio:23, stack:6656, core=0[0m
+[0;32mI (393) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (393) wifi:wifi certification version: v7.0[0m
+[0;32mI (393) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (413) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (423) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (443) wifi_init: accept mbox: 6[0m
+[0;32mI (443) wifi_init: tcpip mbox: 32[0m
+[0;32mI (443) wifi_init: udp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (453) wifi_init: tcp mss: 1440[0m
+[0;32mI (453) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (473) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|ACEBE66D9E74[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (483) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (503) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (513) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (523) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (543) heap_metrics: free:0x21d64 lfb:0x1c000 min_free_ever:0x21d60[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[0;32mI (543) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (553) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (563) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (573) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (583) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (593) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (603) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (ac:eb:e6:6d:9e:74)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3053) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3053) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3063) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3073) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3183) wifi:connected with IMC Lab, aid = 4, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3183) wifi:security: WPA2-PSK, phy: bgn, rssi: -45[0m
+[0;32mI (3193) wifi:pm start, type: 1[0m
+
+[0;32mI (3193) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3203) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3263) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3443) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (3463) lightstick: Mode changed to EVENT[0m
+[0;32mI (3463) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (3473) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (4233) app_wifi: Connected with IP Address:192.168.110.199[0m
+[0;32mI (4233) esp_netif_handlers: sta ip: 192.168.110.199, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4233) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4233) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4243) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4253) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4273) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4273) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4283) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4293) esp_https_server: Starting server[0m
+[0;32mI (4293) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4303) esp_rmaker_local: esp_local_ctrl service started with name : 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (4303) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4313) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4323) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4323) esp_insights: Insights metadata changed[0m
+[0;33mW (4333) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4343) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (4293) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (5343) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7063) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7063) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7063) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7083) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (7153) lightstick: Boot complete, Wi-Fi connected, free heap=75980[0m
+[0;32mI (7153) esp_insights: Sending data to cloud[0m
+[0;32mI (7153) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=68736 min_heap=68216[0m
+[0;32mI (7163) esp_insights: Sending data to cloud[0m
+[0;32mI (7373) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7383) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7383) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"3","Power":true,"Brightness":25,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","event_color":"#FF0000","event_scene":0,"event_rev":8,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#FF0000","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"8c6a07e2","Type":1}}[0m
+[0;32mI (7423) esp_insights: Insights metadata changed[0m
+[0;32mI (7793) esp_rmaker_ota_using_topics: Subscribing to: node/64G39xFYc3uaPq3VCqnFdi/otaurl[0m
+[0;32mI (8193) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8513) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (8513) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=0, rev=8[0m
+[0;32mI (8543) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (11183) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (11183) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (11193) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (11193) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (11203) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (11203) BLE_INIT: Bluetooth MAC: ac:eb:e6:6d:9e:76[0m
+[0;32mI (11213) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (11223) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (11223) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (11243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (11253) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (11253) ble_prox: NimBLE synced (self_id=0xE66D9E74)[0m
+[0;32mI (11253) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (11263) NimBLE: disc_mode=2[0m
+[0;32mI (11263) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (11273) NimBLE: [0m
+
+[0;32mI (11273) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (11283) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (11293) NimBLE: duration=forever[0m
+[0;32mI (11293) NimBLE: [0m
+
+[0;32mI (12343) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (12343) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (12343) NimBLE: disc_mode=2[0m
+[0;32mI (12343) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (12353) NimBLE: [0m
+
+[0;32mI (12803) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (13403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (13403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (13403) NimBLE: disc_mode=2[0m
+[0;32mI (13403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (13413) NimBLE: [0m
+
+[0;32mI (14463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (14463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (14463) NimBLE: disc_mode=2[0m
+[0;32mI (14463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (14473) NimBLE: [0m
+
+[0;32mI (15523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15523) NimBLE: disc_mode=2[0m
+[0;32mI (15523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (15533) NimBLE: [0m
+
+[0;32mI (16583) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (16583) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (16583) NimBLE: disc_mode=2[0m
+[0;32mI (16583) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (16593) NimBLE: [0m
+
+[0;32mI (17113) ble_prox: RSSI peer=0xEE21345C raw=-53 ema=-53 dBm (enter>=-75, exit<-105) state=SEARCH role=Leader age=5.8s/0.0s[0m
+[0;32mI (17163) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=17572 min_heap=10964[0m
+[0;32mI (17473) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17473) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17473) NimBLE: disc_mode=2[0m
+[0;32mI (17473) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17483) NimBLE: [0m
+
+[0;32mI (17493) ble_prox: Leader PROPOSE -> peer 0xEE21345C hue=38 (my_age=6.2s > peer_age=0.0s)[0m
+[0;32mI (17513) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17513) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17513) NimBLE: disc_mode=2[0m
+[0;32mI (17513) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17523) NimBLE: [0m
+
+[0;32mI (17523) ble_prox: Leader PAIRED ACK from 0xEE21345C hue=38 (ema=-55 dBm)[0m
+[0;32mI (17643) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (17653) ble: Paired with peer 0xEE21345C at RSSI=-55 dBm[0m
+[0;32mI (17873) ble_prox: RSSI peer=0xEE21345C raw=-57 ema=-55 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=6.6s/0.4s[0m
+[0;32mI (18613) ble_prox: RSSI peer=0xEE21345C raw=-59 ema=-56 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=7.3s/0.4s[0m
+[0;32mI (19173) ble_prox: RSSI peer=0xEE21345C raw=-59 ema=-56 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=7.9s/0.4s[0m
+[0;32mI (19913) ble_prox: RSSI peer=0xEE21345C raw=-52 ema=-55 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=8.6s/0.4s[0m
+[0;32mI (20653) ble_prox: RSSI peer=0xEE21345C raw=-57 ema=-56 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=9.4s/0.4s[0m
+[0;32mI (21383) ble_prox: RSSI peer=0xEE21345C raw=-59 ema=-56 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=10.1s/0.4s[0m
+[0;32mI (21943) ble_prox: RSSI peer=0xEE21345C raw=-59 ema=-56 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=10.7s/0.4s[0m
+[0;32mI (22693) ble_prox: RSSI peer=0xEE21345C raw=-61 ema=-57 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=11.4s/0.4s[0m
+[0;32mI (23253) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-63 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=12.0s/0.4s[0m
+[0;32mI (23993) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-67 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=12.7s/0.4s[0m
+[0;32mI (24723) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-68 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=13.5s/0.4s[0m
+[0;32mI (25473) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-69 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=14.2s/0.4s[0m
+[0;32mI (26573) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-69 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=15.3s/0.4s[0m
+[0;32mI (27163) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=17436 min_heap=10528[0m
+[0;32mI (27313) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-67 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=16.0s/0.4s[0m
+[0;32mI (28053) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-67 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=16.8s/0.4s[0m
+[0;32mI (28613) ble_prox: RSSI peer=0xEE21345C raw=-90 ema=-75 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=17.3s/0.4s[0m
+[0;32mI (29353) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-73 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=18.1s/0.4s[0m
+[0;32mI (30083) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-73 dBm (enter>=-75, exit<-105) state=PAIRED role=Leader age=18.8s/0.4s[0m
+[0;32mI (30523) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (30533) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (30533) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (30543) lightstick: Mode changed to MANUAL[0m
+[0;32mI (30543) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (30563) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (30583) heap_metrics: free:0x33c0 lfb:0x1200 min_free_ever:0x21f0[0m
+[0;32mI (30583) wifi_metrics: rssi:-42 min_rssi_ever:-50[0m
+[0;32mI (32203) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (32223) lightstick: Mode changed to MUSIC[0m
+[0;32mI (32223) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (34083) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (34093) lightstick: Mode changed to EVENT[0m
+[0;32mI (34093) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"EVENT","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (35113) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (35123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (35123) NimBLE: disc_mode=2[0m
+[0;32mI (35123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (35133) NimBLE: [0m
+
+[0;32mI (35133) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (35133) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (35143) NimBLE: duration=forever[0m
+[0;32mI (35143) NimBLE: [0m
+
+[0;32mI (35153) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (35163) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (35163) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (35643) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-72 dBm (enter>=-75, exit<-105) state=SEARCH role=Follower age=0.5s/17.8s[0m
+[0;32mI (36133) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (36133) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (36133) NimBLE: disc_mode=2[0m
+[0;32mI (36133) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (36143) NimBLE: [0m
+
+[0;32mI (36503) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-72 dBm (enter>=-75, exit<-105) state=SEARCH role=Follower age=1.3s/18.8s[0m
+[0;32mI (37163) lightstick_main: Status: mode=PROXIMITY color=#FFA100 batt=0mV (0%) free_heap=17424 min_heap=6644[0m
+[0;32mI (37193) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (37193) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (37193) NimBLE: disc_mode=2[0m
+[0;32mI (37193) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (37203) NimBLE: [0m
+
+[0;32mI (37573) ble_prox: RSSI peer=0xEE21345C raw=-45 ema=-64 dBm (enter>=-75, exit<-105) state=SEARCH role=Follower age=2.4s/19.9s[0m
+[0;32mI (38253) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38253) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38253) NimBLE: disc_mode=2[0m
+[0;32mI (38253) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38263) NimBLE: [0m
+
+[0;32mI (38443) ble_prox: RSSI peer=0xEE21345C raw=-44 ema=-50 dBm (enter>=-75, exit<-105) state=SEARCH role=Follower age=3.3s/21.0s[0m
+[0;32mI (38663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (38663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (38663) NimBLE: disc_mode=2[0m
+[0;32mI (38663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (38673) NimBLE: [0m
+
+[0;32mI (38683) ble_prox: Follower PAIRED with Leader 0xEE21345C hue=38 (ema=-48 dBm)[0m
+[0;32mI (38713) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#FFA100","battery_level":0}}[0m
+[0;32mI (38723) ble: Paired with peer 0xEE21345C at RSSI=-48 dBm[0m
+[0;32mI (39633) ble_prox: RSSI peer=0xEE21345C raw=-71 ema=-55 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=4.5s/21.6s[0m
+[0;32mI (40363) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-66 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=5.2s/21.6s[0m
+[0;32mI (41093) ble_prox: RSSI peer=0xEE21345C raw=-78 ema=-72 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=5.9s/21.6s[0m
+[0;32mI (41833) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-72 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=6.7s/21.6s[0m
+[0;32mI (42043) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (42043) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (42043) NimBLE: disc_mode=2[0m
+[0;32mI (42043) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (42053) NimBLE: [0m
+
+[0;32mI (42063) ble_prox: Follower synced color from group (via 0xEE21345C) -> hue=120 sat=100[0m
+[0;32mI (42173) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#00FF00","battery_level":0}}[0m
+[0;32mI (42423) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-71 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=7.3s/24.7s[0m
+[0;32mI (43153) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-73 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=8.0s/24.7s[0m
+[0;32mI (44083) ble_prox: RSSI peer=0xEE21345C raw=-88 ema=-77 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=8.9s/24.7s[0m
+[0;32mI (45163) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-76 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=10.0s/27.3s[0m
+[0;32mI (45163) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (45173) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (45173) NimBLE: disc_mode=2[0m
+[0;32mI (45183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (45193) NimBLE: [0m
+
+[0;32mI (45193) ble_prox: Follower synced color from group (via 0xEE21345C) -> hue=180 sat=100[0m
+[0;32mI (45203) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#00FFFF","battery_level":0}}[0m
+[0;32mI (45893) ble_prox: RSSI peer=0xEE21345C raw=-73 ema=-76 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=10.7s/27.3s[0m
+[0;32mI (46643) ble_prox: RSSI peer=0xEE21345C raw=-72 ema=-74 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=11.5s/27.3s[0m
+[0;32mI (47163) lightstick_main: Status: mode=PROXIMITY color=#00FFFF batt=0mV (0%) free_heap=17432 min_heap=6644[0m
+[0;32mI (47273) ble_prox: RSSI peer=0xEE21345C raw=-89 ema=-79 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=12.1s/29.8s[0m
+[0;32mI (47273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (47273) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (47283) NimBLE: disc_mode=2[0m
+[0;32mI (47283) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (47293) NimBLE: [0m
+
+[0;32mI (47293) ble_prox: Follower synced color from group (via 0xEE21345C) -> hue=280 sat=100[0m
+[0;32mI (47323) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","shake_enabled":false,"active_color":"#AA00FF","battery_level":0}}[0m
+[0;32mI (48193) ble_prox: RSSI peer=0xEE21345C raw=-80 ema=-78 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=13.0s/29.8s[0m
+[0;32mI (49313) ble_prox: RSSI peer=0xEE21345C raw=-83 ema=-75 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=14.1s/29.8s[0m
+[0;32mI (50053) ble_prox: RSSI peer=0xEE21345C raw=-69 ema=-72 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=14.9s/29.8s[0m
+[0;32mI (50793) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-72 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=15.6s/29.8s[0m
+[0;32mI (51523) ble_prox: RSSI peer=0xEE21345C raw=-70 ema=-70 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=16.4s/29.8s[0m
+[0;32mI (52083) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-69 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=16.9s/29.8s[0m
+[0;32mI (53203) ble_prox: RSSI peer=0xEE21345C raw=-66 ema=-67 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=18.0s/29.8s[0m
+[0;32mI (53933) ble_prox: RSSI peer=0xEE21345C raw=-67 ema=-69 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=18.8s/29.8s[0m
+[0;32mI (54663) ble_prox: RSSI peer=0xEE21345C raw=-65 ema=-67 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=19.5s/29.8s[0m
+[0;32mI (55223) ble_prox: RSSI peer=0xEE21345C raw=-65 ema=-66 dBm (enter>=-75, exit<-105) state=PAIRED role=Follower age=20.1s/29.8s[0m

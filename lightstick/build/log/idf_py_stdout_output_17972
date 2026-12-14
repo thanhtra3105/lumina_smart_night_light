@@ -1,0 +1,1732 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com10 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com10'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462dc
+waiting for download
+[0;32mI (331) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (331) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (331) settings_store: Loaded settings: mode=1 power=1 bright=25[0m
+[0;32mI (341) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (341) mode_mgr: Mode manager ready: mode=PROXIMITY power=1 bright=25[0m
+[0;32mI (351) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (361) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (361) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (371) button: IoT Button Version: 4.2.3[0m
+[0;32mI (371) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (381) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (391) pp: pp rom version: 9387209[0m
+[0;32mI (391) net80211: net80211 rom version: 9387209[0m
+[0;32mI (401) wifi:wifi driver task: 3fcb4b3c, prio:23, stack:6656, core=0[0m
+[0;32mI (421) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (421) wifi:wifi certification version: v7.0[0m
+[0;32mI (421) wifi:config NVS flash: enabled[0m
+[0;32mI (421) wifi:config nano formatting: disabled[0m
+[0;32mI (421) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (431) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (431) wifi:Init management short buffer num: 32[0m
+[0;32mI (441) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (441) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (441) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (451) wifi:Init static rx buffer num: 3[0m
+[0;32mI (451) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (461) wifi_init: accept mbox: 6[0m
+[0;32mI (461) wifi_init: tcpip mbox: 32[0m
+[0;32mI (461) wifi_init: udp mbox: 6[0m
+[0;32mI (461) wifi_init: tcp mbox: 6[0m
+[0;32mI (471) wifi_init: tcp tx win: 5760[0m
+[0;32mI (471) wifi_init: tcp rx win: 5760[0m
+[0;32mI (471) wifi_init: tcp mss: 1440[0m
+[0;32mI (481) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (481) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (491) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (501) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (501) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (501) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (511) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (511) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (521) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (521) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (521) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (531) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (541) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (541) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (561) heap_metrics: free:0x21ce0 lfb:0x1c000 min_free_ever:0x21cdc[0m
+[0;32mI (561) esp_insights: =========================================[0m
+[0;32mI (561) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (571) esp_insights: =========================================[0m
+[1;31mE (581) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (581) app_insights: Failed to enabled insights command response[0m
+[0;32mI (591) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (601) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (601) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (611) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (621) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (621) esp_rmaker_local: Event 7[0m
+[0;32mI (621) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (661) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (661) wifi:enable tsf[0m
+[0;32mI (3081) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3081) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3091) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3101) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3221) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3221) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (3221) wifi:pm start, type: 1[0m
+
+[0;32mI (3231) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3231) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3281) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4301) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (4301) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4301) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4301) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4311) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4321) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4321) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4331) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4341) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4341) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4351) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4361) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4361) esp_https_server: Starting server[0m
+[0;32mI (4371) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4371) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (4381) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4391) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4391) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4401) esp_insights: Insights metadata changed[0m
+[0;33mW (4401) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4421) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4431) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5351) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7081) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7081) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7081) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7091) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (7171) lightstick: Boot complete, Wi-Fi connected, free heap=76956[0m
+[0;32mI (7171) esp_insights: Sending data to cloud[0m
+[0;32mI (7171) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (7171) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (7181) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (7181) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (7191) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (7211) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (7211) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (7211) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (7211) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (7221) NimBLE: disc_mode=2[0m
+[0;32mI (7221) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (7231) NimBLE: [0m
+
+[0;32mI (7231) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (7241) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (7241) NimBLE: duration=forever[0m
+[0;32mI (7251) NimBLE: [0m
+
+[0;32mI (7251) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (7261) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (7261) NimBLE: disc_mode=2[0m
+[0;32mI (7261) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (7271) NimBLE: [0m
+
+[0;32mI (7281) lightstick_main: Status: mode=PROXIMITY color=#FF0000 batt=0mV (0%) free_heap=5648 min_heap=5416[0m
+[0;32mI (7281) esp_insights: Sending data to cloud[0m
+[0;32mI (7381) heap_metrics: free:0xf18 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (7381) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (7381) heap_metrics: free:0xf18 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (7391) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (7391) heap_metrics: free:0xf18 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (7401) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (7411) heap_metrics: free:0x153c lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (7411) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (7521) heap_metrics: free:0x15f8 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (7521) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (8211) heap_metrics: free:0x15f8 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (8211) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (8321) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (8321) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (8321) NimBLE: disc_mode=2[0m
+[0;32mI (8321) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (8331) NimBLE: [0m
+
+[0;32mI (8621) heap_metrics: free:0x15f4 lfb:0x600 min_free_ever:0xf18[0m
+[0;32mI (8621) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (9021) heap_metrics: Failed to add heap metric key:lfb[0m
+[0;32mI (9021) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (9021) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9021) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (9201) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9201) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;33mW (9201) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9201) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;33mW (9321) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9321) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (9381) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (9381) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (9381) NimBLE: disc_mode=2[0m
+[0;32mI (9381) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (9391) NimBLE: [0m
+
+[0;33mW (9631) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9631) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (9631) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (9641) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (10211) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (10211) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (10441) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (10441) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (10441) NimBLE: disc_mode=2[0m
+[0;32mI (10441) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (10451) NimBLE: [0m
+
+[0;33mW (10561) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (10561) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (10651) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (10651) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (11211) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (11211) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (11501) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (11501) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (11501) NimBLE: disc_mode=2[0m
+[0;32mI (11501) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (11511) NimBLE: [0m
+
+[0;33mW (11991) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (11991) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (12211) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (12211) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (12561) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (12561) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (12561) NimBLE: disc_mode=2[0m
+[0;32mI (12561) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (12571) NimBLE: [0m
+
+[0;33mW (12601) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (12601) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (13021) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (13021) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (13021) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (13021) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (13031) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (13031) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (13211) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (13211) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;33mW (13211) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (13211) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (13621) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (13621) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (13621) NimBLE: disc_mode=2[0m
+[0;32mI (13621) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (13631) NimBLE: [0m
+
+[0;33mW (14221) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14221) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (14681) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (14681) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (14681) NimBLE: disc_mode=2[0m
+[0;32mI (14681) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (14691) NimBLE: [0m
+
+[0;33mW (14741) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14751) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (14751) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14751) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (14761) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14761) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (14771) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14771) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (14781) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14781) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (14791) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (14791) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (15001) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (15001) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (15001) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (15001) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (15011) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (15011) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (15221) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (15221) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;33mW (15671) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (15671) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (15741) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (15741) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (15741) NimBLE: disc_mode=2[0m
+[0;32mI (15741) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (15751) NimBLE: [0m
+
+[0;33mW (16221) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (16221) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (16801) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (16801) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (16801) NimBLE: disc_mode=2[0m
+[0;32mI (16801) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (16811) NimBLE: [0m
+
+[0;33mW (17111) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (17111) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (17121) transport_base: Poll timeout or error, errno=Success, fd=57, timeout_ms=10000[0m
+[1;31mE (17121) mqtt_client: Writing didn't complete in specified timeout: errno=0[0m
+[0;33mW (17121) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (17131) esp_mqtt_glue: MQTT Publish failed[0m
+[1;31mE (17131) esp_rmaker_core: esp_rmaker_report_node_config failed. Aborting!!![0m
+[0;32mI (17141) esp_insights: Insights metadata changed[0m
+[1;31mE (17261) esp-tls: [sock=58] select() timeout[0m
+[1;31mE (17261) transport_base: Failed to open a new connection: 32774[0m
+[1;31mE (17261) mqtt_client: Error transport connect[0m
+[0;33mW (17261) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (17291) lightstick_main: Status: mode=PROXIMITY color=#FF0000 batt=688mV (0%) free_heap=27012 min_heap=3864[0m
+[0;32mI (17871) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (17871) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (17871) NimBLE: disc_mode=2[0m
+[0;32mI (17871) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (17881) NimBLE: [0m
+
+[0;32mI (18931) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (18931) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (18931) NimBLE: disc_mode=2[0m
+[0;32mI (18931) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (18941) NimBLE: [0m
+
+[0;32mI (353) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (373) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (373) button: IoT Button Version: 4.2.3[0m
+[0;32mI (373) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (393) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb5b7c, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (413) wifi:config nano formatting: disabled[0m
+[0;32mI (423) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (433) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (443) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (453) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (463) wifi_init: udp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (473) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (493) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (493) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (503) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (503) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (503) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (513) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (523) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (523) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (523) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (533) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (543) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (563) heap_metrics: free:0x20ca0 lfb:0x1c000 min_free_ever:0x20c9c[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[0;32mI (563) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (573) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (583) app_insights: Failed to enabled insights command response[0m
+[0;32mI (593) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (593) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (603) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (613) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (623) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (683) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (683) wifi:enable tsf[0m
+[0;32mI (3093) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3103) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3113) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3133) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3273) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3273) wifi:security: WPA2-PSK, phy: bgn, rssi: -39[0m
+[0;32mI (3283) wifi:pm start, type: 1[0m
+
+[0;32mI (3283) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3293) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3303) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4423) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (4423) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4423) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4423) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4433) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4443) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4443) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4453) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4463) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4463) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4473) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4483) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4483) esp_https_server: Starting server[0m
+[0;32mI (4493) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4493) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (4503) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4513) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4513) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4523) esp_insights: Insights metadata changed[0m
+[0;33mW (4523) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4543) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4553) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (6623) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (14863) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (14863) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (14873) lightstick: Mode changed to MANUAL[0m
+[0;32mI (14883) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (14883) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (16653) mpu6050: >>> SHAKE DETECTED! (mag=0.37g, delta=0.86g)[0m
+[0;33mW (17433) esp-tls: Failed to open new connection in specified timeout[0m
+[1;31mE (17433) transport_base: Failed to open a new connection[0m
+[1;31mE (17433) mqtt_client: Error transport connect[0m
+[1;31mE (17433) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (17453) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (19113) mpu6050: >>> SHAKE DETECTED! (mag=11.31g, delta=10.19g)[0m
+[0;32mI (499) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (509) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (509) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (509) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (519) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (529) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (529) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (529) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (539) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (539) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (549) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (569) heap_metrics: free:0x20ca0 lfb:0x1c000 min_free_ever:0x20c9c[0m
+[0;32mI (569) esp_insights: =========================================[0m
+[0;32mI (569) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (579) esp_insights: =========================================[0m
+[1;31mE (579) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (589) app_insights: Failed to enabled insights command response[0m
+[0;32mI (599) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (599) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (599) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (609) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (619) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (619) esp_rmaker_local: Event 7[0m
+[0;32mI (629) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (669) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (669) wifi:enable tsf[0m
+[0;32mI (2129) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (2139) lightstick: Mode changed to MUSIC[0m
+[0;32mI (2139) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (2149) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (3079) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3089) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3089) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3099) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3399) mpu6050: >>> SHAKE DETECTED! (mag=3.83g, delta=2.73g)[0m
+[0;32mI (5219) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (5219) wifi:security: WPA2-PSK, phy: bgn, rssi: -47[0m
+[0;32mI (5229) wifi:pm start, type: 1[0m
+
+[0;32mI (5229) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (5239) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (5279) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (6269) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (6269) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (6269) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (6269) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (6279) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (6289) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (6289) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (6299) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (6309) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (6309) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (6319) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (6339) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (6349) esp_https_server: Starting server[0m
+[0;32mI (6349) esp_https_server: Server listening on port 8080[0m
+[0;32mI (6349) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (6359) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (6359) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (6369) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (6379) esp_insights: Insights metadata changed[0m
+[0;33mW (6379) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (6389) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (6409) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (6609) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (6659) lightstick: Mode changed to EVENT[0m
+[0;32mI (6659) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"EVENT","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (6669) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (7559) mpu6050: >>> SHAKE DETECTED! (mag=4.02g, delta=2.97g)[0m
+[0;32mI (8279) mpu6050: >>> SHAKE DETECTED! (mag=0.74g, delta=0.86g)[0m
+[0;32mI (8789) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (11069) mpu6050: >>> SHAKE DETECTED! (mag=1.94g, delta=0.81g)[0m
+[0;32mI (12629) mpu6050: >>> SHAKE DETECTED! (mag=3.19g, delta=2.06g)[0m
+[0;32mI (13469) mpu6050: >>> SHAKE DETECTED! (mag=1.67g, delta=0.84g)[0m
+[0;32mI (14239) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (14239) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (14239) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (14259) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (14709) lightstick: Boot complete, Wi-Fi connected, free heap=71576[0m
+[0;32mI (14709) esp_insights: Sending data to cloud[0m
+[0;32mI (14709) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=64340 min_heap=64212[0m
+[0;32mI (14719) esp_insights: Sending data to cloud[0m
+[0;32mI (15389) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (16039) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (16049) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (16049) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"1","Power":true,"Brightness":25,"Hue":0,"Saturation":100,"control_mode":"EVENT","personal_color":"#FF0000","event_color":"#FF0000","event_scene":0,"event_rev":8,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#FF0000","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"92d2d229","Type":1}}[0m
+[0;32mI (16089) esp_insights: Insights metadata changed[0m
+[0;32mI (16379) esp_rmaker_ota_using_topics: Subscribing to: node/epzXnX3MooxEztHdFqxmVU/otaurl[0m
+[0;32mI (17379) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (17379) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=0, rev=8[0m
+[0;32mI (17379) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"EVENT","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (18209) mpu6050: >>> SHAKE DETECTED! (mag=3.56g, delta=2.20g)[0m
+[0;32mI (21169) mpu6050: >>> SHAKE DETECTED! (mag=2.37g, delta=1.55g)[0m
+[0;32mI (21759) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (24719) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=74040 min_heap=51288[0m
+[0;32mI (25329) mpu6050: >>> SHAKE DETECTED! (mag=4.18g, delta=3.05g)[0m
+[0;32mI (28329) mpu6050: >>> SHAKE DETECTED! (mag=3.59g, delta=2.47g)[0m
+[0;32mI (30569) heap_metrics: free:0x1214c lfb:0xd800 min_free_ever:0xc858[0m
+[0;32mI (30569) wifi_metrics: rssi:-42 min_rssi_ever:-50[0m
+[0;32mI (34719) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=72416 min_heap=51288[0m
+[0;32mI (40689) mpu6050: >>> SHAKE DETECTED! (mag=3.44g, delta=2.53g)[0m
+[0;32mI (42289) mpu6050: >>> SHAKE DETECTED! (mag=2.47g, delta=1.50g)[0m
+[0;32mI (44719) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=72500 min_heap=51288[0m
+[0;33mW (51019) transport_base: Poll timeout or error, errno=Connection already in progress, fd=57, timeout_ms=10000[0m
+[1;31mE (51019) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (51019) mqtt_client: Error to resend data [0m
+[0;33mW (51029) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;33mW (51029) esp_rmaker_ota_using_topics: Disconnected while an OTA fetch was in flight. Abandoning it.[0m
+[0;32mI (54719) lightstick_main: Status: mode=EVENT color=#FF0000 batt=0mV (0%) free_heap=87168 min_heap=51288[0m
+[0;32mI (60569) heap_metrics: free:0x15538 lfb:0xd800 min_free_ever:0xc858[0m
+[0;32mI (60569) wifi_metrics: rssi:-46 min_rssi_ever:-50[0m
+[0;32mI (62029) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (63119) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (63119) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (63119) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (63119) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (63129) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (63139) BLE_INIT: Bluetooth MAC: 10:00:3b:d0:69:ca[0m
+[0;32mI (63149) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (63149) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (63149) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (63159) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (63159) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (63179) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/epzXnX3MooxEztHdFqxmVU/params/local: MQTT connect in progress[0m
+[0;32mI (63189) ble_prox: NimBLE synced (self_id=0x3BD069C8)[0m
+[0;32mI (63199) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (63199) NimBLE: disc_mode=2[0m
+[0;32mI (63209) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (63219) NimBLE: [0m
+
+[0;32mI (63219) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (63219) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (63229) NimBLE: duration=forever[0m
+[0;32mI (63229) NimBLE: [0m
+
+[0;32mI (63349) heap_metrics: free:0x850 lfb:0x600 min_free_ever:0x850[0m
+[0;32mI (63349) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (64289) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64289) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (64289) NimBLE: disc_mode=2[0m
+[0;32mI (64289) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (64299) NimBLE: [0m
+
+[0;32mI (64719) lightstick_main: Status: mode=PROXIMITY color=#FF0000 batt=0mV (0%) free_heap=7284 min_heap=2128[0m
+[0;32mI (64789) heap_metrics: free:0x21e8 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (64789) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (64789) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (64789) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (64799) transport_base: esp_tls_conn_write error, errno=Connection already in progress[0m
+[1;31mE (64799) mqtt_client: Writing failed: errno=119[0m
+[1;31mE (64809) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[1;31mE (64819) mqtt_client: MQTT connect failed[0m
+[0;32mI (64799) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (64829) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (64839) ble_prox: BLE Proximity IDLE[0m
+[0;33mW (64839) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (64849) lightstick: Mode changed to MANUAL[0m
+[0;32mI (64859) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;32mI (65719) mpu6050: >>> SHAKE DETECTED! (mag=1.84g, delta=0.74g)[0m
+[0;32mI (69439) mpu6050: >>> SHAKE DETECTED! (mag=2.11g, delta=1.09g)[0m
+[0;32mI (70279) mpu6050: >>> SHAKE DETECTED! (mag=2.66g, delta=1.55g)[0m
+[0;32mI (71119) mpu6050: >>> SHAKE DETECTED! (mag=2.40g, delta=1.27g)[0m
+[0;32mI (73719) mpu6050: >>> SHAKE DETECTED! (mag=3.23g, delta=2.36g)[0m
+[0;32mI (74719) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21588 min_heap=2128[0m
+[0;32mI (74719) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (74729) esp_insights: Sending data to cloud[0m
+[0;32mI (75249) heap_metrics: free:0x36a8 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (75249) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (75249) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (75259) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (75259) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (75269) esp-tls: Failed to open new connection[0m
+[1;31mE (75269) transport_base: Failed to open a new connection[0m
+[1;31mE (75279) mqtt_client: Error transport connect[0m
+[1;31mE (75279) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (75299) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (84729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=19900 min_heap=2128[0m
+[0;32mI (90569) heap_metrics: free:0x43dc lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (90569) wifi_metrics: rssi:-47 min_rssi_ever:-50[0m
+[0;32mI (94729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=17372 min_heap=2128[0m
+[1;31mE (95319) esp-tls: [sock=57] select() timeout[0m
+[1;31mE (95319) esp-tls: Failed to open new connection[0m
+[1;31mE (95319) transport_base: Failed to open a new connection[0m
+[1;31mE (95319) mqtt_client: Error transport connect[0m
+[1;31mE (95319) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (95339) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (104729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21484 min_heap=2128[0m
+[1;31mE (112349) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (112349) esp-tls: Failed to open new connection[0m
+[1;31mE (112349) transport_base: Failed to open a new connection[0m
+[1;31mE (112359) mqtt_client: Error transport connect[0m
+[1;31mE (112359) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (112379) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (114729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21636 min_heap=2128[0m
+[0;32mI (120569) heap_metrics: free:0x5404 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (120569) wifi_metrics: rssi:-44 min_rssi_ever:-50[0m
+[0;32mI (124729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21636 min_heap=2128[0m
+[1;31mE (134379) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (134379) esp-tls: Failed to open new connection[0m
+[1;31mE (134379) transport_base: Failed to open a new connection[0m
+[1;31mE (134389) mqtt_client: Error transport connect[0m
+[1;31mE (134389) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (134409) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (134729) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21668 min_heap=2128[0m
+[0;32mI (134729) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (134729) esp_insights: Sending data to cloud[0m
+[1;31mE (135569) mqtt_client: No PING_RESP, disconnected[0m
+[0;33mW (135569) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (144739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=20356 min_heap=2128[0m
+[0;32mI (150569) heap_metrics: free:0x4620 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (150569) wifi_metrics: rssi:-46 min_rssi_ever:-50[0m
+[0;32mI (154739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=18236 min_heap=2128[0m
+[1;31mE (155869) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (155869) esp-tls: Failed to open new connection[0m
+[1;31mE (155869) transport_base: Failed to open a new connection[0m
+[1;31mE (155879) mqtt_client: Error transport connect[0m
+[1;31mE (155879) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (155899) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (156869) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (156869) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (156869) mqtt_client: Error transport connect[0m
+[0;33mW (156869) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (158119) mpu6050: >>> SHAKE DETECTED! (mag=1.76g, delta=0.74g)[0m
+[0;32mI (164739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=20324 min_heap=2128[0m
+[1;31mE (173879) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (173879) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (173879) mqtt_client: Error transport connect[0m
+[0;33mW (173879) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (174739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=19912 min_heap=2128[0m
+[1;31mE (177879) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (177879) esp-tls: Failed to open new connection[0m
+[1;31mE (177879) transport_base: Failed to open a new connection[0m
+[1;31mE (177889) mqtt_client: Error transport connect[0m
+[1;31mE (177889) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (177909) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (180569) heap_metrics: free:0x5584 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (180569) wifi_metrics: rssi:-46 min_rssi_ever:-50[0m
+[0;32mI (184739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21764 min_heap=2128[0m
+[1;31mE (190889) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (190889) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (190889) mqtt_client: Error transport connect[0m
+[0;33mW (190889) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (194739) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=18644 min_heap=2128[0m
+[0;32mI (194739) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (194739) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/epzXnX3MooxEztHdFqxmVU/params/local: MQTT connect in progress[0m
+[0;32mI (194759) esp_insights: Sending data to cloud[0m
+[1;31mE (199909) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (199909) esp-tls: Failed to open new connection[0m
+[1;31mE (199909) transport_base: Failed to open a new connection[0m
+[1;31mE (199919) mqtt_client: Error transport connect[0m
+[1;31mE (199919) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (199939) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (204759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=20492 min_heap=2128[0m
+[1;31mE (207899) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (207899) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (207899) mqtt_client: Error transport connect[0m
+[0;33mW (207899) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (210549) mpu6050: >>> SHAKE DETECTED! (mag=3.99g, delta=3.00g)[0m
+[0;32mI (210569) heap_metrics: free:0x508c lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (210569) wifi_metrics: rssi:-43 min_rssi_ever:-50[0m
+[0;32mI (214759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=20620 min_heap=2128[0m
+[1;31mE (221939) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (221939) esp-tls: Failed to open new connection[0m
+[1;31mE (221939) transport_base: Failed to open a new connection[0m
+[1;31mE (221949) mqtt_client: Error transport connect[0m
+[1;31mE (221949) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (221969) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (223939) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (223939) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (223939) mqtt_client: Error transport connect[0m
+[0;33mW (223939) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (224759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21892 min_heap=2128[0m
+[0;32mI (234759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21768 min_heap=2128[0m
+[0;32mI (240569) heap_metrics: free:0x4d60 lfb:0xf80 min_free_ever:0x850[0m
+[0;32mI (240569) wifi_metrics: rssi:-40 min_rssi_ever:-50[0m
+[1;31mE (240949) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (240949) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (240949) mqtt_client: Error transport connect[0m
+[0;33mW (240949) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (243949) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (243949) esp-tls: Failed to open new connection[0m
+[1;31mE (243949) transport_base: Failed to open a new connection[0m
+[1;31mE (243959) mqtt_client: Error transport connect[0m
+[1;31mE (243959) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (243979) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (244759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=21892 min_heap=2128[0m
+[0;32mI (254759) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=18652 min_heap=2128[0m
+[0;32mI (254759) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (254759) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/epzXnX3MooxEztHdFqxmVU/params/local: MQTT connect in progress[0m
+[0;32mI (254779) esp_insights: Sending data to cloud[0m
+[1;31mE (260989) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (260989) esp-tls: Failed to open new connection[0m
+[1;31mE (260989) transport_base: Failed to open a new connection[0m
+[1;31mE (260999) mqtt_client: Error transport connect[0m
+[1;31mE (260999) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (261019) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (261989) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (261989) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (261989) mqtt_client: Error transport connect[0m
+[0;33mW (261989) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (262959) mpu6050: >>> SHAKE DETECTED! (mag=2.70g, delta=1.66g)[0m
+[0;32mI (373) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x70, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (373) button: IoT Button Version: 4.2.3[0m
+[0;32mI (373) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (373) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (383) pp: pp rom version: 9387209[0m
+[0;32mI (393) net80211: net80211 rom version: 9387209[0m
+[0;32mI (403) wifi:wifi driver task: 3fcb5b7c, prio:23, stack:6656, core=0[0m
+[0;32mI (413) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (413) wifi:wifi certification version: v7.0[0m
+[0;32mI (413) wifi:config NVS flash: enabled[0m
+[0;32mI (413) wifi:config nano formatting: disabled[0m
+[0;32mI (423) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (423) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (433) wifi:Init management short buffer num: 32[0m
+[0;32mI (433) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (443) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (443) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (443) wifi:Init static rx buffer num: 3[0m
+[0;32mI (453) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (453) wifi_init: accept mbox: 6[0m
+[0;32mI (453) wifi_init: tcpip mbox: 32[0m
+[0;32mI (463) wifi_init: udp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp mbox: 6[0m
+[0;32mI (463) wifi_init: tcp tx win: 5760[0m
+[0;32mI (473) wifi_init: tcp rx win: 5760[0m
+[0;32mI (473) wifi_init: tcp mss: 1440[0m
+[0;32mI (473) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (483) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (493) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (503) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (503) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (503) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (503) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (513) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (523) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (523) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (523) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (533) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (533) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (543) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (563) heap_metrics: free:0x20ca0 lfb:0x1c000 min_free_ever:0x20c9c[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[0;32mI (563) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (573) esp_insights: =========================================[0m
+[1;31mE (573) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (583) app_insights: Failed to enabled insights command response[0m
+[0;32mI (593) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (593) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (603) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (603) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (613) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (613) esp_rmaker_local: Event 7[0m
+[0;32mI (623) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (663) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (663) wifi:enable tsf[0m
+[0;32mI (3083) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3083) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3133) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4133) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (4153) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4153) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6563) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8983) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8983) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8993) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (9993) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (10013) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10013) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12423) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14843) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14843) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (14883) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (14913) wifi:state: assoc -> run (0x10)[0m
+[0;33mW (15673) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15673) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15673) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=125648 min_heap=123300[0m
+[0;32mI (18013) wifi:state: run -> init (0xf00)[0m
+[0;32mI (18023) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (18023) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (20433) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (22853) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (22853) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (22883) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (22903) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (25683) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=125656 min_heap=120016[0m
+[0;32mI (26003) wifi:state: run -> init (0xf00)[0m
+[0;32mI (26013) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (26013) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (26873) mpu6050: >>> SHAKE DETECTED! (mag=2.71g, delta=1.77g)[0m
+[0;32mI (28423) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (29873) mpu6050: >>> SHAKE DETECTED! (mag=2.76g, delta=1.97g)[0m
+[0;32mI (30843) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (30843) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (30853) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (30863) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (31023) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (31023) wifi:security: WPA2-PSK, phy: bgn, rssi: -38[0m
+[0;32mI (31023) wifi:pm start, type: 1[0m
+
+[0;32mI (31023) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (31033) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (31113) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (32113) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (32113) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (32113) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (32113) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (32123) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (32133) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (32133) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (32143) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (32153) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (32153) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (32163) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (32173) esp_https_server: Starting server[0m
+[0;32mI (32183) esp_https_server: Server listening on port 8080[0m
+[0;32mI (32183) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (32193) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (32193) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (32203) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (32203) heap_metrics: free:0x18148 lfb:0x17000 min_free_ever:0x180f0[0m
+[0;32mI (32213) wifi_metrics: rssi:-31 min_rssi_ever:-50[0m
+[0;32mI (32213) esp_insights: Insights metadata changed[0m
+[0;33mW (32223) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (32233) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (32253) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (35683) lightstick: Boot complete, Wi-Fi connected, free heap=99056[0m
+[0;32mI (35683) esp_insights: Sending data to cloud[0m
+[0;33mW (35683) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (35693) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (35713) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=6mV (0%) free_heap=91828 min_heap=91700[0m
+[1;31mE (39113) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (39113) esp-tls: Failed to open new connection[0m
+[1;31mE (39113) transport_base: Failed to open a new connection[0m
+[1;31mE (39123) mqtt_client: Error transport connect[0m
+[1;31mE (39123) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (39143) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (42113) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (42113) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (42113) mqtt_client: Error transport connect[0m
+[0;33mW (42113) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (45713) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=34mV (0%) free_heap=94188 min_heap=87556[0m
+[0;32mI (3143) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3153) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4153) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4163) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4163) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (5903) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (5943) lightstick: Mode changed to MUSIC[0m
+[0;32mI (5943) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (5953) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (6573) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (7073) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (7083) lightstick: Mode changed to EVENT[0m
+[0;32mI (7083) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"EVENT","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (7093) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (8173) mode_mgr: Mode change: EVENT -> PROXIMITY[0m
+[0;32mI (8173) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (8183) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (8183) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (8193) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (8993) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8993) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (9013) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (10013) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (10023) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10023) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (10333) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (10333) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (10343) lightstick: Mode changed to MANUAL[0m
+[0;32mI (10343) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (10353) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (12433) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14853) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (14853) wifi:state: init -> auth (0xb0)[0m
+[0;33mW (15733) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15733) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15733) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=268mV (0%) free_heap=124872 min_heap=122832[0m
+[0;32mI (15863) wifi:state: auth -> init (0x200)[0m
+[0;32mI (15873) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15873) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (17843) mpu6050: >>> SHAKE DETECTED! (mag=1.90g, delta=0.72g)[0m
+[0;32mI (18283) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18803) mpu6050: >>> SHAKE DETECTED! (mag=2.01g, delta=0.93g)[0m
+[0;32mI (20703) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20703) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (21713) wifi:state: auth -> init (0x200)[0m
+[0;32mI (21723) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21723) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (24133) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (25743) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=30mV (0%) free_heap=124664 min_heap=122832[0m
+[0;32mI (26553) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (26553) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (27563) wifi:state: auth -> init (0x200)[0m
+[0;32mI (27573) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (27573) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (29983) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (32403) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (32403) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (32413) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (32423) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (32543) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (32543) wifi:security: WPA2-PSK, phy: bgn, rssi: -43[0m
+[0;32mI (32543) wifi:pm start, type: 1[0m
+
+[0;32mI (32553) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (32553) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (32683) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (33613) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (33613) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (33613) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (33613) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (33623) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (33633) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (33633) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (33643) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (33653) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (33653) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (33663) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (33673) esp_https_server: Starting server[0m
+[0;32mI (33683) esp_https_server: Server listening on port 8080[0m
+[0;32mI (33683) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (33683) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (33693) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (33703) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (33703) heap_metrics: free:0x17d84 lfb:0x17000 min_free_ever:0x17d40[0m
+[0;32mI (33713) wifi_metrics: rssi:-42 min_rssi_ever:-50[0m
+[0;32mI (33713) esp_insights: Insights metadata changed[0m
+[0;33mW (33723) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (33733) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (33753) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (35743) lightstick: Boot complete, Wi-Fi connected, free heap=97428[0m
+[0;32mI (35743) esp_insights: Sending data to cloud[0m
+[0;33mW (35743) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (35753) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (35773) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=90444 min_heap=90300[0m
+[1;31mE (40703) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (40703) esp-tls: Failed to open new connection[0m
+[1;31mE (40703) transport_base: Failed to open a new connection[0m
+[1;31mE (40713) mqtt_client: Error transport connect[0m
+[1;31mE (40713) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (40733) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (42703) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (42703) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (42703) mqtt_client: Error transport connect[0m
+[0;33mW (42703) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (45773) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=93336 min_heap=86920[0m
+[0;32mI (55773) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=91220 min_heap=86920[0m
+[1;31mE (59713) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (59713) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (59713) mqtt_client: Error transport connect[0m
+[0;33mW (59723) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (60613) heap_metrics: free:0x164e0 lfb:0x15000 min_free_ever:0x15388[0m
+[0;32mI (60613) wifi_metrics: rssi:-44 min_rssi_ever:-50[0m
+[1;31mE (62713) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (62713) esp-tls: Failed to open new connection[0m
+[1;31mE (62713) transport_base: Failed to open a new connection[0m
+[1;31mE (62723) mqtt_client: Error transport connect[0m
+[1;31mE (62723) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (62743) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (62823) mpu6050: >>> SHAKE DETECTED! (mag=3.18g, delta=2.17g)[0m
+[0;32mI (65773) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=93332 min_heap=86920[0m
+[1;31mE (67903) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (67903) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (67903) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[0;33mW (67903) mpu6050: MPU6050 I2C read failed: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67953) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (67953) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (67953) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (67993) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (67993) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (67993) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68033) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68033) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68033) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68073) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68073) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68073) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68113) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68113) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68113) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68153) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68153) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68153) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68193) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68193) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68193) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68233) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68233) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68233) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68273) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68273) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68273) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68313) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68313) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68313) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68353) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68353) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68353) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68393) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68393) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68393) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68433) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68433) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68433) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68473) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68473) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68473) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68513) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68513) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68513) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68553) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68553) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68553) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68593) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68593) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68593) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68633) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68633) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68633) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68673) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68673) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68673) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68713) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68713) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68713) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68753) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68753) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68753) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68793) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68793) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68793) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68833) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68833) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68833) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68873) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68873) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68873) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68913) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68913) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68913) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68953) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68953) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68953) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (68993) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (68993) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (68993) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69033) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69033) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69033) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69073) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69073) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69073) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69113) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69113) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69113) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69153) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69153) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69153) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69193) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69193) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69193) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69233) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69233) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69233) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69273) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69273) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69273) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69313) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69313) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69313) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69353) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69353) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69353) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69393) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69393) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69393) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69433) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69433) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69433) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69473) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69473) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69473) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69513) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69513) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69513) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69553) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69553) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69553) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69593) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69593) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69593) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69633) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69633) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69633) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69673) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69673) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69673) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69723) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69723) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69723) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69763) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69763) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69763) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69803) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69803) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69803) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69843) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69843) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69843) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69883) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69883) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69883) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (69923) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69923) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69923) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[0;33mW (69923) mpu6050: MPU6050 I2C read failed: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69973) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (69973) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (69973) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70013) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70013) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70013) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70053) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70053) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70053) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70093) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70093) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70093) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70133) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70133) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70133) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70173) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70173) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70173) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70213) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70213) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70213) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70253) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70253) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70253) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70293) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70293) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70293) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70333) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70333) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70333) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70373) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70373) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70373) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70413) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70413) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70413) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70453) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70453) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70453) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70493) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70493) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70493) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70533) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70533) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70533) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70573) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70573) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70573) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70613) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70613) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70613) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70653) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70653) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70653) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70693) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70693) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70693) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70733) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70733) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70733) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70773) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70773) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70773) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70813) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70813) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70813) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70853) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70853) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70853) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70893) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70893) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70893) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70933) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70933) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70933) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (70973) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (70973) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (70973) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71013) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71013) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71013) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71053) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71053) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71053) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71093) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71093) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71093) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71133) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71133) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71133) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71173) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71173) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71173) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71213) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71213) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71213) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71253) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71253) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71253) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71293) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71293) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71293) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71343) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71343) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71343) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71383) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71383) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71383) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71423) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71423) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71423) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71463) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71463) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71463) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71503) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71503) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71503) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71543) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71543) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71543) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71583) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71583) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71583) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71623) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71623) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71623) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71663) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71663) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71663) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71703) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71703) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71703) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71743) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71743) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71743) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71783) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71783) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71783) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71823) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71823) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71823) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71863) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71863) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71863) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71903) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71903) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71903) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (71943) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71943) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71943) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[0;33mW (71943) mpu6050: MPU6050 I2C read failed: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71993) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (71993) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (71993) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72033) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72033) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72033) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72073) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72073) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72073) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72113) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72113) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72113) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72153) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72153) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72153) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72193) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72193) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72193) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72233) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72233) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72233) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72273) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72273) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72273) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72313) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72313) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72313) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72363) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72363) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72363) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72403) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72403) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72403) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72443) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72443) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72443) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72483) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72483) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72483) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72523) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72523) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72523) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72563) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72563) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72563) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72603) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72603) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72603) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72643) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72643) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72643) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72683) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72683) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72683) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72723) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72723) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72723) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72763) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72763) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72763) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72803) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72803) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72803) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72843) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72843) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72843) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72883) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72883) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72883) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72923) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72923) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72923) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (72963) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (72963) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (72963) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73003) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73003) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73003) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73043) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73043) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73043) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73083) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73083) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73083) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73123) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73123) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73123) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73163) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73163) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73163) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73203) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73203) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73203) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73243) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73243) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73243) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73283) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73283) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73283) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73323) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73323) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73323) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73363) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73363) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73363) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73403) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73403) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73403) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73443) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73443) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73443) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73483) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73483) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73483) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73523) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73523) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73523) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73563) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73563) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73563) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73603) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73603) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73603) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73643) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73643) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73643) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73683) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73683) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73683) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73723) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73723) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73723) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73763) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73763) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73763) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73803) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73803) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73803) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[1;31mE (73843) i2c.master: I2C transaction unexpected nack detected[0m
+[1;31mE (73843) i2c.master: s_i2c_synchronous_transaction(945): I2C transaction failed[0m
+[1;31mE (73843) i2c.master: i2c_master_transmit_receive(1248): I2C transaction failed[0m
+[0;32mI (363) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (363) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (373) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (393) wifi:wifi driver task: 3fcb4b3c, prio:23, stack:6656, core=0[0m
+[0;32mI (403) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (403) wifi:wifi certification version: v7.0[0m
+[0;32mI (403) wifi:config NVS flash: enabled[0m
+[0;32mI (403) wifi:config nano formatting: disabled[0m
+[0;32mI (413) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (413) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (423) wifi:Init management short buffer num: 32[0m
+[0;32mI (423) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (433) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (433) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (433) wifi:Init static rx buffer num: 3[0m
+[0;32mI (443) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (443) wifi_init: accept mbox: 6[0m
+[0;32mI (443) wifi_init: tcpip mbox: 32[0m
+[0;32mI (453) wifi_init: udp mbox: 6[0m
+[0;32mI (453) wifi_init: tcp mbox: 6[0m
+[0;32mI (453) wifi_init: tcp tx win: 5760[0m
+[0;32mI (463) wifi_init: tcp rx win: 5760[0m
+[0;32mI (463) wifi_init: tcp mss: 1440[0m
+[0;32mI (463) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (473) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (483) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (483) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (493) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (493) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (493) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (503) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (513) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (513) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (513) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (523) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (523) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (533) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (553) heap_metrics: free:0x21ce0 lfb:0x1c000 min_free_ever:0x21cdc[0m
+[0;32mI (553) esp_insights: =========================================[0m
+[0;32mI (553) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (563) esp_insights: =========================================[0m
+[1;31mE (563) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (573) app_insights: Failed to enabled insights command response[0m
+[0;32mI (583) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (583) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (593) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (593) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (603) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (603) esp_rmaker_local: Event 7[0m
+[0;32mI (613) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (653) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (673) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (673) wifi:enable tsf[0m
+[0;32mI (3083) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3083) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3103) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3133) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (6233) wifi:state: run -> init (0xf00)[0m
+[0;32mI (6243) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6243) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (8653) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (11073) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (11073) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (12083) wifi:state: auth -> init (0x200)[0m
+[0;32mI (12093) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (12093) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14503) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;33mW (15673) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15673) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15673) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=5842mV (100%) free_heap=129968 min_heap=124508[0m
+[0;32mI (16923) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16923) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (16933) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (16943) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (17053) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (17053) wifi:security: WPA2-PSK, phy: bgn, rssi: -45[0m
+[0;32mI (17053) wifi:pm start, type: 1[0m
+
+[0;32mI (17053) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (17063) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (17123) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (18093) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (18093) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (18093) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (18093) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (18103) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (18113) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (18113) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (18123) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (18133) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (18133) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (18143) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (18153) esp_https_server: Starting server[0m
+[0;32mI (18163) esp_https_server: Server listening on port 8080[0m
+[0;32mI (18163) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (18163) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (18173) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (18183) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (18183) esp_insights: Insights metadata changed[0m
+[0;33mW (18193) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (18203) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (18223) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (19113) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (21533) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (21533) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (21533) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (21553) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (21873) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (21883) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (21883) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"1","Power":true,"Brightness":25,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","event_color":"#FF0000","event_scene":0,"event_rev":8,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#FF0000","battery_level":65},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"92d2d229","Type":1}}[0m
+[0;32mI (21923) esp_rmaker_ota_using_topics: Subscribing to: node/epzXnX3MooxEztHdFqxmVU/otaurl[0m
+[0;32mI (25683) lightstick: Boot complete, Wi-Fi connected, free heap=89392[0m
+[0;32mI (25683) esp_insights: Sending data to cloud[0m
+[0;32mI (25703) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=5842mV (100%) free_heap=78176 min_heap=70564[0m
+[0;32mI (25703) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":100}}[0m
+[0;32mI (26553) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (26863) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (26863) mode_mgr: Cached Event sequence (3 colors, rev=8) while in MANUAL[0m
+[0;33mW (26863) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (26873) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (26873) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","shake_enabled":false,"active_color":"#FF0000","battery_level":100}}[0m
+[0;32mI (26933) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (30553) heap_metrics: free:0x13f10 lfb:0x12000 min_free_ever:0x113a4[0m
+[0;32mI (30553) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (34143) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (35703) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=58mV (0%) free_heap=81208 min_heap=67280[0m
+[0;32mI (35703) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (36383) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (41323) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[1;31mE (41383) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (41383) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (41393) protocomm_httpd: Data handler failed[0m
+[0;33mW (41393) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (41413) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (41423) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (41423) protocomm_httpd: Data handler failed[0m
+[0;33mW (41423) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (41473) protocomm_httpd: Closing session with ID: 172208438[0m
+[0;33mW (41953) protocomm_httpd: Closing session with ID: 2801166109[0m
+[0;33mW (42393) protocomm_httpd: Closing session with ID: 2145123342[0m
+[1;31mE (42393) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (42393) security1: Session setup error 259[0m
+[1;31mE (42393) protocomm_httpd: Data handler failed[0m
+[0;33mW (42403) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (42413) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (42423) protocomm_httpd: Closing session with ID: 362519478[0m
+[1;31mE (42423) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (42423) security1: Session setup error 259[0m
+[1;31mE (42423) protocomm_httpd: Data handler failed[0m
+[0;33mW (42433) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (42443) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (42453) protocomm_httpd: Closing session with ID: 976545481[0m
+[1;31mE (42453) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (42453) security1: Session setup error 259[0m
+[1;31mE (42463) protocomm_httpd: Data handler failed[0m
+[0;33mW (42463) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (42473) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (42483) protocomm_httpd: Closing session with ID: 3122567284[0m
+[1;31mE (42483) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (42483) security1: Session setup error 259[0m
+[1;31mE (42493) protocomm_httpd: Data handler failed[0m
+[0;33mW (42493) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (42503) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (45713) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=1646mV (83%) free_heap=80324 min_heap=67280[0m
+[0;32mI (45713) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":83}}[0m
+[0;32mI (53783) esp_rmaker_param: Received params: {"Lightstick":{"Name":"2"}}[0m
+[0;32mI (53783) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (53803) esp_rmaker_param: Reporting params: {"Lightstick":{"Name":"2"}}[0m
+[0;32mI (55723) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=0mV (0%) free_heap=80276 min_heap=67280[0m
+[0;32mI (55723) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (57893) protocomm_httpd: Closing session with ID: 1512239385[0m
+[0;33mW (58323) protocomm_httpd: Closing session with ID: 511534083[0m
+[0;33mW (58753) protocomm_httpd: Closing session with ID: 2778428150[0m
+[1;31mE (58763) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (58763) security1: Session setup error 259[0m
+[1;31mE (58763) protocomm_httpd: Data handler failed[0m
+[0;33mW (58763) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (58773) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (58843) protocomm_httpd: Closing session with ID: 2043051790[0m
+[1;31mE (58843) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (58843) security1: Session setup error 259[0m
+[1;31mE (58843) protocomm_httpd: Data handler failed[0m
+[0;33mW (58853) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (58853) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (58863) protocomm_httpd: Closing session with ID: 4282806116[0m
+[1;31mE (58863) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (58873) security1: Session setup error 259[0m
+[1;31mE (58873) protocomm_httpd: Data handler failed[0m
+[0;33mW (58883) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (58883) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (58903) protocomm_httpd: Closing session with ID: 421959758[0m
+[1;31mE (58903) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (58903) security1: Session setup error 259[0m
+[1;31mE (58913) protocomm_httpd: Data handler failed[0m
+[0;33mW (58913) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (58923) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (60033) esp_rmaker_param: Received params: {"Lightstick":{"shake_enabled":true}}[0m
+[0;32mI (60033) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (60033) rmaker_adp: Write via Cloud: shake_enabled[0m
+[0;32mI (60053) esp_rmaker_param: Reporting params: {"Lightstick":{"shake_enabled":true}}[0m
+[0;32mI (60553) heap_metrics: free:0x13064 lfb:0x10000 min_free_ever:0x106d0[0m
+[0;32mI (60553) wifi_metrics: rssi:-40 min_rssi_ever:-50[0m
+[0;32mI (65733) lightstick_main: Status: mode=MANUAL color=#FF0000 batt=3510mV (0%) free_heap=79484 min_heap=67280[0m
+[0;32mI (509) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|10003BD069C8[0m
+[0;32mI (509) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (509) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (509) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (519) esp_rmaker_node: Node ID ----- epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (529) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (529) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (529) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (539) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (539) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (549) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (569) heap_metrics: free:0x20ca0 lfb:0x1c000 min_free_ever:0x20c9c[0m
+[0;32mI (569) esp_insights: =========================================[0m
+[0;32mI (569) esp_insights: Insights enabled for Node ID epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (579) esp_insights: =========================================[0m
+[1;31mE (579) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (589) app_insights: Failed to enabled insights command response[0m
+[0;32mI (599) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (599) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (599) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (609) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (619) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (619) esp_rmaker_local: Event 7[0m
+[0;32mI (629) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (669) wifi:mode : sta (10:00:3b:d0:69:c8)[0m
+[0;32mI (669) wifi:enable tsf[0m
+[0;32mI (1639) mpu6050: >>> SHAKE DETECTED! (mag=4.46g, delta=3.36g)[0m
+[0;32mI (1639) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (1649) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","shake_enabled":true,"active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (1659) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (2389) mpu6050: >>> SHAKE DETECTED! (mag=1.79g, delta=0.70g)[0m
+[0;32mI (2389) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (2399) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","shake_enabled":true,"active_color":"#00FF00","battery_level":0}}[0m
+[0;33mW (2409) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (3089) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3089) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3099) mpu6050: >>> SHAKE DETECTED! (mag=1.86g, delta=1.03g)[0m
+[0;32mI (3099) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (3159) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","shake_enabled":true,"active_color":"#00FFFF","battery_level":0}}[0m
+[0;33mW (3159) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (3809) mpu6050: >>> SHAKE DETECTED! (mag=0.99g, delta=1.00g)[0m
+[0;32mI (3809) mode_mgr: Manual color -> preset #4 (hue=280)[0m
+[0;32mI (3819) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","shake_enabled":true,"active_color":"#AA00FF","battery_level":0}}[0m
+[0;33mW (3829) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (4089) wifi:state: auth -> init (0x200)[0m
+[0;32mI (4099) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4099) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (4559) mpu6050: >>> SHAKE DETECTED! (mag=1.01g, delta=0.95g)[0m
+[0;32mI (4559) mode_mgr: Manual color -> preset #0 (hue=0)[0m
+[0;32mI (4569) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":0,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FF0000","shake_enabled":true,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (4579) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (5269) mpu6050: >>> SHAKE DETECTED! (mag=0.99g, delta=1.18g)[0m
+[0;32mI (5269) mode_mgr: Manual color -> preset #1 (hue=38)[0m
+[0;32mI (5279) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"MANUAL","personal_color":"#FFA100","shake_enabled":true,"active_color":"#FFA100","battery_level":0}}[0m
+[0;33mW (5289) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (6509) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6539) mpu6050: >>> SHAKE DETECTED! (mag=2.59g, delta=1.20g)[0m
+[0;32mI (6539) mode_mgr: Manual color -> preset #2 (hue=120)[0m
+[0;32mI (6549) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FF00","shake_enabled":true,"active_color":"#00FF00","battery_level":0}}[0m
+[0;33mW (6559) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (7449) mpu6050: >>> SHAKE DETECTED! (mag=1.97g, delta=1.12g)[0m
+[0;32mI (7449) mode_mgr: Manual color -> preset #3 (hue=180)[0m
+[0;32mI (7459) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","shake_enabled":true,"active_color":"#00FFFF","battery_level":0}}[0m
+[0;33mW (7469) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (8929) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (8929) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8939) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (8959) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (12049) wifi:state: run -> init (0xf00)[0m
+[0;32mI (12059) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (12059) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (14469) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;33mW (15679) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15679) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15679) lightstick_main: Status: mode=MANUAL color=#00FFFF batt=0mV (0%) free_heap=124588 min_heap=118924[0m
+[0;32mI (16889) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16889) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (16899) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (16909) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (17059) wifi:connected with IMC Lab, aid = 5, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (17069) wifi:security: WPA2-PSK, phy: bgn, rssi: -39[0m
+[0;32mI (17069) wifi:pm start, type: 1[0m
+
+[0;32mI (17069) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (17079) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (17089) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (18239) app_wifi: Connected with IP Address:192.168.110.2[0m
+[0;32mI (18239) esp_netif_handlers: sta ip: 192.168.110.2, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (18239) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (18239) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (18249) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (18259) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (18259) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (18269) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (18279) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (18279) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (18289) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (18299) esp_https_server: Starting server[0m
+[0;32mI (18309) esp_https_server: Server listening on port 8080[0m
+[0;32mI (18309) esp_rmaker_local: esp_local_ctrl service started with name : epzXnX3MooxEztHdFqxmVU[0m
+[0;32mI (18309) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (18319) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (18329) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (18329) esp_insights: Insights metadata changed[0m
+[0;33mW (18339) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (18349) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (18369) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/epzXnX3MooxEztHdFqxmVU/diagnostics/from-node: MQTT connect in progress[0m

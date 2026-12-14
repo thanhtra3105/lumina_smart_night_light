@@ -1,0 +1,761 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com11'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xf (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038a5e6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x3094
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 11 2026 00:20:13[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (25) boot: efuse block revision: v1.3[0m
+[0;32mI (29) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (32) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32c3: SPI Flash Size : 4MB[0m
+[0;32mI (40) boot: Enabling RNG early entropy source...[0m
+[0;32mI (44) boot: Partition Table:[0m
+[0;32mI (47) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (53) boot:  0 sec_cert         unknown          3f 06 0000d000 00003000[0m
+[0;32mI (60) boot:  1 nvs              WiFi data        01 02 00010000 00006000[0m
+[0;32mI (66) boot:  2 otadata          OTA data         01 00 00016000 00002000[0m
+[0;32mI (73) boot:  3 phy_init         RF data          01 01 00018000 00001000[0m
+[0;32mI (79) boot:  4 ota_0            OTA app          00 10 00020000 001e0000[0m
+[0;32mI (86) boot:  5 ota_1            OTA app          00 11 00200000 001e0000[0m
+[0;32mI (92) boot:  6 fctry            WiFi data        01 02 003e0000 00006000[0m
+[0;32mI (99) boot:  7 coredump         Unknown data     01 03 003e6000 00010000[0m
+[0;32mI (105) boot: End of partition table[0m
+[0;32mI (109) esp_image: segment 0: paddr=00020020 vaddr=3c130020 size=601b4h (393652) map[0m
+[0;32mI (179) esp_image: segment 1: paddr=000801dc vaddr=3fc9b200 size=03774h ( 14196) load[0m
+[0;32mI (182) esp_image: segment 2: paddr=00083958 vaddr=40380000 size=0c6c0h ( 50880) load[0m
+[0;32mI (192) esp_image: segment 3: paddr=00090020 vaddr=42000020 size=1290c0h (1216704) map[0m
+[0;32mI (386) esp_image: segment 4: paddr=001b90e8 vaddr=4038c6c0 size=0eadch ( 60124) load[0m
+[0;32mI (398) esp_image: segment 5: paddr=001c7bcc vaddr=5000188c size=00020h (    32) load[0m
+[0;32mI (406) boot: Loaded app from partition at offset 0x20000[0m
+[0;32mI (406) boot: Disabling RNG early entropy source...[0m
+[0;32mI (416) cpu_start: Unicore app[0m
+[0;32mI (425) cpu_start: Pro cpu start user code[0m
+[0;32mI (425) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (425) app_init: Application information:[0m
+[0;32mI (425) app_init: Project name:     lightstick[0m
+[0;32mI (429) app_init: App version:      1.0.1[0m
+[0;32mI (433) app_init: Compile time:     Dec 13 2026 19:11:57[0m
+[0;32mI (438) app_init: ELF file SHA256:  1d317d2ec...[0m
+[0;32mI (442) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (446) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (450) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (454) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (458) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (464) heap_init: At 3FCA6B70 len 00019490 (101 KiB): RAM[0m
+[0;32mI (469) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (475) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (481) heap_init: At 500018AC len 0000073C (1 KiB): RTCRAM[0m
+[0;32mI (488) spi_flash: detected chip: generic[0m
+[0;32mI (490) spi_flash: flash io: dio[0m
+[0;32mI (494) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (500) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (506) esp_core_dump_flash: Init core dump to flash[0m
+[0;32mI (511) esp_core_dump_flash: Found partition 'coredump' @ 3e6000 65536 bytes[0m
+[0;32mI (529) coexist: coex firmware version: b0bcc39[0m
+[0;32mI (530) coexist: coexist rom version 9387209[0m
+[0;32mI (530) main_task: Started on CPU0[0m
+[0;32mI (530) main_task: Calling app_main()[0m
+[0;32mI (530) lightstick_main: === Smart Lightstick ESP32-C3 MVP Starting ===[0m
+[0;32mI (540) pm: Frequency switching config: CPU_MAX: 80, APB_MAX: 80, APB_MIN: 10, Light sleep: ENABLED[0m
+[0;32mI (550) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (550) settings_store: Loaded settings: mode=3 power=1 bright=25[0m
+[0;32mI (560) mode_mgr: Mode manager ready: mode=MUSIC power=1 bright=25[0m
+[0;32mI (560) batt_adc: Battery ADC ready on GPIO3 (ADC1_CH3, divider=2.00x)[0m
+[0;32mI (570) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (570) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (580) button: IoT Button Version: 4.2.3[0m
+[0;32mI (580) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (590) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (600) pp: pp rom version: 9387209[0m
+[0;32mI (600) net80211: net80211 rom version: 9387209[0m
+[0;32mI (620) wifi:wifi driver task: 3fcb492c, prio:23, stack:6656, core=0[0m
+[0;32mI (630) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (630) wifi:wifi certification version: v7.0[0m
+[0;32mI (630) wifi:config NVS flash: enabled[0m
+[0;32mI (630) wifi:config nano formatting: disabled[0m
+[0;32mI (630) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (640) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (640) wifi:Init management short buffer num: 32[0m
+[0;32mI (640) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (650) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (650) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (660) wifi:Init static rx buffer num: 3[0m
+[0;32mI (660) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (670) wifi_init: accept mbox: 6[0m
+[0;32mI (670) wifi_init: tcpip mbox: 32[0m
+[0;32mI (670) wifi_init: udp mbox: 6[0m
+[0;32mI (670) wifi_init: tcp mbox: 6[0m
+[0;32mI (680) wifi_init: tcp tx win: 5760[0m
+[0;32mI (680) wifi_init: tcp rx win: 5760[0m
+[0;32mI (680) wifi_init: tcp mss: 1440[0m
+[0;32mI (680) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (690) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (700) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (710) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|ACEBE66D9E74[0m
+[0;32mI (710) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (710) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (710) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (720) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (730) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (730) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (730) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (740) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (740) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (750) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (770) heap_metrics: free:0x21f48 lfb:0x1c000 min_free_ever:0x21f44[0m
+[0;32mI (770) esp_insights: =========================================[0m
+[0;32mI (770) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (780) esp_insights: =========================================[0m
+[1;31mE (780) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (790) app_insights: Failed to enabled insights command response[0m
+[0;32mI (800) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (800) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (810) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (810) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (820) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (830) esp_rmaker_local: Event 7[0m
+[0;32mI (830) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (870) wifi:mode : sta (ac:eb:e6:6d:9e:74)[0m
+[0;32mI (880) wifi:enable tsf[0m
+[0;32mI (3290) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3290) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3350) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (4350) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (4360) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (4360) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (6770) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (9190) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9190) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10200) wifi:state: auth -> init (0x200)[0m
+[0;32mI (10210) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (10210) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (12620) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (15040) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15040) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (15070) wifi:state: auth -> assoc (0x0)[0m
+[0;33mW (15890) app_wifi: Wi-Fi connection timed out; continuing in offline mode[0m
+[0;33mW (15890) lightstick_main: Wi-Fi not connected (ESP_ERR_TIMEOUT); offline modes (Manual/Proximity) remain active[0m
+[0;32mI (15890) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=326mV (0%) free_heap=130836 min_heap=130436[0m
+[0;32mI (16070) wifi:state: assoc -> init (0x400)[0m
+[0;32mI (16080) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (16080) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (18490) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (20910) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (20910) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (20920) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (20950) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (24040) wifi:state: run -> init (0xf00)[0m
+[0;32mI (24050) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (24050) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (25900) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=478mV (0%) free_heap=130592 min_heap=125124[0m
+[0;32mI (26460) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (28880) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (28880) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (29890) wifi:state: auth -> init (0x200)[0m
+[0;32mI (29900) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (29900) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (32310) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (34730) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (34730) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (35740) wifi:state: auth -> init (0x200)[0m
+[0;32mI (35750) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (35750) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (35900) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=640mV (0%) free_heap=130588 min_heap=125124[0m
+[0;32mI (38160) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (40580) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (40580) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (40590) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (40620) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (43720) wifi:state: run -> init (0xf00)[0m
+[0;32mI (43730) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (43730) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (45900) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=734mV (0%) free_heap=130460 min_heap=124992[0m
+[0;32mI (46140) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (48560) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (48560) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (48650) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (48670) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (51770) wifi:state: run -> init (0xf00)[0m
+[0;32mI (51780) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (51780) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (54190) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (55900) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=942mV (0%) free_heap=130480 min_heap=124976[0m
+[0;32mI (56610) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (56610) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56620) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (56650) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (59750) wifi:state: run -> init (0xf00)[0m
+[0;32mI (59760) wifi:new:<11,0>, old:<11,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (59760) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (62170) app_wifi: Disconnected. Connecting to the AP again...[0m
+[0;32mI (353) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (363) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (373) pp: pp rom version: 9387209[0m
+[0;32mI (373) net80211: net80211 rom version: 9387209[0m
+[0;32mI (383) wifi:wifi driver task: 3fcb492c, prio:23, stack:6656, core=0[0m
+[0;32mI (393) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (393) wifi:wifi certification version: v7.0[0m
+[0;32mI (393) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (413) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (423) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (443) wifi_init: accept mbox: 6[0m
+[0;32mI (443) wifi_init: tcpip mbox: 32[0m
+[0;32mI (443) wifi_init: udp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (453) wifi_init: tcp mss: 1440[0m
+[0;32mI (453) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (473) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|ACEBE66D9E74[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (483) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (503) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (513) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (543) heap_metrics: free:0x21f48 lfb:0x1c000 min_free_ever:0x21f44[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[0;32mI (543) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (553) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (563) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (573) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (583) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (593) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (603) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (ac:eb:e6:6d:9e:74)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3063) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3063) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3073) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3093) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3233) wifi:connected with IMC Lab, aid = 9, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3233) wifi:security: WPA2-PSK, phy: bgn, rssi: -38[0m
+[0;32mI (3233) wifi:pm start, type: 1[0m
+
+[0;32mI (3233) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3243) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3313) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4303) app_wifi: Connected with IP Address:192.168.110.199[0m
+[0;32mI (4303) esp_netif_handlers: sta ip: 192.168.110.199, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4303) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4303) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4313) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4323) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4323) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4333) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4343) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4343) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4353) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4383) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4383) esp_https_server: Starting server[0m
+[0;32mI (4383) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4393) esp_rmaker_local: esp_local_ctrl service started with name : 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (4393) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4403) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4413) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4413) esp_insights: Insights metadata changed[0m
+[0;33mW (4423) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4433) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4443) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (11413) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (11413) esp-tls: Failed to open new connection[0m
+[1;31mE (11413) transport_base: Failed to open a new connection[0m
+[1;31mE (11423) mqtt_client: Error transport connect[0m
+[1;31mE (11423) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (11443) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;33mW (12983) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (19303) protocomm_httpd: Closing session with ID: 1481996005[0m
+[0;33mW (19763) protocomm_httpd: Closing session with ID: 2421620726[0m
+[0;32mI (21093) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;33mW (21133) protocomm_httpd: Closing session with ID: 465266051[0m
+[1;31mE (21133) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21133) security1: Session setup error 259[0m
+[1;31mE (21143) protocomm_httpd: Data handler failed[0m
+[0;33mW (21143) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21153) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (21273) protocomm_httpd: Closing session with ID: 503066364[0m
+[1;31mE (21273) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21273) security1: Session setup error 259[0m
+[1;31mE (21283) protocomm_httpd: Data handler failed[0m
+[0;33mW (21283) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21293) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (25213) lightstick: Boot complete, Wi-Fi connected, free heap=102072[0m
+[0;32mI (25213) esp_insights: Sending data to cloud[0m
+[0;32mI (25223) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=550mV (0%) free_heap=93804 min_heap=86292[0m
+[0;32mI (26053) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (26363) evt_bcast: Received event broadcast (151 bytes)[0m
+[0;32mI (26363) mode_mgr: Cached Event sequence (7 colors, rev=10) while in MUSIC[0m
+[0;33mW (26363) insights_adp: Event update cached while in MUSIC mode (not applied to LED)[0m
+[0;32mI (26373) lightstick: Event cached/ignored in mode=MUSIC[0m
+[0;32mI (26383) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MUSIC","personal_color":"#00FFFF","active_color":"#00FFFF","battery_level":0}}[0m
+[0;33mW (26393) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (27503) esp-x509-crt-bundle: Certificate validated[0m
+[0;33mW (28823) protocomm_httpd: Closing session with ID: 3044856998[0m
+[1;31mE (28823) security1: Secure session not established[0m
+[1;31mE (28833) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (28833) protocomm_httpd: Data handler failed[0m
+[0;33mW (28843) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (28843) protocomm_httpd: Resetting socket session id as socket 58was closed[0m
+[0;33mW (28893) protocomm_httpd: Closing session with ID: 132939878[0m
+[1;31mE (28893) security1: Secure session not established[0m
+[1;31mE (28893) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (28903) protocomm_httpd: Data handler failed[0m
+[0;33mW (28903) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (28913) protocomm_httpd: Resetting socket session id as socket 58was closed[0m
+[0;32mI (29223) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (29223) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (29223) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (29243) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;33mW (29253) protocomm_httpd: Closing session with ID: 2312176123[0m
+[0;32mI (29573) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (29593) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (29593) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"3","Power":true,"Brightness":25,"Hue":180,"Saturation":100,"control_mode":"MUSIC","personal_color":"#00FFFF","event_color":"#FF0000","event_scene":0,"event_rev":3,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#00FFFF","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"8c6a07e2","Type":1}}[0m
+[0;32mI (29643) esp_rmaker_ota_using_topics: Subscribing to: node/64G39xFYc3uaPq3VCqnFdi/otaurl[0m
+[0;32mI (30283) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (30543) heap_metrics: free:0x13054 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (30543) wifi_metrics: rssi:-38 min_rssi_ever:-50[0m
+[0;32mI (31803) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[1;31mE (31943) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (31943) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (31943) protocomm_httpd: Data handler failed[0m
+[0;33mW (31953) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (32043) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (32043) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (32043) protocomm_httpd: Data handler failed[0m
+[0;33mW (32053) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32163) protocomm_httpd: Closing session with ID: 813318850[0m
+[0;32mI (33083) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (34653) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (35223) lightstick_main: Status: mode=MUSIC color=#00FFFF batt=846mV (0%) free_heap=80708 min_heap=54824[0m
+[0;32mI (35223) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (39883) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (41243) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (41243) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (41243) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (41253) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (41293) lightstick: Mode changed to EVENT[0m
+[0;32mI (41293) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (44543) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[1;31mE (45013) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (45013) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (45013) protocomm_httpd: Data handler failed[0m
+[0;33mW (45023) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (45183) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (45183) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (45183) protocomm_httpd: Data handler failed[0m
+[0;33mW (45183) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (45233) lightstick_main: Status: mode=EVENT color=#0077FF batt=930mV (0%) free_heap=80268 min_heap=54824[0m
+[0;33mW (45393) protocomm_httpd: Closing session with ID: 4228002413[0m
+[0;32mI (46143) esp_rmaker_node_config: Generated Node config of length 3182[0m
+[0;32mI (55233) lightstick_main: Status: mode=EVENT color=#0077FF batt=1182mV (0%) free_heap=79992 min_heap=54824[0m
+[0;32mI (60543) heap_metrics: free:0x138a4 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (60543) wifi_metrics: Wi-Fi RSSI crossed threshold -65[0m
+[0;32mI (60543) wifi_metrics: rssi:-65 min_rssi_ever:-65[0m
+[0;32mI (65233) lightstick_main: Status: mode=EVENT color=#0077FF batt=784mV (0%) free_heap=77280 min_heap=54824[0m
+[0;32mI (75233) lightstick_main: Status: mode=EVENT color=#0077FF batt=632mV (0%) free_heap=74152 min_heap=54824[0m
+[0;33mW (78993) transport_base: Poll timeout or error, errno=Connection already in progress, fd=59, timeout_ms=10000[0m
+[1;31mE (78993) mqtt_client: Writing didn't complete in specified timeout: errno=119[0m
+[1;31mE (78993) mqtt_client: Error to resend data [0m
+[0;33mW (79003) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (85233) lightstick_main: Status: mode=EVENT color=#0077FF batt=632mV (0%) free_heap=88504 min_heap=54824[0m
+[0;32mI (85233) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (85243) esp_insights: Sending data to cloud[0m
+[0;32mI (90543) heap_metrics: free:0x15564 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (90543) wifi_metrics: rssi:-43 min_rssi_ever:-65[0m
+[0;32mI (95243) lightstick_main: Status: mode=EVENT color=#0077FF batt=192mV (0%) free_heap=85412 min_heap=54824[0m
+[1;31mE (101003) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (101003) esp-tls: Failed to open new connection[0m
+[1;31mE (101003) transport_base: Failed to open a new connection[0m
+[1;31mE (101013) mqtt_client: Error transport connect[0m
+[1;31mE (101013) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (101033) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (105243) lightstick_main: Status: mode=EVENT color=#0077FF batt=302mV (0%) free_heap=88308 min_heap=54824[0m
+[0;32mI (115243) lightstick_main: Status: mode=EVENT color=#0077FF batt=256mV (0%) free_heap=88120 min_heap=54824[0m
+[0;32mI (120543) heap_metrics: free:0x151c4 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (120543) wifi_metrics: rssi:-46 min_rssi_ever:-65[0m
+[1;31mE (123033) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (123033) esp-tls: Failed to open new connection[0m
+[1;31mE (123033) transport_base: Failed to open a new connection[0m
+[1;31mE (123043) mqtt_client: Error transport connect[0m
+[1;31mE (123043) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (123063) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (125243) lightstick_main: Status: mode=EVENT color=#0077FF batt=282mV (0%) free_heap=88492 min_heap=54824[0m
+[0;32mI (135243) lightstick_main: Status: mode=EVENT color=#0077FF batt=276mV (0%) free_heap=88304 min_heap=54824[0m
+[1;31mE (145063) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (145063) esp-tls: Failed to open new connection[0m
+[1;31mE (145063) transport_base: Failed to open a new connection[0m
+[1;31mE (145073) mqtt_client: Error transport connect[0m
+[1;31mE (145073) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (145093) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (145243) lightstick_main: Status: mode=EVENT color=#0077FF batt=254mV (0%) free_heap=88844 min_heap=54824[0m
+[0;32mI (145243) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (145253) esp_insights: Sending data to cloud[0m
+[1;31mE (146483) mqtt_client: No PING_RESP, disconnected[0m
+[0;33mW (146483) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (150543) heap_metrics: free:0x158ec lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (150543) wifi_metrics: rssi:-44 min_rssi_ever:-65[0m
+[0;32mI (155253) lightstick_main: Status: mode=EVENT color=#0077FF batt=162mV (0%) free_heap=86752 min_heap=54824[0m
+[1;31mE (162103) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (162103) esp-tls: Failed to open new connection[0m
+[1;31mE (162103) transport_base: Failed to open a new connection[0m
+[1;31mE (162113) mqtt_client: Error transport connect[0m
+[1;31mE (162113) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (162133) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (165253) lightstick_main: Status: mode=EVENT color=#0077FF batt=172mV (0%) free_heap=88808 min_heap=54824[0m
+[1;31mE (168103) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (168103) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (168103) mqtt_client: Error transport connect[0m
+[0;33mW (168103) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (175253) lightstick_main: Status: mode=EVENT color=#0077FF batt=138mV (0%) free_heap=87168 min_heap=54824[0m
+[1;31mE (179143) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (179143) esp-tls: Failed to open new connection[0m
+[1;31mE (179143) transport_base: Failed to open a new connection[0m
+[1;31mE (179153) mqtt_client: Error transport connect[0m
+[1;31mE (179153) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (179173) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (180543) heap_metrics: free:0x160cc lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (180543) wifi_metrics: rssi:-46 min_rssi_ever:-65[0m
+[1;31mE (184143) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (184143) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (184143) mqtt_client: Error transport connect[0m
+[0;33mW (184143) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (185253) lightstick_main: Status: mode=EVENT color=#0077FF batt=410mV (0%) free_heap=89492 min_heap=54824[0m
+[0;32mI (195253) lightstick_main: Status: mode=EVENT color=#0077FF batt=160mV (0%) free_heap=87400 min_heap=54824[0m
+[1;31mE (196183) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (196183) esp-tls: Failed to open new connection[0m
+[1;31mE (196183) transport_base: Failed to open a new connection[0m
+[1;31mE (196193) mqtt_client: Error transport connect[0m
+[1;31mE (196193) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (196213) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (200183) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (200183) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (200183) mqtt_client: Error transport connect[0m
+[0;33mW (200183) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (205253) lightstick_main: Status: mode=EVENT color=#0077FF batt=228mV (0%) free_heap=89492 min_heap=54824[0m
+[0;32mI (205253) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (205263) esp_insights: Sending data to cloud[0m
+[0;32mI (210543) heap_metrics: free:0x15c74 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (210543) wifi_metrics: rssi:-45 min_rssi_ever:-65[0m
+[0;32mI (215263) lightstick_main: Status: mode=EVENT color=#0077FF batt=122mV (0%) free_heap=87240 min_heap=54824[0m
+[1;31mE (217193) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (217193) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (217193) mqtt_client: Error transport connect[0m
+[0;33mW (217193) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (218193) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (218193) esp-tls: Failed to open new connection[0m
+[1;31mE (218193) transport_base: Failed to open a new connection[0m
+[1;31mE (218203) mqtt_client: Error transport connect[0m
+[1;31mE (218203) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (218223) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (225263) lightstick_main: Status: mode=EVENT color=#0077FF batt=120mV (0%) free_heap=90284 min_heap=54824[0m
+[1;31mE (234203) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (234203) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (234203) mqtt_client: Error transport connect[0m
+[0;33mW (234203) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (235263) lightstick_main: Status: mode=EVENT color=#0077FF batt=260mV (0%) free_heap=88300 min_heap=54824[0m
+[1;31mE (240203) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (240203) esp-tls: Failed to open new connection[0m
+[1;31mE (240203) transport_base: Failed to open a new connection[0m
+[1;31mE (240213) mqtt_client: Error transport connect[0m
+[1;31mE (240213) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (240233) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (240543) heap_metrics: free:0x16148 lfb:0xf800 min_free_ever:0xd628[0m
+[0;32mI (240543) wifi_metrics: rssi:-39 min_rssi_ever:-65[0m
+[0;32mI (245263) lightstick_main: Status: mode=EVENT color=#0077FF batt=492mV (0%) free_heap=94896 min_heap=54824[0m
+[0;32mI (250103) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (250413) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (250413) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=0, rev=3[0m
+[0;32mI (250423) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"EVENT","personal_color":"#00FFFF","active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (255263) lightstick_main: Status: mode=EVENT color=#0077FF batt=826mV (0%) free_heap=91472 min_heap=54824[0m
+[0;32mI (256153) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (257783) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (257793) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (257793) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[1;31mE (258393) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF[0m
+[1;31mE (258393) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=119[0m
+[1;31mE (258403) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8008, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[1;31mE (258423) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2[0m
+[0;33mW (258433) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (265263) lightstick_main: Status: mode=EVENT color=#0077FF batt=578mV (0%) free_heap=93460 min_heap=54824[0m
+[0;32mI (265263) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (265273) esp_insights: Sending data to cloud[0m
+[0;32mI (270543) heap_metrics: free:0x16c8c lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (270543) wifi_metrics: rssi:-52 min_rssi_ever:-65[0m
+[0;32mI (275273) lightstick_main: Status: mode=EVENT color=#0077FF batt=466mV (0%) free_heap=90632 min_heap=54824[0m
+[1;31mE (283443) esp-tls: [sock=58] select() timeout[0m
+[1;31mE (283443) esp-tls: Failed to open new connection[0m
+[1;31mE (283443) transport_base: Failed to open a new connection[0m
+[1;31mE (283443) mqtt_client: Error transport connect[0m
+[1;31mE (283443) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (283463) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (285273) lightstick_main: Status: mode=EVENT color=#0077FF batt=284mV (0%) free_heap=94444 min_heap=54824[0m
+[0;32mI (295273) lightstick_main: Status: mode=EVENT color=#0077FF batt=198mV (0%) free_heap=92248 min_heap=54824[0m
+[0;32mI (300543) heap_metrics: free:0x16858 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (300543) wifi_metrics: rssi:-44 min_rssi_ever:-65[0m
+[1;31mE (303483) esp-tls: [sock=58] select() timeout[0m
+[1;31mE (303483) esp-tls: Failed to open new connection[0m
+[1;31mE (303483) transport_base: Failed to open a new connection[0m
+[1;31mE (303483) mqtt_client: Error transport connect[0m
+[1;31mE (303483) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (303503) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (305273) lightstick_main: Status: mode=EVENT color=#0077FF batt=188mV (0%) free_heap=93880 min_heap=54824[0m
+[0;32mI (315273) lightstick_main: Status: mode=EVENT color=#0077FF batt=258mV (0%) free_heap=90208 min_heap=54824[0m
+[1;31mE (323523) esp-tls: [sock=58] select() timeout[0m
+[1;31mE (323523) esp-tls: Failed to open new connection[0m
+[1;31mE (323523) transport_base: Failed to open a new connection[0m
+[1;31mE (323523) mqtt_client: Error transport connect[0m
+[1;31mE (323523) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8006, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (323543) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (325273) lightstick_main: Status: mode=EVENT color=#0077FF batt=224mV (0%) free_heap=92716 min_heap=54824[0m
+[0;32mI (325273) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (325273) esp_insights: Sending data to cloud[0m
+[0;32mI (330543) heap_metrics: free:0x16990 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (330543) wifi_metrics: rssi:-42 min_rssi_ever:-65[0m
+[0;32mI (335283) lightstick_main: Status: mode=EVENT color=#0077FF batt=136mV (0%) free_heap=90588 min_heap=54824[0m
+[1;31mE (340553) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (340553) esp-tls: Failed to open new connection[0m
+[1;31mE (340553) transport_base: Failed to open a new connection[0m
+[1;31mE (340563) mqtt_client: Error transport connect[0m
+[1;31mE (340563) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (340583) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (345283) lightstick_main: Status: mode=EVENT color=#0077FF batt=140mV (0%) free_heap=93604 min_heap=54824[0m
+[0;32mI (355283) lightstick_main: Status: mode=EVENT color=#0077FF batt=164mV (0%) free_heap=93604 min_heap=54824[0m
+[0;32mI (360543) heap_metrics: free:0x16678 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (360543) wifi_metrics: rssi:-47 min_rssi_ever:-65[0m
+[1;31mE (362583) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (362583) esp-tls: Failed to open new connection[0m
+[1;31mE (362583) transport_base: Failed to open a new connection[0m
+[1;31mE (362593) mqtt_client: Error transport connect[0m
+[1;31mE (362593) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (362613) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (365283) lightstick_main: Status: mode=EVENT color=#0077FF batt=206mV (0%) free_heap=92708 min_heap=54824[0m
+[1;31mE (370623) mqtt_client: No PING_RESP, disconnected[0m
+[0;33mW (370623) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (375283) lightstick_main: Status: mode=EVENT color=#0077FF batt=328mV (0%) free_heap=92960 min_heap=54824[0m
+[1;31mE (384613) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (384613) esp-tls: Failed to open new connection[0m
+[1;31mE (384613) transport_base: Failed to open a new connection[0m
+[1;31mE (384623) mqtt_client: Error transport connect[0m
+[1;31mE (384623) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (384643) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (385283) lightstick_main: Status: mode=EVENT color=#0077FF batt=244mV (0%) free_heap=93172 min_heap=54824[0m
+[0;32mI (385283) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (385293) esp_insights: Sending data to cloud[0m
+[0;32mI (390543) heap_metrics: free:0x16ac8 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (390543) wifi_metrics: rssi:-42 min_rssi_ever:-65[0m
+[1;31mE (392623) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (392623) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (392623) mqtt_client: Error transport connect[0m
+[0;33mW (392623) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (395293) lightstick_main: Status: mode=EVENT color=#0077FF batt=250mV (0%) free_heap=94056 min_heap=54824[0m
+[0;32mI (405293) lightstick_main: Status: mode=EVENT color=#0077FF batt=206mV (0%) free_heap=91772 min_heap=54824[0m
+[1;31mE (406643) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (406643) esp-tls: Failed to open new connection[0m
+[1;31mE (406643) transport_base: Failed to open a new connection[0m
+[1;31mE (406653) mqtt_client: Error transport connect[0m
+[1;31mE (406653) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (406673) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (408643) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (408643) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (408643) mqtt_client: Error transport connect[0m
+[0;33mW (408643) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (415293) lightstick_main: Status: mode=EVENT color=#0077FF batt=240mV (0%) free_heap=94056 min_heap=54824[0m
+[0;32mI (420543) heap_metrics: free:0x16f8c lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (420543) wifi_metrics: rssi:-41 min_rssi_ever:-65[0m
+[0;33mW (424413) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (425293) lightstick_main: Status: mode=EVENT color=#0077FF batt=136mV (0%) free_heap=92132 min_heap=54824[0m
+[1;31mE (425653) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (425653) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (425653) mqtt_client: Error transport connect[0m
+[0;33mW (425653) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (428653) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (428653) esp-tls: Failed to open new connection[0m
+[1;31mE (428653) transport_base: Failed to open a new connection[0m
+[1;31mE (428663) mqtt_client: Error transport connect[0m
+[1;31mE (428663) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (428683) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (435293) lightstick_main: Status: mode=EVENT color=#0077FF batt=220mV (0%) free_heap=94140 min_heap=54824[0m
+[0;32mI (445293) lightstick_main: Status: mode=EVENT color=#0077FF batt=128mV (0%) free_heap=92132 min_heap=54824[0m
+[0;32mI (445293) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (445293) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/64G39xFYc3uaPq3VCqnFdi/params/local: MQTT connect in progress[0m
+[0;32mI (445313) esp_insights: Sending data to cloud[0m
+[0;33mW (445313) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (447083) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (447083) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (447083) mqtt_client: Error transport connect[0m
+[0;33mW (447083) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (450083) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (450083) esp-tls: Failed to open new connection[0m
+[1;31mE (450083) transport_base: Failed to open a new connection[0m
+[1;31mE (450093) mqtt_client: Error transport connect[0m
+[1;31mE (450093) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (450113) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (450543) heap_metrics: free:0x17010 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (450543) wifi_metrics: rssi:-41 min_rssi_ever:-65[0m
+[0;32mI (455323) lightstick_main: Status: mode=EVENT color=#0077FF batt=126mV (0%) free_heap=94224 min_heap=54824[0m
+[0;32mI (465323) lightstick_main: Status: mode=EVENT color=#0077FF batt=176mV (0%) free_heap=92140 min_heap=54824[0m
+[1;31mE (469093) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (469093) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (469093) mqtt_client: Error transport connect[0m
+[0;33mW (469093) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (472093) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (472093) esp-tls: Failed to open new connection[0m
+[1;31mE (472093) transport_base: Failed to open a new connection[0m
+[1;31mE (472103) mqtt_client: Error transport connect[0m
+[1;31mE (472103) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (472123) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (475323) lightstick_main: Status: mode=EVENT color=#0077FF batt=172mV (0%) free_heap=94224 min_heap=54824[0m
+[0;32mI (480543) heap_metrics: free:0x17010 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (480543) wifi_metrics: rssi:-39 min_rssi_ever:-65[0m
+[0;33mW (484413) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (485323) lightstick_main: Status: mode=EVENT color=#0077FF batt=292mV (0%) free_heap=92132 min_heap=54824[0m
+[1;31mE (489133) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (489133) esp-tls: Failed to open new connection[0m
+[1;31mE (489133) transport_base: Failed to open a new connection[0m
+[1;31mE (489143) mqtt_client: Error transport connect[0m
+[1;31mE (489143) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (489163) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (490133) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (490133) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (490133) mqtt_client: Error transport connect[0m
+[0;33mW (490133) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (495323) lightstick_main: Status: mode=EVENT color=#0077FF batt=122mV (0%) free_heap=94224 min_heap=54824[0m
+[0;32mI (505323) lightstick_main: Status: mode=EVENT color=#0077FF batt=272mV (0%) free_heap=92140 min_heap=54824[0m
+[0;32mI (505323) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;33mW (505323) esp_mqtt_glue: Dropping publish to $aws/rules/esp_set_params/node/64G39xFYc3uaPq3VCqnFdi/params/local: MQTT connect in progress[0m
+[0;32mI (505343) esp_insights: Sending data to cloud[0m
+[0;33mW (505343) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (507143) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (507143) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (507143) mqtt_client: Error transport connect[0m
+[0;33mW (507143) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (510543) heap_metrics: free:0x1685c lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (510543) wifi_metrics: rssi:-41 min_rssi_ever:-65[0m
+[1;31mE (511143) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (511143) esp-tls: Failed to open new connection[0m
+[1;31mE (511143) transport_base: Failed to open a new connection[0m
+[1;31mE (511153) mqtt_client: Error transport connect[0m
+[1;31mE (511153) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (511173) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (515353) lightstick_main: Status: mode=EVENT color=#0077FF batt=116mV (0%) free_heap=94224 min_heap=54824[0m
+[1;31mE (524153) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (524153) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (524153) mqtt_client: Error transport connect[0m
+[0;33mW (524153) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (525353) lightstick_main: Status: mode=EVENT color=#0077FF batt=160mV (0%) free_heap=94224 min_heap=54824[0m
+[1;31mE (533173) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (533173) esp-tls: Failed to open new connection[0m
+[1;31mE (533173) transport_base: Failed to open a new connection[0m
+[1;31mE (533183) mqtt_client: Error transport connect[0m
+[1;31mE (533183) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (533203) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (535353) lightstick_main: Status: mode=EVENT color=#0077FF batt=204mV (0%) free_heap=94092 min_heap=54824[0m
+[0;32mI (540543) heap_metrics: free:0x16f8c lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (540543) wifi_metrics: rssi:-41 min_rssi_ever:-65[0m
+[1;31mE (541163) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (541163) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (541163) mqtt_client: Error transport connect[0m
+[0;33mW (541163) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (545353) lightstick_main: Status: mode=EVENT color=#0077FF batt=368mV (0%) free_heap=93364 min_heap=54824[0m
+[1;31mE (555203) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (555203) esp-tls: Failed to open new connection[0m
+[1;31mE (555203) transport_base: Failed to open a new connection[0m
+[1;31mE (555213) mqtt_client: Error transport connect[0m
+[1;31mE (555213) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (555233) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (555353) lightstick_main: Status: mode=EVENT color=#0077FF batt=352mV (0%) free_heap=93236 min_heap=54824[0m
+[1;31mE (557203) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (557203) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (557203) mqtt_client: Error transport connect[0m
+[0;33mW (557203) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (565353) lightstick_main: Status: mode=EVENT color=#0077FF batt=316mV (0%) free_heap=93364 min_heap=54824[0m
+[0;32mI (565353) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (565363) esp_insights: Sending data to cloud[0m
+[0;32mI (570543) heap_metrics: free:0x163e8 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (570543) wifi_metrics: rssi:-48 min_rssi_ever:-65[0m
+[1;31mE (574213) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (574213) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (574213) mqtt_client: Error transport connect[0m
+[0;33mW (574213) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[0;32mI (575363) lightstick_main: Status: mode=EVENT color=#0077FF batt=374mV (0%) free_heap=91224 min_heap=54824[0m
+[1;31mE (577213) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (577213) esp-tls: Failed to open new connection[0m
+[1;31mE (577213) transport_base: Failed to open a new connection[0m
+[1;31mE (577223) mqtt_client: Error transport connect[0m
+[1;31mE (577223) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (577243) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (585363) lightstick_main: Status: mode=EVENT color=#0077FF batt=388mV (0%) free_heap=94068 min_heap=54824[0m
+[0;32mI (595363) lightstick_main: Status: mode=EVENT color=#0077FF batt=384mV (0%) free_heap=91708 min_heap=54824[0m
+[1;31mE (596223) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (596223) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (596223) mqtt_client: Error transport connect[0m
+[0;33mW (596223) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (599223) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (599223) esp-tls: Failed to open new connection[0m
+[1;31mE (599223) transport_base: Failed to open a new connection[0m
+[1;31mE (599233) mqtt_client: Error transport connect[0m
+[1;31mE (599233) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (599253) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (600543) heap_metrics: free:0x17010 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (600543) wifi_metrics: rssi:-39 min_rssi_ever:-65[0m
+[0;32mI (605363) lightstick_main: Status: mode=EVENT color=#0077FF batt=198mV (0%) free_heap=93176 min_heap=54824[0m
+[0;32mI (615363) lightstick_main: Status: mode=EVENT color=#0077FF batt=200mV (0%) free_heap=91092 min_heap=54824[0m
+[1;31mE (618233) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (618233) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (618233) mqtt_client: Error transport connect[0m
+[0;33mW (618243) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (621233) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (621233) esp-tls: Failed to open new connection[0m
+[1;31mE (621233) transport_base: Failed to open a new connection[0m
+[1;31mE (621243) mqtt_client: Error transport connect[0m
+[1;31mE (621243) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (621263) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (625363) lightstick_main: Status: mode=EVENT color=#0077FF batt=206mV (0%) free_heap=93176 min_heap=54824[0m
+[0;32mI (625363) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (625373) esp_insights: Sending data to cloud[0m
+[0;32mI (630543) heap_metrics: free:0x16b5c lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (630543) wifi_metrics: rssi:-39 min_rssi_ever:-65[0m
+[0;32mI (635373) lightstick_main: Status: mode=EVENT color=#0077FF batt=154mV (0%) free_heap=92888 min_heap=54824[0m
+[1;31mE (640243) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (640243) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (640243) mqtt_client: Error transport connect[0m
+[0;33mW (640253) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m
+[1;31mE (643243) esp-tls: couldn't get hostname for :a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (643243) esp-tls: Failed to open new connection[0m
+[1;31mE (643243) transport_base: Failed to open a new connection[0m
+[1;31mE (643253) mqtt_client: Error transport connect[0m
+[1;31mE (643253) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8001, esp_tls_stack_err=0x0, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=119, connect_return_code=0[0m
+[0;33mW (643273) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (645373) lightstick_main: Status: mode=EVENT color=#0077FF batt=256mV (0%) free_heap=94068 min_heap=54824[0m
+[0;32mI (655373) lightstick_main: Status: mode=EVENT color=#0077FF batt=120mV (0%) free_heap=93936 min_heap=54824[0m
+[0;32mI (660543) heap_metrics: free:0x167e4 lfb:0x11000 min_free_ever:0xd628[0m
+[0;32mI (660543) wifi_metrics: rssi:-44 min_rssi_ever:-65[0m
+[1;31mE (662253) esp-tls: couldn't get hostname for :broker.emqx.io: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (662253) transport_base: Failed to open a new connection: 32769[0m
+[1;31mE (662253) mqtt_client: Error transport connect[0m
+[0;33mW (662263) evt_bcast: Event broadcast MQTT disconnected (will auto-reconnect)[0m

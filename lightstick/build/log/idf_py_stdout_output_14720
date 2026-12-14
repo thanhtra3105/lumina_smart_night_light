@@ -1,0 +1,2540 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com7 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com7'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462dc
+waiting for download
+[0;32mI (324) led_driver: WS2812 initialized on GPIO8 (16 LEDs, max cap 35%)[0m
+[0;32mI (334) settings_store: No saved settings yet, using defaults[0m
+[0;32mI (334) mode_mgr: Mode manager ready: mode=MANUAL power=1 bright=25[0m
+[0;32mI (344) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;32mI (364) mpu6050: MPU6050 ready at 0x68 (WHO_AM_I=0x68, SDA=GPIO1, SCL=GPIO0)[0m
+[0;32mI (364) button: IoT Button Version: 4.2.3[0m
+[0;32mI (364) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (364) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (374) pp: pp rom version: 9387209[0m
+[0;32mI (384) net80211: net80211 rom version: 9387209[0m
+[0;32mI (394) wifi:wifi driver task: 3fcb5604, prio:23, stack:6656, core=0[0m
+[0;32mI (394) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (394) wifi:wifi certification version: v7.0[0m
+[0;32mI (394) wifi:config NVS flash: enabled[0m
+[0;32mI (404) wifi:config nano formatting: disabled[0m
+[0;32mI (404) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (414) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (414) wifi:Init management short buffer num: 32[0m
+[0;32mI (414) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (424) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (424) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (434) wifi:Init static rx buffer num: 3[0m
+[0;32mI (434) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (444) wifi_init: accept mbox: 6[0m
+[0;32mI (444) wifi_init: tcpip mbox: 32[0m
+[0;32mI (444) wifi_init: udp mbox: 6[0m
+[0;32mI (444) wifi_init: tcp mbox: 6[0m
+[0;32mI (454) wifi_init: tcp tx win: 5760[0m
+[0;32mI (454) wifi_init: tcp rx win: 5760[0m
+[0;32mI (454) wifi_init: tcp mss: 1440[0m
+[0;32mI (454) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (464) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (474) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[1;31mE (474) esp_rmaker_client_data: Failed to get client cert[0m
+[0;32mI (474) esp_claim: Initialising Assisted Claiming. This may take time.[0m
+[0;32mI (494) esp_claim: Private key already exists with matching type. No need to re-initialise it.[0m
+[0;32mI (494) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (504) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (504) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (504) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (514) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (514) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (524) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (544) heap_metrics: free:0x216f0 lfb:0x1c000 min_free_ever:0x1edac[0m
+[0;32mI (544) esp_insights: =========================================[0m
+[0;32mI (544) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (554) esp_insights: =========================================[0m
+[1;31mE (554) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (564) app_insights: Failed to enabled insights command response[0m
+[0;32mI (574) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (574) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (584) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (584) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (594) esp_claim: Waiting for assisted claim to finish.[0m
+[0;32mI (604) app_wifi: Starting provisioning[0m
+[0;32mI (604) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (654) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (654) wifi:enable tsf[0m
+[0;32mI (654) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (654) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (654) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (664) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (674) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (684) protocomm_nimble: BLE Host Task Started[0m
+[0;32mI (684) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (684) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (694) NimBLE: disc_mode=2[0m
+[0;32mI (694) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=256 adv_itvl_max=256[0m
+[0;32mI (704) NimBLE: [0m
+
+[0;32mI (704) network_prov_mgr: Provisioning started with service name : PROV_53b3fd [0m
+[0;32mI (714) app_wifi: Provisioning started[0m
+[0;32mI (714) esp_rmaker_local: Event 1[0m
+[0;32mI (714) app_wifi: Scan this QR code from the ESP RainMaker phone app for Provisioning.[0m
+[0;32mI (724) QRCODE: Encoding below text with ECC LVL 0 & QR Code Version 10[0m
+[0;32mI (734) QRCODE: {"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}[0m
+                                      
+  █▀▀▀▀▀█ ▀▀▀█▄█   ▀█▄▄█▀   █▀▀▀▀▀█   
+  █ ███ █  ▀▄█ █▄ ▀▄▄▀███▀▀ █ ███ █   
+  █ ▀▀▀ █  ▄▀█▀▄▀ ▀█ ▀ ██▄▀ █ ▀▀▀ █   
+  ▀▀▀▀▀▀▀ █▄▀ █▄█▄█ █▄█ █ ▀ ▀▀▀▀▀▀▀   
+  ▀█▄██▄▀  ▀▄ ▀▄ ▄▀▀▀▄█ ▄▄▄ ▀▄▄ ▄▄▀   
+  █▀▄▀▄▀▀ █▀  ▀▀▀▀▄▄█▄█ █▀ █  ▄█▄█▀   
+  ███ ██▀▀ ██ ▄▄██▄ ▀▀▄    ▄▀█ ▀▄▄▀   
+  ▀█ ▀██▀▄ ██ ▄ ▄█▄  █▄▀▄▄▀▄▄█  ▄     
+  █ ▄▄ ▄▀█▀█ █▀▀ █▀▄▀▄▀ ▄█  ███▄ ██   
+  █▀▄▄▄ ▀██▄ ▄▀▄███  ▀█ ▀█ █▀▀ ▀▄▄▀   
+  ▄▀ ██▀▀ █▀ ▀▄▄█▄▀▀█▄█▄█▀▀█ ▀▄ ▄▀    
+  █ █ █ ▀▀▄ ▄█▄  ▀█▄█▄▀▀█▀█ ▄█ ▀▄▄█   
+  ▀▀▀▀ ▀▀▀██▄▀▀▄▄██▄█▀█ ▀██▀▀▀█▄▄▀    
+  █▀▀▀▀▀█  █▀█▀▀▀██ ▄▀▄ █▄█ ▀ █ ▄ ▄   
+  █ ███ █ █▀▄▄█▀▀█▀▄█▄▄ ▀██▀▀▀▀▄▄▀▀   
+  █ ▀▀▀ █ ▄▀▀▀ ▄█▀█ █▀ ▀▀███▄▀█ █▄█   
+  ▀▀▀▀▀▀▀ ▀ ▀▀  ▀▀ ▀     ▀▀▀▀▀▀       
+                                      
+
+[0;32mI (964) app_wifi: If QR code is not visible, copy paste the below URL in a browser.[0m
+https://rainmaker.espressif.com/qrcode.html?data={"ver":"v1","name":"PROV_53b3fd","pop":"68da4257","transport":"ble"}
+[0;32mI (984) app_wifi: Provisioning Started. Name : PROV_53b3fd, POP : 68da4257[0m
+[0;32mI (21814) esp_claim: Assisted Claiming Started.[0m
+[0;32mI (24114) esp_rmaker_core: New Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (44994) esp_claim: Storing received MQTT Host: a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (44994) esp_claim: Storing received MQTT Cred Host: c10yordfvrjdjb.credentials.iot.us-east-1.amazonaws.com[0m
+[0;32mI (45004) esp_claim: Assisted Claiming was Successful.[0m
+[0;33mW (45014) wifi:Haven't to connect to a suitable AP now![0m
+[0;32mI (56244) esp_rmaker_chal_resp: Challenge-Response handler invoked[0m
+[0;32mI (56244) esp_rmaker_chal_resp: Challenge payload length: 64[0m
+[0;32mI (56244) esp_rmaker_user_node_auth: ECDSA key found[0m
+[0;32mI (56474) esp_rmaker_chal_resp: Setting up response with node_id: VMz6JKjpgcaTrRp8MKm5yY, binary signature len: 72[0m
+[0;32mI (56474) esp_rmaker_chal_resp: Challenge-Response handler completed successfully[0m
+[0;33mW (58404) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (58424) app_wifi: Received Wi-Fi credentials[0m
+	SSID     : IMC Lab
+	Password : IMC@2026
+[0;32mI (60644) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (60644) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (64404) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (64404) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (64414) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (64424) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (64524) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (64534) wifi:security: WPA2-PSK, phy: bgn, rssi: -51[0m
+[0;32mI (64544) wifi:pm start, type: 1[0m
+
+[0;32mI (64544) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (64544) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (64554) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (64564) wifi_metrics: Wi-Fi RSSI crossed threshold -51[0m
+[0;32mI (65644) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (65644) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (65644) network_prov_mgr: STA Got IP[0m
+[0;32mI (65644) app_wifi: Provisioning successful[0m
+[0;32mI (65654) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (65654) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (65664) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (65664) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (65674) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (65674) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (65684) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (65694) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (65694) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (65704) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (65714) esp_rmaker_local: Enabling Local Control[0m
+[0;33mW (65714) event: handler already registered, overwriting[0m
+[0;33mW (65724) event: handler already registered, overwriting[0m
+[0;32mI (65724) esp_rmaker_local: Couldn't find POP in NVS. Generating a new one.[0m
+[0;32mI (65734) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (65734) esp_rmaker_local: Waiting for Wi-Fi provisioning to finish.[0m
+[0;32mI (65744) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (65754) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (65764) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (65764) heap_metrics: free:0xbb58 lfb:0xb000 min_free_ever:0xb2b8[0m
+[0;32mI (65764) wifi_metrics: rssi:-51 min_rssi_ever:-51[0m
+[0;32mI (65774) heap_metrics: free:0xbb58 lfb:0xb000 min_free_ever:0xb2b8[0m
+[0;32mI (65784) wifi_metrics: rssi:-51 min_rssi_ever:-51[0m
+[0;32mI (65784) esp_insights: Insights metadata changed[0m
+[0;33mW (65794) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (65804) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (65814) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (65834) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (66694) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (66914) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66914) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (66924) NimBLE: GAP procedure initiated: terminate connection; conn_handle=1 hci_reason=19[0m
+
+[1;31mE (66954) protocomm_nimble: Error setting advertisement data; rc = 30[0m
+[0;32mI (66954) network_prov_mgr: Provisioning stopped[0m
+[0;32mI (68334) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (90544) heap_metrics: free:0x185f0 lfb:0xc800 min_free_ever:0x51bc[0m
+[0;32mI (90544) wifi_metrics: rssi:-50 min_rssi_ever:-51[0m
+[0;32mI (100144) lightstick_main: Woke up from Auto Light Sleep via GPIO9[0m
+[0;32mI (383) wifi:wifi firmware version: 14da9b7[0m
+[0;32mI (393) wifi:wifi certification version: v7.0[0m
+[0;32mI (393) wifi:config NVS flash: enabled[0m
+[0;32mI (393) wifi:config nano formatting: disabled[0m
+[0;32mI (393) wifi:Init data frame dynamic rx buffer num: 8[0m
+[0;32mI (403) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (403) wifi:Init management short buffer num: 32[0m
+[0;32mI (403) wifi:Init dynamic tx buffer num: 8[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (433) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x21210 lfb:0x1c000 min_free_ever:0x2120c[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3053) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3063) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3063) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3073) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3183) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3183) wifi:security: WPA2-PSK, phy: bgn, rssi: -52[0m
+[0;32mI (3193) wifi:pm start, type: 1[0m
+
+[0;32mI (3193) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3203) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3213) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3213) wifi_metrics: Wi-Fi RSSI crossed threshold -52[0m
+[0;32mI (4233) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4233) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4233) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4233) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4243) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4253) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4273) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4273) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4283) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4293) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4293) esp_https_server: Starting server[0m
+[0;32mI (4303) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4303) esp_rmaker_local: esp_local_ctrl service started with name : VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (4313) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4323) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4323) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4333) esp_insights: Insights metadata changed[0m
+[0;33mW (4343) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4363) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5183) esp-x509-crt-bundle: Certificate validated[0m
+[1;31mE (6713) security1: Security version mismatch. Closing connection[0m
+[1;31mE (6713) protocomm_httpd: Data handler failed[0m
+[0;33mW (6713) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (6713) protocomm_httpd: Resetting socket session id as socket 58was closed[0m
+[0;32mI (6833) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (6833) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (6833) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (6843) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (6993) lightstick: Boot complete, Wi-Fi connected, free heap=74460[0m
+[0;32mI (6993) esp_insights: Sending data to cloud[0m
+[0;32mI (6993) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=67252 min_heap=67124[0m
+[0;32mI (7003) esp_insights: Sending data to cloud[0m
+[0;32mI (7093) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7103) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7103) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","event_color":"#AA00FF","event_scene":0,"event_rev":0,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#00FFFF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"63b31a5d","Type":1}}[0m
+[0;32mI (7143) esp_insights: Insights metadata changed[0m
+[0;32mI (7413) esp_rmaker_ota_using_topics: Subscribing to: node/VMz6JKjpgcaTrRp8MKm5yY/otaurl[0m
+[0;32mI (7703) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (7923) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (7933) mode_mgr: Cached Event sequence (1 colors, rev=4) while in MANUAL[0m
+[0;33mW (7933) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (7933) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (7943) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"MANUAL","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;33mW (11143) protocomm_httpd: Closing session with ID: 497165200[0m
+[0;32mI (12013) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (12423) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[1;31mE (16383) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (16383) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (16383) protocomm_httpd: Data handler failed[0m
+[0;33mW (16393) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (16443) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (16453) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (16453) protocomm_httpd: Data handler failed[0m
+[0;33mW (16453) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (16483) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (16483) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (16483) protocomm_httpd: Data handler failed[0m
+[0;33mW (16483) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (16833) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (16833) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (16833) protocomm_httpd: Data handler failed[0m
+[0;33mW (16843) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (16853) protocomm_httpd: Closing session with ID: 873896763[0m
+[0;33mW (17293) protocomm_httpd: Closing session with ID: 3369825408[0m
+[0;33mW (17713) protocomm_httpd: Closing session with ID: 2089167036[0m
+[1;31mE (17713) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17723) security1: Session setup error 259[0m
+[1;31mE (17723) protocomm_httpd: Data handler failed[0m
+[0;33mW (17723) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17733) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (17743) lightstick_main: Status: mode=MANUAL color=#00FFFF free_heap=72056 min_heap=57056[0m
+[0;33mW (17783) protocomm_httpd: Closing session with ID: 1023422613[0m
+[1;31mE (17783) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17783) security1: Session setup error 259[0m
+[1;31mE (17783) protocomm_httpd: Data handler failed[0m
+[0;33mW (17793) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17793) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (17823) protocomm_httpd: Closing session with ID: 390186118[0m
+[1;31mE (17823) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17823) security1: Session setup error 259[0m
+[1;31mE (17823) protocomm_httpd: Data handler failed[0m
+[0;33mW (17833) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17843) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (17863) protocomm_httpd: Closing session with ID: 963981780[0m
+[1;31mE (17863) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (17863) security1: Session setup error 259[0m
+[1;31mE (17863) protocomm_httpd: Data handler failed[0m
+[0;33mW (17873) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (17873) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (23903) protocomm_httpd: Closing session with ID: 2749730269[0m
+[0;32mI (24473) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (26463) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#00FF00"}}[0m
+[0;32mI (26463) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (26463) rmaker_adp: Write via Local: personal_color[0m
+[0;32mI (26483) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#00FF00"}}[0m
+[0;32mI (27173) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#007BFF"}}[0m
+[0;32mI (27173) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (27183) rmaker_adp: Write via Local: personal_color[0m
+[0;32mI (27193) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#007BFF"}}[0m
+[0;32mI (27683) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#AA00FF"}}[0m
+[0;32mI (27683) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (27693) rmaker_adp: Write via Local: personal_color[0m
+[0;32mI (27703) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#AA00FF"}}[0m
+[0;32mI (27743) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=74860 min_heap=57056[0m
+[0;32mI (29633) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#FF0000"}}[0m
+[0;32mI (29633) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (29633) rmaker_adp: Write via Local: personal_color[0m
+[0;32mI (29653) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#FF0000"}}[0m
+[0;32mI (29983) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#FF9500"}}[0m
+[0;32mI (29983) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (29983) rmaker_adp: Write via Local: personal_color[0m
+[0;32mI (30003) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#FF9500"}}[0m
+[0;32mI (30533) heap_metrics: free:0x12b4c lfb:0xf800 min_free_ever:0xdee0[0m
+[0;32mI (30533) wifi_metrics: Wi-Fi RSSI crossed threshold -53[0m
+[0;32mI (30533) wifi_metrics: rssi:-53 min_rssi_ever:-53[0m
+[0;32mI (37743) lightstick_main: Status: mode=MANUAL color=#FF9400 free_heap=76620 min_heap=57056[0m
+[0;32mI (37933) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (44893) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (46453) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (46863) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (47743) lightstick_main: Status: mode=MANUAL color=#FF9400 free_heap=76620 min_heap=57056[0m
+[1;31mE (50543) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (50543) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (50543) protocomm_httpd: Data handler failed[0m
+[0;33mW (50553) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (50573) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (50573) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (50573) protocomm_httpd: Data handler failed[0m
+[0;33mW (50583) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (50633) protocomm_httpd: Closing session with ID: 1439030948[0m
+[0;33mW (51063) protocomm_httpd: Closing session with ID: 3124056990[0m
+[1;31mE (51063) security1: Secure session not established[0m
+[1;31mE (51063) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (51073) protocomm_httpd: Data handler failed[0m
+[0;33mW (51073) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (51083) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (51093) protocomm_httpd: Closing session with ID: 609234862[0m
+[1;31mE (51093) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (51103) security1: Session setup error 259[0m
+[1;31mE (51103) protocomm_httpd: Data handler failed[0m
+[0;33mW (51113) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (51113) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (51123) protocomm_httpd: Closing session with ID: 1814102607[0m
+[0;33mW (51553) protocomm_httpd: Closing session with ID: 2558030127[0m
+[1;31mE (51553) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (51553) security1: Session setup error 259[0m
+[1;31mE (51563) protocomm_httpd: Data handler failed[0m
+[0;33mW (51563) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (51573) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (51583) protocomm_httpd: Closing session with ID: 2264049753[0m
+[1;31mE (51583) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (51583) security1: Session setup error 259[0m
+[1;31mE (51593) protocomm_httpd: Data handler failed[0m
+[0;33mW (51593) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (51603) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (51613) protocomm_httpd: Closing session with ID: 3212373653[0m
+[1;31mE (51623) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (51623) security1: Session setup error 259[0m
+[1;31mE (51623) protocomm_httpd: Data handler failed[0m
+[0;33mW (51623) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (51633) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (57743) lightstick_main: Status: mode=MANUAL color=#FF9400 free_heap=75964 min_heap=57056[0m
+[0;33mW (59333) protocomm_httpd: Closing session with ID: 2040696958[0m
+[0;33mW (59763) protocomm_httpd: Closing session with ID: 2246969499[0m
+[0;33mW (60193) protocomm_httpd: Closing session with ID: 3763454590[0m
+[1;31mE (60193) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (60193) security1: Session setup error 259[0m
+[1;31mE (60193) protocomm_httpd: Data handler failed[0m
+[0;33mW (60203) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (60203) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (60253) protocomm_httpd: Closing session with ID: 3492600942[0m
+[1;31mE (60253) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (60253) security1: Session setup error 259[0m
+[1;31mE (60263) protocomm_httpd: Data handler failed[0m
+[0;33mW (60263) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (60273) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (60293) protocomm_httpd: Closing session with ID: 575190857[0m
+[1;31mE (60293) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (60293) security1: Session setup error 259[0m
+[1;31mE (60293) protocomm_httpd: Data handler failed[0m
+[0;33mW (60303) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (60303) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (60323) protocomm_httpd: Closing session with ID: 1381280251[0m
+[1;31mE (60323) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (60323) security1: Session setup error 259[0m
+[1;31mE (60323) protocomm_httpd: Data handler failed[0m
+[0;33mW (60333) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (60343) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (60353) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (60353) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (60533) heap_metrics: free:0x128bc lfb:0xf800 min_free_ever:0xdee0[0m
+[0;32mI (60533) wifi_metrics: Wi-Fi RSSI crossed threshold -55[0m
+[0;32mI (60533) wifi_metrics: rssi:-55 min_rssi_ever:-55[0m
+[0;33mW (63223) protocomm_httpd: Closing session with ID: 3446040713[0m
+[0;33mW (63683) protocomm_httpd: Closing session with ID: 2559660908[0m
+[0;33mW (64113) protocomm_httpd: Closing session with ID: 3730255457[0m
+[1;31mE (64113) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (64113) security1: Session setup error 259[0m
+[1;31mE (64123) protocomm_httpd: Data handler failed[0m
+[0;33mW (64123) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (64133) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (64143) protocomm_httpd: Closing session with ID: 1941423880[0m
+[0;33mW (64583) protocomm_httpd: Closing session with ID: 229138652[0m
+[1;31mE (64583) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (64583) security1: Session setup error 259[0m
+[1;31mE (64593) protocomm_httpd: Data handler failed[0m
+[0;33mW (64593) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (64603) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (64613) protocomm_httpd: Closing session with ID: 1505617108[0m
+[1;31mE (64613) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (64623) security1: Session setup error 259[0m
+[1;31mE (64623) protocomm_httpd: Data handler failed[0m
+[0;33mW (64623) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (64643) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (64643) protocomm_httpd: Closing session with ID: 3867171837[0m
+[0;33mW (65083) protocomm_httpd: Closing session with ID: 19384320[0m
+[1;31mE (65093) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (65093) security1: Session setup error 259[0m
+[1;31mE (65093) protocomm_httpd: Data handler failed[0m
+[0;33mW (65093) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (65103) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (65113) protocomm_httpd: Closing session with ID: 3817053080[0m
+[1;31mE (65113) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (65113) security1: Session setup error 259[0m
+[1;31mE (65123) protocomm_httpd: Data handler failed[0m
+[0;33mW (65123) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (65133) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (65143) protocomm_httpd: Closing session with ID: 88718813[0m
+[1;31mE (65143) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (65153) security1: Session setup error 259[0m
+[1;31mE (65153) protocomm_httpd: Data handler failed[0m
+[0;33mW (65153) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (65163) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (65173) protocomm_httpd: Closing session with ID: 3650322295[0m
+[1;31mE (65173) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (65183) security1: Session setup error 259[0m
+[1;31mE (65183) protocomm_httpd: Data handler failed[0m
+[0;33mW (65193) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (65193) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (65203) protocomm_httpd: Closing session with ID: 2250454605[0m
+[1;31mE (65213) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (65213) security1: Session setup error 259[0m
+[1;31mE (65213) protocomm_httpd: Data handler failed[0m
+[0;33mW (65223) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (65223) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (66083) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (66083) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (66093) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (66093) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (66113) lightstick: Mode changed to MUSIC[0m
+[0;32mI (66113) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (67743) lightstick_main: Status: mode=MUSIC color=#FF9400 free_heap=74280 min_heap=57056[0m
+[0;32mI (67743) esp_insights: Sending data to cloud[0m
+[0;32mI (69063) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (69063) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (69063) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (69063) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (69083) lightstick: Mode changed to MANUAL[0m
+[0;32mI (69083) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (71413) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#007BFF"}}[0m
+[0;32mI (71413) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (71423) rmaker_adp: Write via Cloud: personal_color[0m
+[0;32mI (71433) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#007BFF"}}[0m
+[0;32mI (72023) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#AA00FF"}}[0m
+[0;32mI (72023) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (72033) rmaker_adp: Write via Cloud: personal_color[0m
+[0;32mI (72043) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#AA00FF"}}[0m
+[0;32mI (75403) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (75403) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (75413) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (75413) mode_mgr: Mode change: MANUAL -> PROXIMITY[0m
+[0;32mI (75423) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (75423) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (75433) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (75433) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (75443) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (75453) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (75463) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (75463) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (75463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (75473) NimBLE: disc_mode=2[0m
+[0;32mI (75473) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (75483) NimBLE: [0m
+
+[0;32mI (75483) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (75493) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (75493) NimBLE: duration=forever[0m
+[0;32mI (75503) NimBLE: [0m
+
+[0;32mI (75503) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (75513) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (75513) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (76573) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (76573) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (76573) NimBLE: disc_mode=2[0m
+[0;32mI (76573) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (76583) NimBLE: [0m
+
+[0;32mI (77633) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (77633) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (77633) NimBLE: disc_mode=2[0m
+[0;32mI (77633) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (77643) NimBLE: [0m
+
+[0;32mI (77743) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=11732 min_heap=4044[0m
+[0;32mI (78693) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (78693) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (78693) NimBLE: disc_mode=2[0m
+[0;32mI (78693) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (78703) NimBLE: [0m
+
+[0;32mI (78783) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":83}}[0m
+[0;32mI (78783) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (78783) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (78803) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":83}}[0m
+[0;32mI (79753) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (79753) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (79753) NimBLE: disc_mode=2[0m
+[0;32mI (79753) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (79763) NimBLE: [0m
+
+[0;32mI (80423) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":28}}[0m
+[0;32mI (80423) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (80423) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (80443) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":28}}[0m
+[0;32mI (80813) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (80813) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (80813) NimBLE: disc_mode=2[0m
+[0;32mI (80813) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (80823) NimBLE: [0m
+
+[0;32mI (81873) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (81873) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (81873) NimBLE: disc_mode=2[0m
+[0;32mI (81873) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (81883) NimBLE: [0m
+
+[0;32mI (82933) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (82933) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (82933) NimBLE: disc_mode=2[0m
+[0;32mI (82933) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (82943) NimBLE: [0m
+
+[0;32mI (83993) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (83993) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (83993) NimBLE: disc_mode=2[0m
+[0;32mI (83993) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (84003) NimBLE: [0m
+
+[0;32mI (85053) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (85053) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (85053) NimBLE: disc_mode=2[0m
+[0;32mI (85053) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (85063) NimBLE: [0m
+
+[0;32mI (86113) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (86113) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (86113) NimBLE: disc_mode=2[0m
+[0;32mI (86113) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (86123) NimBLE: [0m
+
+[0;32mI (87173) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (87173) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (87173) NimBLE: disc_mode=2[0m
+[0;32mI (87173) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (87183) NimBLE: [0m
+
+[0;32mI (87743) lightstick_main: Status: mode=PROXIMITY color=#E7B7FF free_heap=11732 min_heap=3092[0m
+[0;32mI (88233) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (88233) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (88233) NimBLE: disc_mode=2[0m
+[0;32mI (88233) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (88243) NimBLE: [0m
+
+[0;32mI (89293) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (89293) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (89293) NimBLE: disc_mode=2[0m
+[0;32mI (89293) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (89303) NimBLE: [0m
+
+[0;32mI (89843) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#00FF00"}}[0m
+[0;32mI (89843) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (89843) rmaker_adp: Write via Cloud: personal_color[0m
+[0;32mI (89863) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#00FF00"}}[0m
+[0;32mI (90353) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (90353) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (90353) NimBLE: disc_mode=2[0m
+[0;32mI (90353) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (90363) NimBLE: [0m
+
+[0;32mI (90533) heap_metrics: free:0x2ddc lfb:0x2600 min_free_ever:0xc14[0m
+[0;32mI (90533) wifi_metrics: rssi:-55 min_rssi_ever:-55[0m
+[0;32mI (91413) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (91413) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (91413) NimBLE: disc_mode=2[0m
+[0;32mI (91413) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (91423) NimBLE: [0m
+
+[0;32mI (92473) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (92473) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (92473) NimBLE: disc_mode=2[0m
+[0;32mI (92473) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (92483) NimBLE: [0m
+
+[0;32mI (92503) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#FF9500"}}[0m
+[0;32mI (92503) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (92513) rmaker_adp: Write via Cloud: personal_color[0m
+[0;32mI (92523) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#FF9500"}}[0m
+[0;32mI (93533) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (93533) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (93533) NimBLE: disc_mode=2[0m
+[0;32mI (93533) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (93543) NimBLE: [0m
+
+[0;32mI (94453) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (94453) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (94453) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (94463) mode_mgr: Mode change: PROXIMITY -> MUSIC[0m
+[0;32mI (94463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (94473) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (94483) lightstick: Mode changed to MUSIC[0m
+[0;32mI (94483) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (94923) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false,"Hue":35,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF9400","active_color":"#000000"}}[0m
+[0;32mI (96163) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":35,"Saturation":100,"control_mode":"MUSIC","personal_color":"#FF9400","active_color":"#FF9400"}}[0m
+[0;32mI (97743) lightstick_main: Status: mode=MUSIC color=#FF9400 free_heap=11580 min_heap=3092[0m
+[0;32mI (100903) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (100903) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (100903) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (100913) mode_mgr: Mode change: MUSIC -> PROXIMITY[0m
+[0;32mI (100913) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (100923) NimBLE: disc_mode=2[0m
+[0;32mI (100923) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (100933) NimBLE: [0m
+
+[0;32mI (100933) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (100943) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (100953) NimBLE: duration=forever[0m
+[0;32mI (100953) NimBLE: [0m
+
+[0;32mI (100953) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (100973) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (100973) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (101943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (101943) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (101943) NimBLE: disc_mode=2[0m
+[0;32mI (101943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (101953) NimBLE: [0m
+
+[0;32mI (103003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (103003) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (103003) NimBLE: disc_mode=2[0m
+[0;32mI (103003) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (103013) NimBLE: [0m
+
+[0;32mI (103843) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":38,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#FFA100","active_color":"#FFA100"}}[0m
+[0;32mI (104063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (104063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (104063) NimBLE: disc_mode=2[0m
+[0;32mI (104063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (104073) NimBLE: [0m
+
+[0;32mI (104783) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":120,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FF00","active_color":"#00FF00"}}[0m
+[0;32mI (105123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (105123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (105123) NimBLE: disc_mode=2[0m
+[0;32mI (105123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (105133) NimBLE: [0m
+
+[0;32mI (105603) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":180,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#00FFFF","active_color":"#00FFFF"}}[0m
+[0;32mI (106183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (106183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (106183) NimBLE: disc_mode=2[0m
+[0;32mI (106183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (106193) NimBLE: [0m
+
+[0;32mI (107083) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"PROXIMITY","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (107243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (107243) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (107243) NimBLE: disc_mode=2[0m
+[0;32mI (107243) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (107253) NimBLE: [0m
+
+[0;32mI (107743) lightstick_main: Status: mode=PROXIMITY color=#AA00FF free_heap=11592 min_heap=3092[0m
+[0;32mI (108073) mode_mgr: Mode change: PROXIMITY -> MANUAL[0m
+[0;32mI (108073) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (108073) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (108093) lightstick: Mode changed to MANUAL[0m
+[0;32mI (108093) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (117743) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=11596 min_heap=3092[0m
+[0;32mI (120533) heap_metrics: free:0x2d4c lfb:0x2600 min_free_ever:0xc14[0m
+[0;32mI (120533) wifi_metrics: Wi-Fi RSSI crossed threshold -56[0m
+[0;32mI (120533) wifi_metrics: rssi:-56 min_rssi_ever:-56[0m
+[0;33mW (123443) protocomm_httpd: Closing session with ID: 3227934658[0m
+[0;32mI (124323) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (124323) heap_metrics: free:0x1d58 lfb:0xc00 min_free_ever:0xc14[0m
+[0;32mI (124323) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (124333) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (124333) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (124343) protocomm_httpd: Data handler failed[0m
+[0;33mW (124343) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (124373) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (124373) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (124373) protocomm_httpd: Data handler failed[0m
+[0;33mW (124373) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (124413) protocomm_httpd: Closing session with ID: 3783544494[0m
+[0;32mI (124973) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (124973) heap_metrics: free:0x1d58 lfb:0xc00 min_free_ever:0xc14[0m
+[0;32mI (124973) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (124973) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (124983) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (124993) protocomm_httpd: Data handler failed[0m
+[0;33mW (124993) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (125023) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (125023) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (125023) protocomm_httpd: Data handler failed[0m
+[0;33mW (125023) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (125073) protocomm_httpd: Closing session with ID: 3250408107[0m
+[0;32mI (125713) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (125713) heap_metrics: free:0x1d58 lfb:0xc00 min_free_ever:0xc14[0m
+[0;32mI (125713) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (125723) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (125723) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (125733) protocomm_httpd: Data handler failed[0m
+[0;33mW (125733) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (125753) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (125753) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (125763) protocomm_httpd: Data handler failed[0m
+[0;33mW (125763) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (125803) protocomm_httpd: Closing session with ID: 4287109595[0m
+[0;32mI (126483) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (126483) heap_metrics: free:0x1de8 lfb:0xc00 min_free_ever:0xc14[0m
+[0;32mI (126483) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (126493) security1: Failed to allocate encrypt/decrypt buf len 3517[0m
+[1;31mE (126493) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (126503) protocomm_httpd: Data handler failed[0m
+[0;33mW (126503) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (126533) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (126543) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (126543) protocomm_httpd: Data handler failed[0m
+[0;33mW (126543) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (126573) protocomm_httpd: Closing session with ID: 1831618842[0m
+[0;32mI (127113) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (127123) heap_metrics: free:0x1d58 lfb:0xc00 min_free_ever:0xc14[0m
+[0;32mI (127123) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (127123) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (127133) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (127133) protocomm_httpd: Data handler failed[0m
+[0;33mW (127133) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (127163) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (127163) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (127163) protocomm_httpd: Data handler failed[0m
+[0;33mW (127163) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (127203) protocomm_httpd: Closing session with ID: 3769817593[0m
+[0;32mI (127713) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (127713) heap_metrics: free:0x10d8 lfb:0xb00 min_free_ever:0x248[0m
+[0;32mI (127713) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (127713) esp_local_ctrl_handler: System out of memory[0m
+[1;31mE (127723) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (127723) protocomm_httpd: Data handler failed[0m
+[0;33mW (127733) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (127743) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=8284 min_heap=584[0m
+[0;32mI (127743) esp_insights: Sending data to cloud[0m
+[1;31mE (127753) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (127763) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (127763) protocomm_httpd: Data handler failed[0m
+[0;33mW (127763) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (127793) protocomm_httpd: Closing session with ID: 4262463190[0m
+[0;32mI (128323) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (128333) heap_metrics: free:0x46c lfb:0x380 min_free_ever:0x248[0m
+[0;32mI (128333) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (132753) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (132753) heap_metrics: free:0x1ddc lfb:0xc00 min_free_ever:0x248[0m
+[0;32mI (132763) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (132763) security1: Failed to allocate encrypt/decrypt buf len 3517[0m
+[1;31mE (132763) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (132773) protocomm_httpd: Data handler failed[0m
+[0;33mW (132783) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (133263) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (133263) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (133263) protocomm_httpd: Data handler failed[0m
+[0;33mW (133273) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133613) protocomm_httpd: Closing session with ID: 1416889738[0m
+[0;32mI (134153) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (134163) heap_metrics: free:0x18a0 lfb:0xc00 min_free_ever:0x248[0m
+[0;32mI (134163) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (134163) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (134173) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (134173) transport_base: esp_tls_conn_write error, errno=Success[0m
+[1;31mE (134183) mqtt_client: Writing failed: errno=0[0m
+[1;31mE (134183) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;32mI (134163) heap_metrics: free:0x1ddc lfb:0xc00 min_free_ever:0x248[0m
+[0;33mW (134203) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (134213) heap: alloc_fail size:0xdbd func:heap_caps_malloc[0m
+[1;31mE (134223) security1: Failed to allocate encrypt/decrypt buf len 3517[0m
+[1;31mE (134223) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (134233) protocomm_httpd: Data handler failed[0m
+[0;33mW (134233) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (134213) esp_mqtt_glue: MQTT Publish failed[0m
+[1;31mE (134263) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (134263) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (134273) protocomm_httpd: Data handler failed[0m
+[0;33mW (134273) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (134303) protocomm_httpd: Closing session with ID: 1092173131[0m
+[0;33mW (135163) protocomm_httpd: Closing session with ID: 3540845269[0m
+[0;33mW (135583) protocomm_httpd: Closing session with ID: 2763166[0m
+[0;33mW (136013) protocomm_httpd: Closing session with ID: 3375199499[0m
+[1;31mE (136023) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (136023) security1: Session setup error 259[0m
+[1;31mE (136023) protocomm_httpd: Data handler failed[0m
+[0;33mW (136023) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (136033) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (136053) protocomm_httpd: Closing session with ID: 835260875[0m
+[1;31mE (136053) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (136053) security1: Session setup error 259[0m
+[1;31mE (136053) protocomm_httpd: Data handler failed[0m
+[0;33mW (136063) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (136073) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (136113) protocomm_httpd: Closing session with ID: 2354573258[0m
+[1;31mE (136113) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (136113) security1: Session setup error 259[0m
+[1;31mE (136113) protocomm_httpd: Data handler failed[0m
+[0;33mW (136123) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (136123) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (136153) protocomm_httpd: Closing session with ID: 3713594249[0m
+[1;31mE (136153) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (136153) security1: Session setup error 259[0m
+[1;31mE (136153) protocomm_httpd: Data handler failed[0m
+[0;33mW (136163) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (136173) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (137753) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=23224 min_heap=584[0m
+[0;33mW (141153) protocomm_httpd: Closing session with ID: 2775520384[0m
+[0;33mW (141583) protocomm_httpd: Closing session with ID: 1496828228[0m
+[0;33mW (142013) protocomm_httpd: Closing session with ID: 3101611284[0m
+[1;31mE (142013) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (142013) security1: Session setup error 259[0m
+[1;31mE (142023) protocomm_httpd: Data handler failed[0m
+[0;33mW (142023) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (142033) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (142043) protocomm_httpd: Closing session with ID: 3423109693[0m
+[1;31mE (142043) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (142053) security1: Session setup error 259[0m
+[1;31mE (142053) protocomm_httpd: Data handler failed[0m
+[0;33mW (142053) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (142063) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (142073) protocomm_httpd: Closing session with ID: 2204481011[0m
+[1;31mE (142083) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (142083) security1: Session setup error 259[0m
+[1;31mE (142083) protocomm_httpd: Data handler failed[0m
+[0;33mW (142083) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (142093) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (142103) protocomm_httpd: Closing session with ID: 1199661766[0m
+[1;31mE (142103) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (142113) security1: Session setup error 259[0m
+[1;31mE (142113) protocomm_httpd: Data handler failed[0m
+[0;33mW (142123) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (142123) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (144833) heap_metrics: free:0x104c lfb:0x600 min_free_ever:0x248[0m
+[0;32mI (144833) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (144833) heap_metrics: free:0x104c lfb:0x600 min_free_ever:0x248[0m
+[0;32mI (144833) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (144853) heap_metrics: free:0x2e4 lfb:0x160 min_free_ever:0x168[0m
+[0;32mI (144853) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (144853) heap_metrics: free:0x2e4 lfb:0x160 min_free_ever:0x168[0m
+[0;32mI (144863) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (144863) heap_metrics: free:0x144 lfb:0x74 min_free_ever:0xbc[0m
+[0;32mI (144873) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (144873) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (144883) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (144893) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (144893) heap_metrics: free:0x1318 lfb:0xc80 min_free_ever:0xbc[0m
+[0;32mI (144903) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (144903) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (144913) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (144913) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (144923) esp-tls: Failed to open new connection[0m
+[1;31mE (144923) transport_base: Failed to open a new connection[0m
+[1;31mE (144933) mqtt_client: Error transport connect[0m
+[1;31mE (144933) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (144953) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (147753) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=23392 min_heap=188[0m
+[0;32mI (150533) heap_metrics: free:0x5b60 lfb:0x2000 min_free_ever:0xbc[0m
+[0;32mI (150533) wifi_metrics: rssi:-56 min_rssi_ever:-56[0m
+[0;32mI (155583) heap_metrics: free:0x104c lfb:0x600 min_free_ever:0xbc[0m
+[0;32mI (155583) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (155583) heap_metrics: free:0x104c lfb:0x600 min_free_ever:0xbc[0m
+[0;32mI (155593) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (155593) heap_metrics: free:0x104c lfb:0x600 min_free_ever:0xbc[0m
+[0;32mI (155603) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (155623) heap_metrics: free:0x2d0 lfb:0x160 min_free_ever:0xbc[0m
+[0;32mI (155623) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (155623) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (155623) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (155633) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (155633) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (155643) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (155643) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (155653) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;33mW (155663) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (155663) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (155673) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (155673) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (155683) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (155683) esp-tls: Failed to open new connection[0m
+[1;31mE (155693) transport_base: Failed to open a new connection[0m
+[1;31mE (155703) mqtt_client: Error transport connect[0m
+[1;31mE (155703) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (155723) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;33mW (157533) protocomm_httpd: Closing session with ID: 1024290119[0m
+[0;33mW (157963) protocomm_httpd: Closing session with ID: 1438308955[0m
+[0;33mW (158393) protocomm_httpd: Closing session with ID: 517259564[0m
+[1;31mE (158393) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (158393) security1: Session setup error 259[0m
+[1;31mE (158393) protocomm_httpd: Data handler failed[0m
+[0;33mW (158403) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (158403) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (158423) protocomm_httpd: Closing session with ID: 3494280091[0m
+[0;33mW (158853) protocomm_httpd: Closing session with ID: 3326525522[0m
+[1;31mE (158853) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (158853) security1: Session setup error 259[0m
+[1;31mE (158853) protocomm_httpd: Data handler failed[0m
+[0;33mW (158863) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (158863) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (158873) protocomm_httpd: Closing session with ID: 1827084255[0m
+[1;31mE (158883) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (158883) security1: Session setup error 259[0m
+[1;31mE (158883) protocomm_httpd: Data handler failed[0m
+[0;33mW (158893) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (158903) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (158913) protocomm_httpd: Closing session with ID: 586838307[0m
+[0;33mW (159343) protocomm_httpd: Closing session with ID: 1630598497[0m
+[1;31mE (159343) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (159343) security1: Session setup error 259[0m
+[1;31mE (159343) protocomm_httpd: Data handler failed[0m
+[0;33mW (159353) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (159353) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (159363) protocomm_httpd: Closing session with ID: 1061864255[0m
+[1;31mE (159363) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (159373) security1: Session setup error 259[0m
+[1;31mE (159373) protocomm_httpd: Data handler failed[0m
+[0;33mW (159383) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (159393) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (159403) protocomm_httpd: Closing session with ID: 1691178334[0m
+[0;33mW (159823) protocomm_httpd: Closing session with ID: 3777786600[0m
+[1;31mE (159823) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (159823) security1: Session setup error 259[0m
+[1;31mE (159823) protocomm_httpd: Data handler failed[0m
+[0;33mW (159833) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (159833) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (159853) protocomm_httpd: Closing session with ID: 3747434220[0m
+[1;31mE (159853) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (159853) security1: Session setup error 259[0m
+[1;31mE (159853) protocomm_httpd: Data handler failed[0m
+[0;33mW (159863) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (159873) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (159873) protocomm_httpd: Closing session with ID: 4168599883[0m
+[0;33mW (160313) protocomm_httpd: Closing session with ID: 3216445899[0m
+[1;31mE (160313) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (160313) security1: Session setup error 259[0m
+[1;31mE (160313) protocomm_httpd: Data handler failed[0m
+[0;33mW (160313) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (160323) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (160333) protocomm_httpd: Closing session with ID: 1117801317[0m
+[1;31mE (160333) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (160343) security1: Session setup error 259[0m
+[1;31mE (160343) protocomm_httpd: Data handler failed[0m
+[0;33mW (160353) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (160353) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;33mW (160363) protocomm_httpd: Closing session with ID: 3161698451[0m
+[1;31mE (160373) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (160373) security1: Session setup error 259[0m
+[1;31mE (160373) protocomm_httpd: Data handler failed[0m
+[0;33mW (160383) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (160393) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (160393) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=19492 min_heap=156[0m
+[0;33mW (160433) protocomm_httpd: Closing session with ID: 2401613063[0m
+[1;31mE (160443) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (160443) security1: Session setup error 259[0m
+[1;31mE (160443) protocomm_httpd: Data handler failed[0m
+[0;33mW (160443) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (160453) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (160473) protocomm_httpd: Closing session with ID: 3107475401[0m
+[1;31mE (160483) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (160483) security1: Session setup error 259[0m
+[1;31mE (160483) protocomm_httpd: Data handler failed[0m
+[0;33mW (160483) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (160493) protocomm_httpd: Resetting socket session id as socket 57was closed[0m
+[0;32mI (413) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (413) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (423) wifi:Init static rx buffer num: 3[0m
+[0;32mI (423) wifi:Init dynamic rx buffer num: 8[0m
+[0;32mI (433) wifi_init: accept mbox: 6[0m
+[0;32mI (433) wifi_init: tcpip mbox: 32[0m
+[0;32mI (433) wifi_init: udp mbox: 6[0m
+[0;32mI (433) wifi_init: tcp mbox: 6[0m
+[0;32mI (443) wifi_init: tcp tx win: 5760[0m
+[0;32mI (443) wifi_init: tcp rx win: 5760[0m
+[0;32mI (443) wifi_init: tcp mss: 1440[0m
+[0;32mI (443) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (453) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (463) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (473) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|48F6EE21345C[0m
+[0;32mI (473) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (473) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (473) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (483) esp_rmaker_node: Node ID ----- VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (493) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (493) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (493) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (503) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (503) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (513) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (533) heap_metrics: free:0x2114c lfb:0x1c000 min_free_ever:0x21148[0m
+[0;32mI (533) esp_insights: =========================================[0m
+[0;32mI (533) esp_insights: Insights enabled for Node ID VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (543) esp_insights: =========================================[0m
+[1;31mE (543) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (553) app_insights: Failed to enabled insights command response[0m
+[0;32mI (563) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (563) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (573) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (573) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (583) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (593) esp_rmaker_local: Event 7[0m
+[0;32mI (593) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (643) wifi:mode : sta (48:f6:ee:21:34:5c)[0m
+[0;32mI (643) wifi:enable tsf[0m
+[0;32mI (3053) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3063) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3063) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3073) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3183) wifi:connected with IMC Lab, aid = 2, channel 11, BW20, bssid = c6:b2:5b:8b:f7:86[0m
+[0;32mI (3183) wifi:security: WPA2-PSK, phy: bgn, rssi: -59[0m
+[0;32mI (3193) wifi:pm start, type: 1[0m
+
+[0;32mI (3193) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3193) wifi:set rx beacon pti, rx_bcn_pti: 14, bcn_timeout: 25000, mt_pti: 14, mt_time: 10000[0m
+[0;32mI (3223) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3223) wifi_metrics: Wi-Fi RSSI crossed threshold -58[0m
+[0;32mI (4233) app_wifi: Connected with IP Address:192.168.110.218[0m
+[0;32mI (4233) esp_netif_handlers: sta ip: 192.168.110.218, mask: 255.255.255.0, gw: 192.168.110.1[0m
+[0;32mI (4233) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (4233) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (4243) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (4253) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (4253) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (4263) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (4273) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (4273) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (4283) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (4293) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (4293) esp_https_server: Starting server[0m
+[0;32mI (4303) esp_https_server: Server listening on port 8080[0m
+[0;32mI (4303) esp_rmaker_local: esp_local_ctrl service started with name : VMz6JKjpgcaTrRp8MKm5yY[0m
+[0;32mI (4313) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (4323) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (4323) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (4333) esp_insights: Insights metadata changed[0m
+[0;33mW (4333) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (4363) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (5283) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (7013) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (7013) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (7013) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (7023) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (7093) lightstick: Boot complete, Wi-Fi connected, free heap=74524[0m
+[0;32mI (7093) esp_insights: Sending data to cloud[0m
+[0;32mI (7093) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=67520 min_heap=67172[0m
+[0;32mI (7103) esp_insights: Sending data to cloud[0m
+[0;32mI (7323) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (7333) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (7333) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"Lightstick","Power":true,"Brightness":25,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","event_color":"#FFE83D","event_scene":0,"event_rev":4,"manual_effect":"STATIC","proximity_enabled":true,"proximity_threshold":-75,"active_color":"#AA00FF"},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"63b31a5d","Type":1}}[0m
+[0;32mI (7383) esp_rmaker_ota_using_topics: Subscribing to: node/VMz6JKjpgcaTrRp8MKm5yY/otaurl[0m
+[0;32mI (7833) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (8143) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (8143) mode_mgr: Cached Event sequence (1 colors, rev=4) while in MANUAL[0m
+[0;33mW (8143) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (8153) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (8163) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","active_color":"#AA00FF"}}[0m
+[0;32mI (12393) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;33mW (16313) protocomm_httpd: Closing session with ID: 1007081138[0m
+[0;33mW (16733) protocomm_httpd: Closing session with ID: 616906091[0m
+[1;31mE (16733) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (16733) security1: Session setup error 259[0m
+[1;31mE (16733) protocomm_httpd: Data handler failed[0m
+[0;33mW (16733) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (16743) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (16773) protocomm_httpd: Closing session with ID: 4068039394[0m
+[1;31mE (16773) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (16773) security1: Session setup error 259[0m
+[1;31mE (16773) protocomm_httpd: Data handler failed[0m
+[0;33mW (16773) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (16783) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (16793) protocomm_httpd: Closing session with ID: 1154812963[0m
+[1;31mE (16793) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (16803) security1: Session setup error 259[0m
+[1;31mE (16803) protocomm_httpd: Data handler failed[0m
+[0;33mW (16813) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (16813) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (17103) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=78284 min_heap=59812[0m
+[0;33mW (20543) protocomm_httpd: Closing session with ID: 2427485414[0m
+[0;33mW (20973) protocomm_httpd: Closing session with ID: 37866301[0m
+[0;33mW (21403) protocomm_httpd: Closing session with ID: 2868431266[0m
+[1;31mE (21413) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21413) security1: Session setup error 259[0m
+[1;31mE (21413) protocomm_httpd: Data handler failed[0m
+[0;33mW (21413) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21423) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (21483) protocomm_httpd: Closing session with ID: 1867652742[0m
+[1;31mE (21483) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21483) security1: Session setup error 259[0m
+[1;31mE (21483) protocomm_httpd: Data handler failed[0m
+[0;33mW (21483) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21493) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (21503) protocomm_httpd: Closing session with ID: 463265594[0m
+[1;31mE (21503) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21513) security1: Session setup error 259[0m
+[1;31mE (21513) protocomm_httpd: Data handler failed[0m
+[0;33mW (21523) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21523) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (21543) protocomm_httpd: Closing session with ID: 2276721236[0m
+[1;31mE (21553) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (21553) security1: Session setup error 259[0m
+[1;31mE (21553) protocomm_httpd: Data handler failed[0m
+[0;33mW (21553) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (21563) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (26363) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (26373) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (26373) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (26373) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (26393) lightstick: Mode changed to MUSIC[0m
+[0;32mI (26393) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (27103) lightstick_main: Status: mode=MUSIC color=#AA00FF free_heap=77400 min_heap=59812[0m
+[0;32mI (28003) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (28003) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (28013) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (28013) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (28033) lightstick: Mode changed to MANUAL[0m
+[0;32mI (28033) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (30533) heap_metrics: free:0x12e78 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (30533) wifi_metrics: rssi:-58 min_rssi_ever:-58[0m
+[0;33mW (31293) protocomm_httpd: Closing session with ID: 4227058882[0m
+[0;33mW (31723) protocomm_httpd: Closing session with ID: 498886836[0m
+[0;33mW (32143) protocomm_httpd: Closing session with ID: 317503288[0m
+[1;31mE (32143) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (32143) security1: Session setup error 259[0m
+[1;31mE (32143) protocomm_httpd: Data handler failed[0m
+[0;33mW (32153) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32163) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (32173) protocomm_httpd: Closing session with ID: 2282525888[0m
+[1;31mE (32173) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (32173) security1: Session setup error 259[0m
+[1;31mE (32183) protocomm_httpd: Data handler failed[0m
+[0;33mW (32183) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32193) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (32203) protocomm_httpd: Closing session with ID: 1520056069[0m
+[1;31mE (32203) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (32203) security1: Session setup error 259[0m
+[1;31mE (32213) protocomm_httpd: Data handler failed[0m
+[0;33mW (32213) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32223) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (32233) protocomm_httpd: Closing session with ID: 3596717984[0m
+[1;31mE (32233) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (32233) security1: Session setup error 259[0m
+[1;31mE (32243) protocomm_httpd: Data handler failed[0m
+[0;33mW (32243) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (32253) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (37023) protocomm_httpd: Closing session with ID: 1582743241[0m
+[0;33mW (37443) protocomm_httpd: Closing session with ID: 3414657671[0m
+[0;33mW (37863) protocomm_httpd: Closing session with ID: 4018368599[0m
+[1;31mE (37873) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (37873) security1: Session setup error 259[0m
+[1;31mE (37873) protocomm_httpd: Data handler failed[0m
+[0;33mW (37873) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (37883) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (37893) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=72648 min_heap=59812[0m
+[0;33mW (37973) protocomm_httpd: Closing session with ID: 350852884[0m
+[1;31mE (37973) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (37973) security1: Session setup error 259[0m
+[1;31mE (37973) protocomm_httpd: Data handler failed[0m
+[0;33mW (37973) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (37983) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (37993) protocomm_httpd: Closing session with ID: 1569735747[0m
+[1;31mE (37993) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (38003) security1: Session setup error 259[0m
+[1;31mE (38003) protocomm_httpd: Data handler failed[0m
+[0;33mW (38013) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (38013) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (38033) protocomm_httpd: Closing session with ID: 3798454672[0m
+[1;31mE (38033) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (38033) security1: Session setup error 259[0m
+[1;31mE (38043) protocomm_httpd: Data handler failed[0m
+[0;33mW (38043) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (38053) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (39793) protocomm_httpd: Closing session with ID: 1481796637[0m
+[0;33mW (40223) protocomm_httpd: Closing session with ID: 1313224964[0m
+[0;33mW (40643) protocomm_httpd: Closing session with ID: 2468427895[0m
+[1;31mE (40653) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (40653) security1: Session setup error 259[0m
+[1;31mE (40653) protocomm_httpd: Data handler failed[0m
+[0;33mW (40653) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (40663) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (40733) protocomm_httpd: Closing session with ID: 1931429014[0m
+[1;31mE (40733) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (40733) security1: Session setup error 259[0m
+[1;31mE (40733) protocomm_httpd: Data handler failed[0m
+[0;33mW (40743) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (40743) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (40753) protocomm_httpd: Closing session with ID: 3236078469[0m
+[1;31mE (40753) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (40763) security1: Session setup error 259[0m
+[1;31mE (40763) protocomm_httpd: Data handler failed[0m
+[0;33mW (40773) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (40773) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (40803) protocomm_httpd: Closing session with ID: 1429193036[0m
+[1;31mE (40803) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (40803) security1: Session setup error 259[0m
+[1;31mE (40803) protocomm_httpd: Data handler failed[0m
+[0;33mW (40813) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (40813) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (44183) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (44183) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (44193) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (44193) mode_mgr: Mode change: MANUAL -> EVENT[0m
+[0;32mI (44213) lightstick: Mode changed to EVENT[0m
+[0;32mI (44213) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (47893) lightstick_main: Status: mode=EVENT color=#FFE83D free_heap=75944 min_heap=59812[0m
+[0;33mW (51873) protocomm_httpd: Closing session with ID: 1107014890[0m
+[0;33mW (52323) protocomm_httpd: Closing session with ID: 1954720550[0m
+[0;33mW (52753) protocomm_httpd: Closing session with ID: 480012509[0m
+[1;31mE (52753) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (52753) security1: Session setup error 259[0m
+[1;31mE (52753) protocomm_httpd: Data handler failed[0m
+[0;33mW (52753) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (52763) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (52803) protocomm_httpd: Closing session with ID: 1612163178[0m
+[1;31mE (52803) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (52803) security1: Session setup error 259[0m
+[1;31mE (52813) protocomm_httpd: Data handler failed[0m
+[0;33mW (52813) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (52823) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (52833) protocomm_httpd: Closing session with ID: 624432146[0m
+[1;31mE (52833) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (52833) security1: Session setup error 259[0m
+[1;31mE (52843) protocomm_httpd: Data handler failed[0m
+[0;33mW (52843) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (52853) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (52873) protocomm_httpd: Closing session with ID: 4243049[0m
+[1;31mE (52873) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (52873) security1: Session setup error 259[0m
+[1;31mE (52873) protocomm_httpd: Data handler failed[0m
+[0;33mW (52873) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (52883) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (57893) lightstick_main: Status: mode=EVENT color=#FFE83D free_heap=75944 min_heap=59812[0m
+[0;32mI (60383) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (60383) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (60533) heap_metrics: free:0x128a8 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (60533) wifi_metrics: rssi:-56 min_rssi_ever:-58[0m
+[0;32mI (67893) lightstick_main: Status: mode=EVENT color=#FFE83D free_heap=75848 min_heap=59812[0m
+[0;32mI (67893) esp_insights: Sending data to cloud[0m
+[0;32mI (75563) lightstick_main: Woke up from Auto Light Sleep via GPIO9[0m
+[0;32mI (77893) lightstick_main: Status: mode=EVENT color=#FFE83D free_heap=75848 min_heap=59812[0m
+[0;32mI (80123) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (80133) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=0, rev=2[0m
+[0;32mI (80143) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#4489FF"}}[0m
+[0;32mI (87893) lightstick_main: Status: mode=EVENT color=#4489FF free_heap=75812 min_heap=59812[0m
+[0;32mI (90533) heap_metrics: free:0x12824 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (90533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (91293) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (91293) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=3[0m
+[0;32mI (91303) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#FF5454"}}[0m
+[0;32mI (97893) lightstick_main: Status: mode=EVENT color=#FF5454 free_heap=75804 min_heap=59812[0m
+[0;32mI (105113) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (105113) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=4[0m
+[0;32mI (105123) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#00FFA1"}}[0m
+[0;32mI (107893) lightstick_main: Status: mode=EVENT color=#00FFA1 free_heap=75796 min_heap=59812[0m
+[0;32mI (110643) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (110643) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=5[0m
+[0;32mI (110653) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#4489FF"}}[0m
+[0;32mI (114333) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (114333) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=6[0m
+[0;32mI (114343) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#FF5454"}}[0m
+[0;33mW (114563) protocomm_httpd: Closing session with ID: 2603959743[0m
+[0;32mI (115293) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (117893) lightstick_main: Status: mode=EVENT color=#FF5454 free_heap=75540 min_heap=59812[0m
+[0;32mI (117913) evt_bcast: Received event broadcast (90 bytes)[0m
+[0;32mI (117913) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=7[0m
+[0;32mI (117923) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","active_color":"#FFB54F"}}[0m
+[0;32mI (120533) heap_metrics: free:0x12724 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (120533) wifi_metrics: rssi:-49 min_rssi_ever:-58[0m
+[0;32mI (127893) lightstick_main: Status: mode=EVENT color=#FFB54F free_heap=75576 min_heap=59812[0m
+[0;32mI (127893) esp_insights: Sending data to cloud[0m
+[0;32mI (133693) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[1;31mE (133723) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (133723) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (133723) protocomm_httpd: Data handler failed[0m
+[0;33mW (133723) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (133753) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (133753) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (133753) protocomm_httpd: Data handler failed[0m
+[0;33mW (133753) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (133793) protocomm_httpd: Closing session with ID: 771184753[0m
+[0;33mW (134413) protocomm_httpd: Closing session with ID: 3515198512[0m
+[0;33mW (134833) protocomm_httpd: Closing session with ID: 2521193037[0m
+[1;31mE (134833) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (134833) security1: Session setup error 259[0m
+[1;31mE (134833) protocomm_httpd: Data handler failed[0m
+[0;33mW (134843) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (134853) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (134883) protocomm_httpd: Closing session with ID: 2081908560[0m
+[1;31mE (134883) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (134883) security1: Session setup error 259[0m
+[1;31mE (134893) protocomm_httpd: Data handler failed[0m
+[0;33mW (134893) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (134903) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (134913) protocomm_httpd: Closing session with ID: 3983878826[0m
+[1;31mE (134913) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (134923) security1: Session setup error 259[0m
+[1;31mE (134923) protocomm_httpd: Data handler failed[0m
+[0;33mW (134923) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (134933) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (134953) protocomm_httpd: Closing session with ID: 2843752354[0m
+[1;31mE (134953) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (134953) security1: Session setup error 259[0m
+[1;31mE (134953) protocomm_httpd: Data handler failed[0m
+[0;33mW (134963) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (134963) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (135663) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (135663) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (135933) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (135933) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (135943) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (135943) mode_mgr: Mode change: EVENT -> MANUAL[0m
+[0;32mI (135963) lightstick: Mode changed to MANUAL[0m
+[0;32mI (135963) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (137893) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=75644 min_heap=59812[0m
+[0;32mI (138603) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":71}}[0m
+[0;32mI (138603) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (138603) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (138623) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":71}}[0m
+[0;32mI (140953) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":89}}[0m
+[0;32mI (140953) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (140953) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (140973) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":89}}[0m
+[0;32mI (144333) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":98}}[0m
+[0;32mI (144333) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (144333) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (144353) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":98}}[0m
+[0;32mI (146893) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (146893) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (146893) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (146913) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (147893) lightstick_main: Status: mode=MANUAL color=#AA00FF free_heap=75644 min_heap=59812[0m
+[0;32mI (148843) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":53}}[0m
+[0;32mI (148843) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (148843) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (148863) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":53}}[0m
+[0;32mI (150533) heap_metrics: free:0x1277c lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (150533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (150583) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":22}}[0m
+[0;32mI (150583) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (150583) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (150603) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":22}}[0m
+[0;32mI (152623) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (152633) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (152633) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (152643) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (154263) esp_rmaker_param: Received params: {"Lightstick":{"personal_color":"#FF0000"}}[0m
+[0;32mI (154263) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (154273) rmaker_adp: Write via Cloud: personal_color[0m
+[0;32mI (154283) esp_rmaker_param: Reporting params: {"Lightstick":{"personal_color":"#FF0000"}}[0m
+[0;32mI (156003) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":95}}[0m
+[0;32mI (156013) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (156013) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (156023) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":95}}[0m
+[0;32mI (157893) lightstick_main: Status: mode=MANUAL color=#FF0C0C free_heap=75616 min_heap=59812[0m
+[0;32mI (158153) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":63}}[0m
+[0;32mI (158163) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (158163) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (158173) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":63}}[0m
+[0;32mI (159893) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":45}}[0m
+[0;32mI (159903) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (159903) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (159913) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":45}}[0m
+[0;32mI (163073) esp_rmaker_param: Received params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (163073) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (163073) rmaker_adp: Write via Cloud: Saturation[0m
+[0;32mI (163093) esp_rmaker_param: Reporting params: {"Lightstick":{"Saturation":100}}[0m
+[0;32mI (167893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=76488 min_heap=59812[0m
+[0;32mI (177893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=77344 min_heap=59812[0m
+[0;32mI (180533) heap_metrics: free:0x12e20 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (180533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (187893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=77336 min_heap=59812[0m
+[0;32mI (187893) esp_insights: Sending data to cloud[0m
+[0;32mI (196103) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (196103) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (197893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=77336 min_heap=59812[0m
+[0;32mI (207893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=77336 min_heap=59812[0m
+[0;32mI (210533) heap_metrics: free:0x12e18 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (210533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (217893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=77336 min_heap=59812[0m
+[0;33mW (222263) protocomm_httpd: Closing session with ID: 666894976[0m
+[0;33mW (222703) protocomm_httpd: Closing session with ID: 881274976[0m
+[0;33mW (223123) protocomm_httpd: Closing session with ID: 1258562340[0m
+[1;31mE (223123) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (223123) security1: Session setup error 259[0m
+[1;31mE (223133) protocomm_httpd: Data handler failed[0m
+[0;33mW (223133) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (223143) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (223153) protocomm_httpd: Closing session with ID: 3967759174[0m
+[1;31mE (223153) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (223163) security1: Session setup error 259[0m
+[1;31mE (223163) protocomm_httpd: Data handler failed[0m
+[0;33mW (223163) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (223173) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (223183) protocomm_httpd: Closing session with ID: 2193231743[0m
+[1;31mE (223183) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (223193) security1: Session setup error 259[0m
+[1;31mE (223193) protocomm_httpd: Data handler failed[0m
+[0;33mW (223203) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (223203) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (223223) protocomm_httpd: Closing session with ID: 190113364[0m
+[1;31mE (223223) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (223223) security1: Session setup error 259[0m
+[1;31mE (223223) protocomm_httpd: Data handler failed[0m
+[0;33mW (223233) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (223233) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (227893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=76488 min_heap=59812[0m
+[0;32mI (231063) esp_rmaker_param: Received params: {"Lightstick":{"Name":"1"}}[0m
+[0;32mI (231063) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (231083) esp_rmaker_param: Reporting params: {"Lightstick":{"Name":"1"}}[0m
+[0;32mI (237893) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=76488 min_heap=59812[0m
+[0;32mI (240533) heap_metrics: free:0x12ac8 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (240533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;33mW (241113) protocomm_httpd: Closing session with ID: 4040148623[0m
+[0;32mI (242033) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (244283) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (245303) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (245303) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (245303) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (245303) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (245323) lightstick: Mode changed to MUSIC[0m
+[0;32mI (245323) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (247893) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76104 min_heap=59812[0m
+[0;32mI (247893) esp_insights: Sending data to cloud[0m
+[0;32mI (251243) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (257903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77368 min_heap=59812[0m
+[0;32mI (258303) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (267903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77368 min_heap=59812[0m
+[0;32mI (270533) heap_metrics: free:0x12e38 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (270533) wifi_metrics: rssi:-52 min_rssi_ever:-58[0m
+[0;32mI (277903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77368 min_heap=59812[0m
+[0;32mI (287903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77368 min_heap=59812[0m
+[0;32mI (297903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77360 min_heap=59812[0m
+[0;32mI (300533) heap_metrics: free:0x12e30 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (300533) wifi_metrics: rssi:-54 min_rssi_ever:-58[0m
+[0;32mI (305353) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (305353) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (307903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77356 min_heap=59812[0m
+[0;32mI (307903) esp_insights: Sending data to cloud[0m
+[0;32mI (317903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77356 min_heap=59812[0m
+[0;32mI (327903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77356 min_heap=59812[0m
+[0;32mI (330533) heap_metrics: free:0x12e2c lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (330533) wifi_metrics: rssi:-52 min_rssi_ever:-58[0m
+[0;32mI (337903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=77356 min_heap=59812[0m
+[0;32mI (347903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (357903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (360533) heap_metrics: free:0x1317c lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (360533) wifi_metrics: rssi:-53 min_rssi_ever:-58[0m
+[0;32mI (367903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (367903) esp_insights: Sending data to cloud[0m
+[0;32mI (377903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78160 min_heap=59812[0m
+[0;32mI (387903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (390533) heap_metrics: free:0x1317c lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (390533) wifi_metrics: rssi:-52 min_rssi_ever:-58[0m
+[0;32mI (397903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (407903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78160 min_heap=59812[0m
+[0;32mI (417903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (420533) heap_metrics: free:0x1317c lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (420533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (427903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=78204 min_heap=59812[0m
+[0;32mI (427903) esp_insights: Sending data to cloud[0m
+[0;32mI (434213) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (434223) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (434223) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (434223) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (434243) lightstick: Mode changed to MANUAL[0m
+[0;32mI (434243) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (437903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78064 min_heap=59812[0m
+[0;32mI (447903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78064 min_heap=59812[0m
+[0;32mI (450533) heap_metrics: free:0x130f0 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (450533) wifi_metrics: rssi:-53 min_rssi_ever:-58[0m
+[0;32mI (457903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78044 min_heap=59812[0m
+[0;32mI (461563) esp_rmaker_param: Received params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (461573) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (461573) rmaker_adp: Write via Cloud: manual_effect[0m
+[0;32mI (461583) esp_rmaker_param: Reporting params: {"Lightstick":{"manual_effect":"MUSIC"}}[0m
+[0;32mI (467903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (477903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78060 min_heap=59812[0m
+[0;32mI (480533) heap_metrics: free:0x130ec lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (480533) wifi_metrics: rssi:-54 min_rssi_ever:-58[0m
+[0;33mW (481433) protocomm_httpd: Closing session with ID: 3301617907[0m
+[0;32mI (482273) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (487903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (487903) esp_insights: Sending data to cloud[0m
+[0;32mI (488703) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (495623) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (497903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (502733) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (507903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (510533) heap_metrics: free:0x130f4 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (510533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (517903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (527903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (537903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (540533) heap_metrics: free:0x130f4 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (540533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (547903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (547903) esp_insights: Sending data to cloud[0m
+[0;32mI (550743) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (550743) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (557903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (567903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (570533) heap_metrics: free:0x130f4 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (570533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (577903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (587903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (597903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (600533) heap_metrics: free:0x130f4 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (600533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (607903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (607903) esp_insights: Sending data to cloud[0m
+[0;32mI (617903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78068 min_heap=59812[0m
+[0;32mI (627903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78040 min_heap=59812[0m
+[0;32mI (630533) heap_metrics: free:0x130d8 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (630533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (637903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78044 min_heap=59812[0m
+[0;32mI (647903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78044 min_heap=59812[0m
+[0;32mI (657903) lightstick_main: Status: mode=MANUAL color=#FF0000 free_heap=78044 min_heap=59812[0m
+[0;32mI (660533) heap_metrics: free:0x13264 lfb:0x10000 min_free_ever:0xe9a4[0m
+[0;32mI (660533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;33mW (663653) protocomm_httpd: Closing session with ID: 1562050104[0m
+[0;32mI (664223) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (666273) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (667493) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (667493) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (667503) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (667503) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (667523) lightstick: Mode changed to MUSIC[0m
+[0;32mI (667523) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (667903) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=76276 min_heap=59812[0m
+[0;32mI (667903) esp_insights: Sending data to cloud[0m
+[0;32mI (667943) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (667953) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (667953) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (667953) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (667973) lightstick: Mode changed to MANUAL[0m
+[0;32mI (667973) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (668723) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (668723) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (668723) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (668733) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (668743) lightstick: Mode changed to MUSIC[0m
+[0;32mI (668743) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (669643) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (669653) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (669653) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (669653) mode_mgr: Mode change: MUSIC -> PROXIMITY[0m
+[0;32mI (669663) BLE_INIT: BT controller compile version [2edb0b0][0m
+[0;32mI (669663) BLE_INIT: Using main XTAL as clock source[0m
+[0;33mW (669673) BLE_INIT: light sleep mode will not be able to apply when bluetooth is enabled.[0m
+[0;32mI (669683) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (669693) BLE_INIT: Bluetooth MAC: 48:f6:ee:21:34:5e[0m
+[0;32mI (669703) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (669703) NimBLE: Failed to restore IRKs from store; status=8[0m
+
+[0;32mI (669703) ble_prox: NimBLE synced (self_id=0xEE21345C)[0m
+[0;32mI (669713) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (669713) NimBLE: disc_mode=2[0m
+[0;32mI (669713) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (669723) NimBLE: [0m
+
+[0;32mI (669733) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (669733) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (669743) NimBLE: duration=forever[0m
+[0;32mI (669743) NimBLE: [0m
+
+[0;32mI (669743) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (669763) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (669763) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (670673) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (670673) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (670673) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (670673) mode_mgr: Mode change: PROXIMITY -> EVENT[0m
+[0;32mI (670683) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (670693) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (670703) lightstick: Mode changed to EVENT[0m
+[0;32mI (670703) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (671593) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (671593) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (671593) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (671603) mode_mgr: Mode change: EVENT -> MANUAL[0m
+[0;32mI (671613) lightstick: Mode changed to MANUAL[0m
+[0;32mI (671613) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (672413) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (672413) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (672413) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (672423) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (672433) lightstick: Mode changed to MUSIC[0m
+[0;32mI (672433) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (673333) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (673333) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (673333) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (673343) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (673353) lightstick: Mode changed to MANUAL[0m
+[0;32mI (673353) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (673843) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (673843) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (673853) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (673853) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (673873) lightstick: Mode changed to MUSIC[0m
+[0;32mI (673873) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (677913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14140 min_heap=6664[0m
+[1;31mE (678273) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (678273) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (678273) protocomm_httpd: Data handler failed[0m
+[0;33mW (678283) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (678313) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (678313) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (678313) protocomm_httpd: Data handler failed[0m
+[0;33mW (678313) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (678463) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (678463) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (678463) protocomm_httpd: Data handler failed[0m
+[0;33mW (678463) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (678473) protocomm_httpd: Closing session with ID: 2738767810[0m
+[0;33mW (678913) protocomm_httpd: Closing session with ID: 2620221477[0m
+[0;33mW (679343) protocomm_httpd: Closing session with ID: 2174683301[0m
+[1;31mE (679343) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (679343) security1: Session setup error 259[0m
+[1;31mE (679343) protocomm_httpd: Data handler failed[0m
+[0;33mW (679343) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (679353) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (679363) protocomm_httpd: Closing session with ID: 3317965660[0m
+[1;31mE (679373) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (679373) security1: Session setup error 259[0m
+[1;31mE (679373) protocomm_httpd: Data handler failed[0m
+[0;33mW (679383) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (679383) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (679413) protocomm_httpd: Closing session with ID: 2697125826[0m
+[1;31mE (679413) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (679413) security1: Session setup error 259[0m
+[1;31mE (679413) protocomm_httpd: Data handler failed[0m
+[0;33mW (679423) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (679433) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (679443) protocomm_httpd: Closing session with ID: 2543113652[0m
+[1;31mE (679443) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (679443) security1: Session setup error 259[0m
+[1;31mE (679453) protocomm_httpd: Data handler failed[0m
+[0;33mW (679453) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (679463) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;32mI (687913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=3588[0m
+[0;32mI (690533) heap_metrics: free:0x32f0 lfb:0x1d00 min_free_ever:0xe04[0m
+[0;32mI (690533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (697913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=3588[0m
+[0;32mI (707913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=3588[0m
+[0;32mI (717913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=3588[0m
+[0;32mI (720533) heap_metrics: free:0x32f0 lfb:0x1d00 min_free_ever:0xe04[0m
+[0;32mI (720533) wifi_metrics: rssi:-50 min_rssi_ever:-58[0m
+[0;32mI (727713) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (727713) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (727913) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=3588[0m
+[0;32mI (727913) esp_insights: Sending data to cloud[0m
+[0;32mI (737923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=2048[0m
+[0;32mI (747923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13076 min_heap=2048[0m
+[0;32mI (750533) heap_metrics: free:0x3314 lfb:0x1d00 min_free_ever:0x800[0m
+[0;32mI (750533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (757923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13076 min_heap=2048[0m
+[0;32mI (767923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13076 min_heap=2048[0m
+[0;32mI (777923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13076 min_heap=2048[0m
+[0;32mI (780533) heap_metrics: free:0x3314 lfb:0x1d00 min_free_ever:0x800[0m
+[0;32mI (780533) wifi_metrics: rssi:-55 min_rssi_ever:-58[0m
+[0;32mI (785023) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (785033) esp_rmaker_time: The current time is: Sun Dec 13 18:32:58 2026 +0800[CST], DST: No.[0m
+[0;32mI (787923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=2048[0m
+[0;32mI (787923) esp_insights: Sending data to cloud[0m
+[0;32mI (797923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=13040 min_heap=2048[0m
+[0;32mI (807923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14520 min_heap=2048[0m
+[0;32mI (810533) heap_metrics: free:0x38b8 lfb:0x2000 min_free_ever:0x800[0m
+[0;32mI (810533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (817923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14520 min_heap=2048[0m
+[0;32mI (827923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14520 min_heap=2048[0m
+[0;32mI (837923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14520 min_heap=2048[0m
+[0;32mI (840533) heap_metrics: free:0x38b8 lfb:0x2000 min_free_ever:0x800[0m
+[0;32mI (840533) wifi_metrics: rssi:-53 min_rssi_ever:-58[0m
+[0;32mI (847923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14520 min_heap=2048[0m
+[0;32mI (847923) esp_insights: Sending data to cloud[0m
+[0;33mW (856923) protocomm_httpd: Closing session with ID: 1282435902[0m
+[0;32mI (857503) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (857513) heap_metrics: free:0xfe4 lfb:0x600 min_free_ever:0x800[0m
+[0;32mI (857513) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (857923) lightstick_main: Status: mode=MUSIC color=#FF0000 free_heap=14112 min_heap=1860[0m
+[0;32mI (859393) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (859403) heap_metrics: free:0xee0 lfb:0x600 min_free_ever:0x744[0m
+[0;32mI (859403) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[0;32mI (860833) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (860833) heap_metrics: free:0xee0 lfb:0x600 min_free_ever:0x744[0m
+[0;32mI (860843) heap: alloc_fail size:0x65e func:heap_caps_malloc[0m
+[1;31mE (860863) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (860873) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (860873) protocomm_httpd: Data handler failed[0m
+[0;33mW (860873) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (860893) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (860893) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (860903) protocomm_httpd: Data handler failed[0m
+[0;33mW (860903) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (860933) protocomm_httpd: Closing session with ID: 2697195365[0m
+[0;32mI (861523) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (861523) heap_metrics: free:0x26b8 lfb:0xc00 min_free_ever:0x744[0m
+[0;32mI (861523) heap: alloc_fail size:0xdb2 func:heap_caps_malloc[0m
+[1;31mE (861533) security1: Failed to allocate encrypt/decrypt buf len 3506[0m
+[1;31mE (861533) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (861543) protocomm_httpd: Data handler failed[0m
+[0;33mW (861543) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (861573) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (861573) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (861573) protocomm_httpd: Data handler failed[0m
+[0;33mW (861583) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (861653) protocomm_httpd: Closing session with ID: 2390144060[0m
+[0;32mI (862343) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (862343) heap_metrics: free:0x2510 lfb:0xc00 min_free_ever:0x744[0m
+[0;32mI (862343) heap: alloc_fail size:0xdb2 func:heap_caps_malloc[0m
+[1;31mE (862353) security1: Failed to allocate encrypt/decrypt buf len 3506[0m
+[1;31mE (862353) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (862363) protocomm_httpd: Data handler failed[0m
+[0;33mW (862363) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (862393) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (862393) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (862393) protocomm_httpd: Data handler failed[0m
+[0;33mW (862393) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (862423) protocomm_httpd: Closing session with ID: 3432302219[0m
+[0;32mI (862953) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (862953) heap_metrics: free:0x2368 lfb:0xc00 min_free_ever:0x744[0m
+[0;32mI (862953) heap: alloc_fail size:0xdb2 func:heap_caps_malloc[0m
+[1;31mE (862953) security1: Failed to allocate encrypt/decrypt buf len 3506[0m
+[1;31mE (862963) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (862973) protocomm_httpd: Data handler failed[0m
+[0;33mW (862973) httpd_uri: httpd_uri: uri handler execution failed[0m
+[1;31mE (863003) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (863003) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (863003) protocomm_httpd: Data handler failed[0m
+[0;33mW (863013) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (863023) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (863023) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (863033) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (863033) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (863053) lightstick: Mode changed to MANUAL[0m
+[0;32mI (863053) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;33mW (863063) protocomm_httpd: Closing session with ID: 119571711[0m
+[0;32mI (863403) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (863403) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (863403) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (863403) mode_mgr: Mode change: MANUAL -> PROXIMITY[0m
+[0;32mI (863423) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (863423) NimBLE: disc_mode=2[0m
+[0;32mI (863423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (863433) NimBLE: [0m
+
+[0;32mI (863433) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (863433) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (863443) NimBLE: duration=forever[0m
+[0;32mI (863453) NimBLE: [0m
+
+[0;32mI (863463) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (863483) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (863483) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (863603) heap_metrics: free:0x175c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863603) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (863683) heap_metrics: free:0x175c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863683) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (863693) heap_metrics: free:0x175c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863693) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (863693) heap_metrics: free:0x175c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863703) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (863713) heap_metrics: free:0x172c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863713) heap: alloc_fail size:0x690 func:heap_caps_malloc[0m
+[1;31mE (863713) outbox: outbox_enqueue(53): Memory exhausted[0m
+[1;31mE (863723) esp_mqtt_glue: MQTT Publish failed[0m
+[0;32mI (863733) heap_metrics: free:0x172c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863733) heap: alloc_fail size:0x694 func:heap_caps_malloc[0m
+[1;31mE (863743) outbox: outbox_enqueue(53): Memory exhausted[0m
+[1;31mE (863743) esp_mqtt_glue: MQTT Publish failed[0m
+[0;32mI (863753) heap_metrics: free:0x125c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (863753) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (863763) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (863763) esp-tls-mbedtls: write error :-0x7F00[0m
+[1;31mE (863763) transport_base: esp_tls_conn_write error, errno=Success[0m
+[1;31mE (863773) mqtt_client: Writing failed: errno=0[0m
+[1;31mE (863773) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x8018, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (863793) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[1;31mE (863803) esp_mqtt_glue: MQTT Publish failed[0m
+[0;32mI (864433) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (864433) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (864433) NimBLE: disc_mode=2[0m
+[0;32mI (864433) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (864443) NimBLE: [0m
+
+[0;32mI (865023) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (865433) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (865433) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (865443) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (865443) mode_mgr: Mode change: PROXIMITY -> MUSIC[0m
+[0;32mI (865453) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (865453) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (865463) lightstick: Mode changed to MUSIC[0m
+[0;32mI (865463) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (865743) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (865743) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (865743) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (865753) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (865763) lightstick: Mode changed to MANUAL[0m
+[0;32mI (865763) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (865943) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (865943) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (865953) rmaker_adp: Write via Local: control_mode[0m
+[0;32mI (865953) mode_mgr: Mode change: MANUAL -> PROXIMITY[0m
+[0;32mI (865963) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (865963) NimBLE: disc_mode=2[0m
+[0;32mI (865963) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (865973) NimBLE: [0m
+
+[0;32mI (865983) NimBLE: GAP procedure initiated: discovery; [0m
+[0;32mI (865983) NimBLE: own_addr_type=0 filter_policy=0 passive=1 limited=0 filter_duplicates=0 [0m
+[0;32mI (865993) NimBLE: duration=forever[0m
+[0;32mI (865993) NimBLE: [0m
+
+[0;32mI (865993) ble_prox: BLE Proximity ACTIVE (threshold=-75 dBm)[0m
+[0;32mI (866013) lightstick: Mode changed to PROXIMITY[0m
+[0;32mI (866013) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"PROXIMITY"}}[0m
+[0;32mI (866993) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (866993) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (866993) NimBLE: disc_mode=2[0m
+[0;32mI (866993) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (867003) NimBLE: [0m
+
+[0;32mI (867923) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=23936 min_heap=564[0m
+[0;32mI (868053) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (868053) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (868053) NimBLE: disc_mode=2[0m
+[0;32mI (868053) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (868063) NimBLE: [0m
+
+[0;32mI (869113) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (869113) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (869113) NimBLE: disc_mode=2[0m
+[0;32mI (869113) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (869123) NimBLE: [0m
+
+[0;32mI (870173) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (870173) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (870173) NimBLE: disc_mode=2[0m
+[0;32mI (870173) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (870183) NimBLE: [0m
+
+[0;32mI (870533) heap_metrics: free:0x5d98 lfb:0x1a00 min_free_ever:0x234[0m
+[0;32mI (870533) wifi_metrics: rssi:-53 min_rssi_ever:-58[0m
+[0;32mI (871233) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (871233) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (871233) NimBLE: disc_mode=2[0m
+[0;32mI (871233) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (871243) NimBLE: [0m
+
+[0;32mI (872293) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (872293) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (872293) NimBLE: disc_mode=2[0m
+[0;32mI (872293) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (872303) NimBLE: [0m
+
+[0;32mI (873353) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (873353) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (873353) NimBLE: disc_mode=2[0m
+[0;32mI (873353) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (873363) NimBLE: [0m
+
+[0;32mI (874413) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (874413) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (874413) NimBLE: disc_mode=2[0m
+[0;32mI (874413) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (874423) NimBLE: [0m
+
+[0;32mI (874863) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (874863) heap_metrics: free:0x1f58 lfb:0xc00 min_free_ever:0x234[0m
+[0;32mI (874863) heap: alloc_fail size:0xdb6 func:heap_caps_malloc[0m
+[1;31mE (874863) security1: Failed to allocate encrypt/decrypt buf len 3510[0m
+[1;31mE (874873) protocomm: Encryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (874883) protocomm_httpd: Data handler failed[0m
+[0;33mW (874883) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (875053) heap_metrics: free:0x127c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (875063) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (875063) heap_metrics: free:0x127c lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (875063) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (875073) heap_metrics: free:0x1230 lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (875073) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (875083) heap_metrics: free:0x1230 lfb:0x600 min_free_ever:0x234[0m
+[0;32mI (875083) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (875103) heap_metrics: free:0x2f4 lfb:0x1b0 min_free_ever:0x198[0m
+[0;32mI (875103) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[0;32mI (875103) heap_metrics: free:0x2f4 lfb:0x1b0 min_free_ever:0x198[0m
+[0;32mI (875113) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[0;32mI (875123) heap_metrics: free:0x16c lfb:0x70 min_free_ever:0xf4[0m
+[0;32mI (875123) heap: alloc_fail size:0x104 func:heap_caps_calloc[0m
+[1;31mE (875123) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (875133) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (875143) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (875143) heap_metrics: free:0x156c lfb:0xe00 min_free_ever:0xd8[0m
+[0;32mI (875153) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (875153) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (875163) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (875163) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (875173) esp-tls: Failed to open new connection[0m
+[1;31mE (875173) transport_base: Failed to open a new connection[0m
+[1;31mE (875183) mqtt_client: Error transport connect[0m
+[1;31mE (875183) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (875203) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (875513) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (875513) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (875513) NimBLE: disc_mode=2[0m
+[0;32mI (875513) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (875523) NimBLE: [0m
+
+[1;31mE (876303) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (876303) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (876303) protocomm_httpd: Data handler failed[0m
+[0;33mW (876313) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (876423) protocomm_httpd: Closing session with ID: 1524608681[0m
+[0;32mI (876843) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (876843) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (876853) NimBLE: disc_mode=2[0m
+[0;32mI (876853) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (876863) NimBLE: [0m
+
+[0;32mI (877133) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (877913) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (877913) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (877913) NimBLE: disc_mode=2[0m
+[0;32mI (877913) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (877923) NimBLE: [0m
+
+[0;32mI (877923) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=23512 min_heap=216[0m
+[0;32mI (878973) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (878973) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (878973) NimBLE: disc_mode=2[0m
+[0;32mI (878973) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (878983) NimBLE: [0m
+
+[0;32mI (880033) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (880033) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (880033) NimBLE: disc_mode=2[0m
+[0;32mI (880033) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (880043) NimBLE: [0m
+
+[0;32mI (881093) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (881093) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (881093) NimBLE: disc_mode=2[0m
+[0;32mI (881093) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (881103) NimBLE: [0m
+
+[0;32mI (882153) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (882153) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (882153) NimBLE: disc_mode=2[0m
+[0;32mI (882153) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (882163) NimBLE: [0m
+
+[0;32mI (883213) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (883213) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (883213) NimBLE: disc_mode=2[0m
+[0;32mI (883213) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (883223) NimBLE: [0m
+
+[0;32mI (884273) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (884273) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (884273) NimBLE: disc_mode=2[0m
+[0;32mI (884273) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (884283) NimBLE: [0m
+
+[0;32mI (885333) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (885333) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (885333) NimBLE: disc_mode=2[0m
+[0;32mI (885333) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (885343) NimBLE: [0m
+
+[0;33mW (885813) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (885813) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (885823) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885823) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (885843) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885853) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (885853) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885853) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (885863) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885863) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (885873) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (885873) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (885883) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;33mW (885893) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (885893) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (885893) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (885903) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (885913) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (885913) esp-tls: Failed to open new connection[0m
+[1;31mE (885923) transport_base: Failed to open a new connection[0m
+[1;31mE (885923) mqtt_client: Error transport connect[0m
+[1;31mE (885923) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (885943) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (886403) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (886403) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (886403) NimBLE: disc_mode=2[0m
+[0;32mI (886403) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (886413) NimBLE: [0m
+
+[0;32mI (887463) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (887463) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (887463) NimBLE: disc_mode=2[0m
+[0;32mI (887463) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (887473) NimBLE: [0m
+
+[0;32mI (887933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=23512 min_heap=216[0m
+[0;32mI (888523) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (888523) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (888523) NimBLE: disc_mode=2[0m
+[0;32mI (888523) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (888533) NimBLE: [0m
+
+[0;32mI (889583) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (889583) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (889583) NimBLE: disc_mode=2[0m
+[0;32mI (889583) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (889593) NimBLE: [0m
+
+[0;32mI (890643) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (890643) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (890643) NimBLE: disc_mode=2[0m
+[0;32mI (890643) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (890653) NimBLE: [0m
+
+[0;32mI (891703) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (891703) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (891703) NimBLE: disc_mode=2[0m
+[0;32mI (891703) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (891713) NimBLE: [0m
+
+[0;32mI (892763) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (892763) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (892763) NimBLE: disc_mode=2[0m
+[0;32mI (892763) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (892773) NimBLE: [0m
+
+[0;32mI (893823) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (893823) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (893823) NimBLE: disc_mode=2[0m
+[0;32mI (893823) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (893833) NimBLE: [0m
+
+[0;32mI (894883) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (894883) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (894883) NimBLE: disc_mode=2[0m
+[0;32mI (894883) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (894893) NimBLE: [0m
+
+[0;32mI (895943) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (895943) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (895943) NimBLE: disc_mode=2[0m
+[0;32mI (895943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (895953) NimBLE: [0m
+
+[0;33mW (896573) heap_metrics: Failed to add heap metric key:free[0m
+[0;32mI (896583) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (896583) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (896583) heap_metrics: free:0x3b0 lfb:0x160 min_free_ever:0xd8[0m
+[0;33mW (896593) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (896603) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (896613) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (896623) heap_metrics: free:0x204 lfb:0x88 min_free_ever:0xd8[0m
+[0;33mW (896633) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (896633) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (896653) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (896653) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (896663) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (896673) heap_metrics: free:0x11c0 lfb:0x980 min_free_ever:0xd8[0m
+[0;33mW (896663) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (896683) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (896693) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (896703) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (896703) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (896713) esp-tls: Failed to open new connection[0m
+[1;31mE (896713) transport_base: Failed to open a new connection[0m
+[0;33mW (896703) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (896733) mqtt_client: Error transport connect[0m
+[1;31mE (896743) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (896753) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (897063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (897063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (897063) NimBLE: disc_mode=2[0m
+[0;32mI (897063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (897073) NimBLE: [0m
+
+[0;32mI (897933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=25716 min_heap=216[0m
+[0;32mI (898123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (898123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (898123) NimBLE: disc_mode=2[0m
+[0;32mI (898123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (898133) NimBLE: [0m
+
+[0;32mI (899183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (899183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (899183) NimBLE: disc_mode=2[0m
+[0;32mI (899183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (899193) NimBLE: [0m
+
+[0;32mI (900243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (900243) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (900243) NimBLE: disc_mode=2[0m
+[0;32mI (900243) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (900253) NimBLE: [0m
+
+[0;32mI (900533) heap_metrics: free:0x6474 lfb:0x2200 min_free_ever:0xd8[0m
+[0;32mI (900533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (901303) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (901303) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (901303) NimBLE: disc_mode=2[0m
+[0;32mI (901303) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (901313) NimBLE: [0m
+
+[0;32mI (902363) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (902363) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (902363) NimBLE: disc_mode=2[0m
+[0;32mI (902363) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (902373) NimBLE: [0m
+
+[0;32mI (903423) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (903423) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (903423) NimBLE: disc_mode=2[0m
+[0;32mI (903423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (903433) NimBLE: [0m
+
+[0;32mI (904483) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (904483) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (904483) NimBLE: disc_mode=2[0m
+[0;32mI (904483) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (904493) NimBLE: [0m
+
+[0;32mI (905543) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (905543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (905543) NimBLE: disc_mode=2[0m
+[0;32mI (905543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (905553) NimBLE: [0m
+
+[0;32mI (906603) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (906603) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (906603) NimBLE: disc_mode=2[0m
+[0;32mI (906603) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (906613) NimBLE: [0m
+
+[0;32mI (907663) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (907663) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (907663) NimBLE: disc_mode=2[0m
+[0;32mI (907663) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (907673) NimBLE: [0m
+
+[0;32mI (907933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=25716 min_heap=216[0m
+[0;32mI (907933) esp_insights: Sending data to cloud[0m
+[0;32mI (908723) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (908723) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908723) NimBLE: disc_mode=2[0m
+[0;32mI (908723) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (908733) NimBLE: [0m
+
+[0;32mI (909783) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (909783) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (909783) NimBLE: disc_mode=2[0m
+[0;32mI (909783) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (909793) NimBLE: [0m
+
+[0;32mI (910843) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (910843) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (910843) NimBLE: disc_mode=2[0m
+[0;32mI (910843) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (910853) NimBLE: [0m
+
+[0;32mI (911903) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (911903) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (911903) NimBLE: disc_mode=2[0m
+[0;32mI (911903) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (911913) NimBLE: [0m
+
+[0;32mI (912433) heap_metrics: free:0xb80 lfb:0x600 min_free_ever:0xd8[0m
+[0;32mI (912433) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (912443) heap_metrics: free:0x36c lfb:0x200 min_free_ever:0xd8[0m
+[0;32mI (912453) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[0;32mI (912453) heap_metrics: free:0x36c lfb:0x200 min_free_ever:0xd8[0m
+[0;32mI (912453) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[0;32mI (912463) heap_metrics: free:0x1c4 lfb:0x7c min_free_ever:0xd8[0m
+[0;32mI (912463) heap: alloc_fail size:0x20c func:heap_caps_calloc[0m
+[1;31mE (912473) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (912473) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (912483) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (912493) heap_metrics: free:0xe54 lfb:0x700 min_free_ever:0xc4[0m
+[0;32mI (912493) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (912503) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (912503) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (912513) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (912513) esp-tls: Failed to open new connection[0m
+[1;31mE (912523) transport_base: Failed to open a new connection[0m
+[1;31mE (912533) mqtt_client: Error transport connect[0m
+[1;31mE (912533) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (912543) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (913003) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (913003) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (913003) NimBLE: disc_mode=2[0m
+[0;32mI (913003) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (913013) NimBLE: [0m
+
+[0;32mI (914063) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (914063) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (914063) NimBLE: disc_mode=2[0m
+[0;32mI (914063) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (914073) NimBLE: [0m
+
+[0;32mI (915123) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (915123) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (915123) NimBLE: disc_mode=2[0m
+[0;32mI (915123) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (915133) NimBLE: [0m
+
+[0;32mI (916183) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (916183) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (916183) NimBLE: disc_mode=2[0m
+[0;32mI (916183) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (916193) NimBLE: [0m
+
+[0;32mI (917243) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (917243) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (917243) NimBLE: disc_mode=2[0m
+[0;32mI (917243) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (917253) NimBLE: [0m
+
+[0;32mI (917933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=25716 min_heap=196[0m
+[0;32mI (918303) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (918303) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (918303) NimBLE: disc_mode=2[0m
+[0;32mI (918303) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (918313) NimBLE: [0m
+
+[0;32mI (919363) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (919363) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (919363) NimBLE: disc_mode=2[0m
+[0;32mI (919363) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (919373) NimBLE: [0m
+
+[0;32mI (920423) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (920423) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (920423) NimBLE: disc_mode=2[0m
+[0;32mI (920423) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (920433) NimBLE: [0m
+
+[0;32mI (921483) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (921483) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (921483) NimBLE: disc_mode=2[0m
+[0;32mI (921483) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (921493) NimBLE: [0m
+
+[0;32mI (922543) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (922543) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (922543) NimBLE: disc_mode=2[0m
+[0;32mI (922543) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=192 adv_itvl_max=288[0m
+[0;32mI (922553) NimBLE: [0m
+
+[0;32mI (923553) mpu6050: No motion for 60 s -> entering Auto Light Sleep[0m
+[0;32mI (923553) app_pm: Auto Light Sleep: LED/I2S/BLE off, DFS 10MHz + Tickless Idle (Wi-Fi/COM kept; press GPIO9 to wake)[0m
+[0;32mI (923553) NimBLE: GAP procedure initiated: stop advertising.[0m
+
+[0;32mI (923563) ble_prox: BLE Proximity IDLE[0m
+[0;32mI (927933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=13112 min_heap=196[0m
+[0;32mI (928203) heap_metrics: free:0xf94 lfb:0x600 min_free_ever:0xc4[0m
+[0;32mI (928203) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (928213) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928223) heap_metrics: free:0x244 lfb:0x98 min_free_ever:0xc4[0m
+[0;33mW (928223) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928233) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (928243) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928253) heap_metrics: free:0x244 lfb:0x98 min_free_ever:0xc4[0m
+[0;32mI (928273) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (928273) heap_metrics: free:0x2c0 lfb:0x160 min_free_ever:0xc4[0m
+[0;33mW (928273) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928283) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (928293) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (928303) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (928313) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;33mW (928293) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928323) heap_metrics: free:0x1278 lfb:0xb00 min_free_ever:0xc4[0m
+[0;33mW (928333) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (928343) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (928353) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (928363) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (928363) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (928373) esp-tls: Failed to open new connection[0m
+[1;31mE (928373) transport_base: Failed to open a new connection[0m
+[0;33mW (928353) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (928393) mqtt_client: Error transport connect[0m
+[1;31mE (928393) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (928413) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (930533) heap_metrics: free:0x688c lfb:0x2200 min_free_ever:0xc4[0m
+[0;32mI (930533) wifi_metrics: rssi:-51 min_rssi_ever:-58[0m
+[0;32mI (937933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=26788 min_heap=196[0m
+[0;32mI (939063) heap_metrics: free:0x22c lfb:0x160 min_free_ever:0xb0[0m
+[0;32mI (939073) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (939073) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (939073) heap_metrics: free:0x22c lfb:0x160 min_free_ever:0x30[0m
+[0;32mI (939093) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (939093) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (939103) heap_metrics: free:0x2b0 lfb:0x160 min_free_ever:0x30[0m
+[0;32mI (939113) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (939123) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (939123) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (939133) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;33mW (939123) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (939143) heap_metrics: free:0x1260 lfb:0xb00 min_free_ever:0x30[0m
+[0;32mI (939153) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (939163) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (939163) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (939173) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (939183) esp-tls: Failed to open new connection[0m
+[1;31mE (939183) transport_base: Failed to open a new connection[0m
+[0;33mW (939163) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (939193) mqtt_client: Error transport connect[0m
+[1;31mE (939203) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (939223) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (946233) esp_rmaker_node_config: Generated Node config of length 3055[0m
+[0;32mI (947933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=26764 min_heap=48[0m
+[0;32mI (949813) heap_metrics: free:0x1040 lfb:0x600 min_free_ever:0x30[0m
+[0;32mI (949813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (949813) heap_metrics: free:0xfc0 lfb:0x600 min_free_ever:0x30[0m
+[0;32mI (949813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (949823) heap_metrics: free:0xf40 lfb:0x600 min_free_ever:0x30[0m
+[0;32mI (949823) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (949843) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (949853) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (949863) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (950173) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (951153) heap_metrics: free:0x2d88 lfb:0x1100 min_free_ever:0x30[0m
+[0;32mI (951153) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (951153) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (951153) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (951163) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (951163) esp-tls: Failed to open new connection[0m
+[1;31mE (951173) transport_base: Failed to open a new connection[0m
+[0;33mW (951153) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (951183) mqtt_client: Error transport connect[0m
+[1;31mE (951193) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (951213) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (957933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=26764 min_heap=48[0m
+[0;32mI (960533) heap_metrics: free:0x688c lfb:0x2200 min_free_ever:0x30[0m
+[0;32mI (960533) wifi_metrics: rssi:-54 min_rssi_ever:-58[0m
+[0;32mI (966803) heap_metrics: free:0x1050 lfb:0x600 min_free_ever:0x30[0m
+[0;32mI (966813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;32mI (966813) heap_metrics: free:0xfd0 lfb:0x600 min_free_ever:0x30[0m
+[0;32mI (966813) heap: alloc_fail size:0x6a4 func:heap_caps_malloc[0m
+[0;33mW (966833) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (966843) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (967153) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (967933) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=11948 min_heap=48[0m
+[0;32mI (967933) esp_insights: Sending data to cloud[0m
+[0;33mW (967933) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (968153) heap_metrics: free:0x2d68 lfb:0x1100 min_free_ever:0x30[0m
+[0;32mI (968153) heap: alloc_fail size:0x12a2 func:heap_caps_calloc[0m
+[1;31mE (968153) Dynamic Impl: alloc(4770 bytes) failed[0m
+[1;31mE (968153) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x7F00[0m
+[0;32mI (968163) esp-tls-mbedtls: Certificate verified.[0m
+[1;31mE (968163) esp-tls: Failed to open new connection[0m
+[1;31mE (968173) transport_base: Failed to open a new connection[0m
+[0;33mW (968153) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[1;31mE (968183) mqtt_client: Error transport connect[0m
+[1;31mE (968193) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x7f00, esp_tls_cert_verify_flags=0x0, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (968213) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (977943) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=26764 min_heap=48[0m
+[0;32mI (983813) heap_metrics: free:0x1e4 lfb:0x88 min_free_ever:0x30[0m
+[0;32mI (983823) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;33mW (983823) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (983823) heap_metrics: free:0x1e4 lfb:0x88 min_free_ever:0x30[0m
+[0;32mI (983843) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[0;32mI (983843) heap_metrics: free:0x24c lfb:0x160 min_free_ever:0x30[0m
+[0;33mW (983853) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/VMz6JKjpgcaTrRp8MKm5yY/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (983853) heap: alloc_fail size:0x214 func:heap_caps_calloc[0m
+[1;31mE (983863) esp-x509-crt-bundle: PK verify failed with error 0x4290[0m
+[1;31mE (983873) esp-x509-crt-bundle: Certificate matched but signature verification failed[0m
+[1;31mE (983883) esp-x509-crt-bundle: Failed to verify certificate[0m
+[0;32mI (983883) heap_metrics: free:0x1210 lfb:0xb00 min_free_ever:0x30[0m
+[0;32mI (983893) heap: alloc_fail size:0x1155 func:heap_caps_calloc[0m
+[1;31mE (983893) Dynamic Impl: alloc(4437 bytes) failed[0m
+[1;31mE (983903) esp-tls-mbedtls: mbedtls_ssl_handshake returned -0x3000[0m
+[0;32mI (983913) esp-tls-mbedtls: Failed to verify peer certificate![0m
+[1;31mE (983913) esp-tls: Failed to open new connection[0m
+[1;31mE (983923) transport_base: Failed to open a new connection[0m
+[0;32mI (983863) heap_metrics: free:0x258 lfb:0x160 min_free_ever:0x30[0m
+[0;32mI (983933) heap: alloc_fail size:0x7c func:heap_caps_malloc[0m
+[0;33mW (983933) wifi:m f null[0m
+
+[1;31mE (983943) mqtt_client: Error transport connect[0m
+[1;31mE (983943) esp_mqtt_glue: MQTT_EVENT_ERROR: error_type=1, esp_tls_last_esp_err=0x801a, esp_tls_stack_err=0x3000, esp_tls_cert_verify_flags=0xffffffff, esp_transport_sock_errno=0, connect_return_code=0[0m
+[0;33mW (983963) esp_mqtt_glue: MQTT Disconnected. Will try reconnecting in a while...[0m
+[0;32mI (987943) lightstick_main: Status: mode=PROXIMITY color=#FF0000 free_heap=26996 min_heap=48[0m
