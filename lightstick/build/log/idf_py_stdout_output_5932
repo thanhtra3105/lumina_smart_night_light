@@ -1,0 +1,364 @@
+Command: C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools/idf_monitor.py -p com11 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\lightstick.elf E:\THANHTRA\KI_9\PBL5\book-esp32c3-iot-projects-main\device_firmware\lightstick\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ADMIN\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Users\ADMIN\esp\v5.5.1\esp-idf\tools\idf.py' '-p' 'com11'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x5 (DOWNLOAD(USB/UART0/1))
+Saved PC:0x400462e2
+waiting for download
+[0;32mI (341) audio_i2s: I2S INMP441 ready (BCLK=4, WS=5, DIN=6)[0m
+[0;33mW (351) mpu6050: MPU6050 not detected on SDA=GPIO1 SCL=GPIO0, shake disabled[0m
+[0;32mI (361) button: IoT Button Version: 4.2.3[0m
+[0;32mI (361) lightstick_main: Mode button GPIO9 ready (1x: cycle mode, 3s: Wi-Fi reset, 10s: factory)[0m
+[0;32mI (371) lightstick_main: Action button GPIO10 ready (1x: preset color/action, 2x: Power)[0m
+[0;32mI (381) pp: pp rom version: 9387209[0m
+[0;32mI (381) net80211: net80211 rom version: 9387209[0m
+[0;32mI (401) wifi_init: accept mbox: 6[0m
+[0;32mI (401) wifi_init: tcpip mbox: 32[0m
+[0;32mI (401) wifi_init: udp mbox: 6[0m
+[0;32mI (401) wifi_init: tcp mbox: 6[0m
+[0;32mI (401) wifi_init: tcp tx win: 5760[0m
+[0;32mI (401) wifi_init: tcp rx win: 5760[0m
+[0;32mI (401) wifi_init: tcp mss: 1440[0m
+[0;32mI (411) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (411) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (421) esp_rmaker_work_queue: Work Queue 'rmaker_queue_ta' created.[0m
+[0;32mI (431) esp_mqtt_glue: AWS PPI: ?Platform=APN3|A0|RM|EX00|RMDev|1x0|ACEBE66D9E74[0m
+[0;32mI (431) esp_mqtt_glue: Initialising MQTT[0m
+[0;32mI (431) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (441) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (441) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (451) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (451) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (461) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (461) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (471) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (471) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (501) esp_insights: =========================================[0m
+[0;32mI (501) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (501) esp_insights: =========================================[0m
+[1;31mE (511) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (511) app_insights: Failed to enabled insights command response[0m
+[0;32mI (521) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (521) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (531) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (531) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (541) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (551) esp_rmaker_local: Event 7[0m
+[0;32mI (551) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (5161) app_wifi: Connected with IP Address:10.139.123.252[0m
+[0;32mI (5161) esp_netif_handlers: sta ip: 10.139.123.252, mask: 255.255.255.0, gw: 10.139.123.248[0m
+[0;32mI (5161) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (5161) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (5171) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (5181) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (5181) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (5191) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (5201) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (5201) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (5211) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (5221) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (5221) esp_https_server: Starting server[0m
+[0;32mI (5231) esp_https_server: Server listening on port 8080[0m
+[0;32mI (5231) esp_rmaker_local: esp_local_ctrl service started with name : 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (5241) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (5251) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (5251) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (5261) esp_insights: Insights metadata changed[0m
+[0;33mW (5261) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (5281) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (5291) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (6491) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (8011) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (8011) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (8011) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (8031) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (8291) lightstick: Boot complete, Wi-Fi connected, free heap=76764[0m
+[0;32mI (8291) esp_insights: Sending data to cloud[0m
+[0;32mI (8301) esp_insights: Sending data to cloud[0m
+[0;32mI (8361) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (8371) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (8381) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"3","Power":true,"Brightness":25,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","event_color":"#0077FF","event_scene":2,"event_rev":2,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#AA00FF","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"8c6a07e2","Type":1}}[0m
+[0;32mI (8421) esp_insights: Insights metadata changed[0m
+[0;32mI (8851) esp_rmaker_ota_using_topics: Subscribing to: node/64G39xFYc3uaPq3VCqnFdi/otaurl[0m
+[0;32mI (10721) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (10981) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (10981) mode_mgr: Cached Event sequence (3 colors, rev=2) while in MANUAL[0m
+[0;33mW (10981) insights_adp: Event update cached while in MANUAL mode (not applied to LED)[0m
+[0;32mI (10991) lightstick: Event cached/ignored in mode=MANUAL[0m
+[0;32mI (11001) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MANUAL","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#AA00FF","battery_level":0}}[0m
+[0;32mI (13561) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (13851) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (19611) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (23711) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[1;31mE (24721) esp_local_ctrl_handler: Unable to unpack payload data[0m
+[1;31mE (24721) protocomm: Request handler for esp_local_ctrl/control failed[0m
+[1;31mE (24721) protocomm_httpd: Data handler failed[0m
+[0;33mW (24731) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (24741) protocomm_httpd: Closing session with ID: 598499845[0m
+[0;33mW (25181) protocomm_httpd: Closing session with ID: 3949577328[0m
+[1;31mE (25181) security1: Secure session not established[0m
+[1;31mE (25181) protocomm: Decryption of response failed for endpoint esp_local_ctrl/control[0m
+[1;31mE (25191) protocomm_httpd: Data handler failed[0m
+[0;33mW (25191) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (25201) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;32mI (25851) esp_rmaker_param: Received params: {"Lightstick":{"Power":false}}[0m
+[0;32mI (25851) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (25861) rmaker_adp: Write via Cloud: Power[0m
+[0;32mI (25871) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":false}}[0m
+[0;33mW (26681) protocomm_httpd: Closing session with ID: 4097653112[0m
+[0;33mW (27111) protocomm_httpd: Closing session with ID: 3219154830[0m
+[1;31mE (27111) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (27111) security1: Session setup error 259[0m
+[1;31mE (27111) protocomm_httpd: Data handler failed[0m
+[0;33mW (27121) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (27121) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (27191) protocomm_httpd: Closing session with ID: 1221895303[0m
+[1;31mE (27191) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (27191) security1: Session setup error 259[0m
+[1;31mE (27201) protocomm_httpd: Data handler failed[0m
+[0;33mW (27201) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (27211) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (27241) protocomm_httpd: Closing session with ID: 3105250293[0m
+[1;31mE (27241) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (27241) security1: Session setup error 259[0m
+[1;31mE (27251) protocomm_httpd: Data handler failed[0m
+[0;33mW (27251) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (27261) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (29031) esp_rmaker_param: Received params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (29031) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (29031) rmaker_adp: Write via Cloud: Power[0m
+[0;32mI (29041) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true}}[0m
+[0;32mI (423) esp_mqtt_glue: MQTT LWT not configured[0m
+[0;33mW (433) esp_rmaker_mqtt_budget: MQTT Budgeting is not enabled.[0m
+[0;32mI (433) esp_rmaker_node: Node ID ----- 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (443) esp_rmaker_ota_using_topics: OTA enabled with Topics[0m
+[0;32mI (443) esp_rmaker_ota: OTA state = 2[0m
+[0;32mI (453) esp_rmaker_time: Initializing SNTP. Using the SNTP server: pool.ntp.org[0m
+[0;32mI (453) esp_rmaker_time_service: Time service enabled[0m
+[0;32mI (463) esp_rmaker_time: SNTP already initialized.[0m
+[0;33mW (463) app_insights: Event loop creation failed with ESP_ERR_INVALID_STATE. Proceeding since it must have been created elsewhere.[0m
+[0;32mI (493) esp_insights: =========================================[0m
+[0;32mI (493) esp_insights: Insights enabled for Node ID 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (493) esp_insights: =========================================[0m
+[1;31mE (503) insights_cmd_resp: Please enable CONFIG_ESP_INSIGHTS_CMD_RESP_ENABLED=y, line 672[0m
+[1;31mE (503) app_insights: Failed to enabled insights command response[0m
+[0;32mI (513) insights_adp: ESP Insights adapter initialized[0m
+[0;32mI (513) esp_rmaker_time: SNTP already initialized.[0m
+[0;32mI (523) esp_rmaker_core: Starting RainMaker Work Queue task[0m
+[0;32mI (523) esp_rmaker_work_queue: RainMaker Work Queue task started for work queue 'rmaker_queue_ta'.[0m
+[0;32mI (533) app_wifi: Already provisioned, starting Wi-Fi STA[0m
+[0;32mI (543) esp_rmaker_local: Event 7[0m
+[0;32mI (543) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;32mI (583) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (13823) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (13843) lightstick: Mode changed to MUSIC[0m
+[0;32mI (13843) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MUSIC","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#AA00FF","battery_level":100}}[0m
+[0;33mW (13853) esp_rmaker_param: Not reporting params since params mqtt not initialized yet.[0m
+[0;32mI (14093) app_wifi: Connected with IP Address:10.139.123.252[0m
+[0;32mI (14093) esp_netif_handlers: sta ip: 10.139.123.252, mask: 255.255.255.0, gw: 10.139.123.248[0m
+[0;32mI (14093) esp_rmaker_cmd_resp: Enabling Command-Response Module.[0m
+[0;32mI (14093) esp_rmaker_node: Node attribute cmd-resp created[0m
+[0;32mI (14103) esp_rmaker_param_cmd_resp: Enabling parameter command-response functionality[0m
+[0;32mI (14113) esp_rmaker_param_cmd_resp: Allocated 2048 bytes for command response buffer[0m
+[0;32mI (14113) esp_rmaker_common_cmd_resp: Registered command: cmd=1, access=7[0m
+[0;32mI (14123) esp_rmaker_param_cmd_resp: Registered standard set params command handler (id=1)[0m
+[0;32mI (14133) esp_rmaker_local: Enabling Local Control[0m
+[0;32mI (14133) esp_rmaker_local: Local Control Service Enabled[0m
+[0;32mI (14143) esp_rmaker_local: Starting ESP Local control with HTTP Transport and security version: 1[0m
+[0;32mI (14173) lightstick_main: Wi-Fi connected; waiting for RainMaker MQTT association...[0m
+[0;32mI (14173) esp_https_server: Starting server[0m
+[0;32mI (14173) esp_https_server: Server listening on port 8080[0m
+[0;32mI (14183) esp_rmaker_local: esp_local_ctrl service started with name : 64G39xFYc3uaPq3VCqnFdi[0m
+[0;32mI (14183) esp_mqtt_glue: Connecting to a1p72mufdu6064-ats.iot.us-east-1.amazonaws.com[0m
+[0;32mI (14193) esp_rmaker_core: Waiting for MQTT connection[0m
+[0;32mI (14203) esp_insights: Scheduling Insights timer for 60 seconds.[0m
+[0;32mI (14203) esp_insights: Insights metadata changed[0m
+[0;33mW (14213) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (14223) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;33mW (14233) esp_mqtt_glue: Dropping publish to $aws/rules/insights_message_delivery/node/64G39xFYc3uaPq3VCqnFdi/diagnostics/from-node: MQTT connect in progress[0m
+[0;32mI (15373) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (16993) esp_mqtt_glue: MQTT Connected[0m
+[0;32mI (16993) lightstick_main: RainMaker MQTT connected[0m
+[0;32mI (17003) esp_rmaker_cmd_resp: Checking for pending commands.[0m
+[0;32mI (17013) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (17193) lightstick: Boot complete, Wi-Fi connected, free heap=75740[0m
+[0;32mI (17193) esp_insights: Sending data to cloud[0m
+[0;32mI (17203) esp_insights: Sending data to cloud[0m
+[0;32mI (17343) esp_rmaker_core: User node mapping done, initializing MQTT parameters.[0m
+[0;32mI (17353) esp_rmaker_param: Params MQTT Init done.[0m
+[0;32mI (17353) esp_rmaker_param: Reporting params (init): {"Lightstick":{"Name":"3","Power":true,"Brightness":25,"Hue":280,"Saturation":100,"control_mode":"MUSIC","personal_color":"#AA00FF","event_color":"#0077FF","event_scene":2,"event_rev":2,"manual_effect":"STATIC","proximity_enabled":true,"shake_enabled":false,"proximity_threshold":-75,"active_color":"#AA00FF","battery_level":0},"Time":{"TZ":"","TZ-POSIX":""},"Schedule":{"Schedules":[]},"Scenes":{"Scenes":[]},"Local Control":{"POP":"8c6a07e2","Type":1}}[0m
+[0;32mI (17413) esp_rmaker_ota_using_topics: Subscribing to: node/64G39xFYc3uaPq3VCqnFdi/otaurl[0m
+[0;32mI (18233) evt_bcast: Connected to Event Broadcast broker, subscribing lightstick/event/v1/broadcast[0m
+[0;32mI (18663) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (18663) mode_mgr: Cached Event sequence (3 colors, rev=2) while in MUSIC[0m
+[0;33mW (18663) insights_adp: Event update cached while in MUSIC mode (not applied to LED)[0m
+[0;32mI (18673) lightstick: Event cached/ignored in mode=MUSIC[0m
+[0;32mI (18683) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"MUSIC","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#AA00FF","battery_level":0}}[0m
+[0;33mW (18703) protocomm_httpd: Closing session with ID: 4070871289[0m
+[0;33mW (19153) protocomm_httpd: Closing session with ID: 1190800317[0m
+[1;31mE (19153) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (19153) security1: Session setup error 259[0m
+[1;31mE (19153) protocomm_httpd: Data handler failed[0m
+[0;33mW (19163) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (19163) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (19193) protocomm_httpd: Closing session with ID: 3813304312[0m
+[1;31mE (19193) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (19193) security1: Session setup error 259[0m
+[1;31mE (19193) protocomm_httpd: Data handler failed[0m
+[0;33mW (19203) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (19203) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (19243) protocomm_httpd: Closing session with ID: 1005704051[0m
+[1;31mE (19243) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (19253) security1: Session setup error 259[0m
+[1;31mE (19253) protocomm_httpd: Data handler failed[0m
+[0;33mW (19253) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (19263) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (19273) protocomm_httpd: Closing session with ID: 1913354275[0m
+[1;31mE (19273) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (19283) security1: Session setup error 259[0m
+[1;31mE (19283) protocomm_httpd: Data handler failed[0m
+[0;33mW (19283) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (19293) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (22413) esp_rmaker_ota_using_topics: Fetching OTA details, if any.[0m
+[0;32mI (32563) esp_rmaker_time: SNTP Synchronised.[0m
+[0;32mI (32563) esp_rmaker_time: The current time is: Mon Dec 14 23:10:09 2026 +0800[CST], DST: No.[0m
+[0;33mW (35033) protocomm_httpd: Closing session with ID: 3223643643[0m
+[0;33mW (35463) protocomm_httpd: Closing session with ID: 2716393266[0m
+[0;33mW (35893) protocomm_httpd: Closing session with ID: 2860475495[0m
+[1;31mE (35893) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (35893) security1: Session setup error 259[0m
+[1;31mE (35893) protocomm_httpd: Data handler failed[0m
+[0;33mW (35893) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (35903) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (35933) protocomm_httpd: Closing session with ID: 1892442302[0m
+[1;31mE (35933) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (35933) security1: Session setup error 259[0m
+[1;31mE (35943) protocomm_httpd: Data handler failed[0m
+[0;33mW (35943) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (35943) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (35953) protocomm_httpd: Closing session with ID: 2891233013[0m
+[1;31mE (35963) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (35963) security1: Session setup error 259[0m
+[1;31mE (35963) protocomm_httpd: Data handler failed[0m
+[0;33mW (35973) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (35983) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (36003) protocomm_httpd: Closing session with ID: 1603906534[0m
+[1;31mE (36003) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (36003) security1: Session setup error 259[0m
+[1;31mE (36003) protocomm_httpd: Data handler failed[0m
+[0;33mW (36013) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (36013) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (38303) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (38303) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (38303) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (38303) mode_mgr: Mode change: MUSIC -> MANUAL[0m
+[0;32mI (38323) lightstick: Mode changed to MANUAL[0m
+[0;32mI (38323) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MANUAL"}}[0m
+[0;32mI (67203) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":100}}[0m
+[0;32mI (77203) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (77203) esp_insights: Sending data to cloud[0m
+[0;32mI (88783) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (88783) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (88783) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (88793) mode_mgr: Mode change: MANUAL -> MUSIC[0m
+[0;32mI (88803) lightstick: Mode changed to MUSIC[0m
+[0;32mI (88803) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"MUSIC"}}[0m
+[0;32mI (93913) esp_rmaker_param: Received params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;32mI (93913) esp_rmaker_param: Found 1 params in write request for Lightstick[0m
+[0;32mI (93913) rmaker_adp: Write via Cloud: control_mode[0m
+[0;32mI (93913) mode_mgr: Mode change: MUSIC -> EVENT[0m
+[0;32mI (93933) lightstick: Mode changed to EVENT[0m
+[0;32mI (93933) esp_rmaker_param: Reporting params: {"Lightstick":{"control_mode":"EVENT"}}[0m
+[0;33mW (95863) protocomm_httpd: Closing session with ID: 3641853645[0m
+[0;33mW (96283) protocomm_httpd: Closing session with ID: 2891337178[0m
+[0;33mW (96723) protocomm_httpd: Closing session with ID: 872007349[0m
+[1;31mE (96723) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (96723) security1: Session setup error 259[0m
+[1;31mE (96723) protocomm_httpd: Data handler failed[0m
+[0;33mW (96733) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (96733) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (96963) protocomm_httpd: Closing session with ID: 3280583349[0m
+[1;31mE (96963) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (96963) security1: Session setup error 259[0m
+[1;31mE (96973) protocomm_httpd: Data handler failed[0m
+[0;33mW (96973) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (96983) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (97033) protocomm_httpd: Closing session with ID: 2695229409[0m
+[1;31mE (97033) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (97033) security1: Session setup error 259[0m
+[1;31mE (97033) protocomm_httpd: Data handler failed[0m
+[0;33mW (97043) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (97043) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (97333) protocomm_httpd: Closing session with ID: 1004331981[0m
+[1;31mE (97343) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (97343) security1: Session setup error 259[0m
+[1;31mE (97343) protocomm_httpd: Data handler failed[0m
+[0;33mW (97343) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (97353) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (130873) protocomm_httpd: Closing session with ID: 2629620179[0m
+[0;33mW (131313) protocomm_httpd: Closing session with ID: 2474511442[0m
+[0;33mW (131743) protocomm_httpd: Closing session with ID: 2269871944[0m
+[1;31mE (131743) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (131743) security1: Session setup error 259[0m
+[1;31mE (131743) protocomm_httpd: Data handler failed[0m
+[0;33mW (131753) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (131763) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (132153) protocomm_httpd: Closing session with ID: 954473331[0m
+[1;31mE (132153) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (132153) security1: Session setup error 259[0m
+[1;31mE (132153) protocomm_httpd: Data handler failed[0m
+[0;33mW (132163) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (132173) protocomm_httpd: Resetting socket session id as socket 60was closed[0m
+[0;33mW (132213) protocomm_httpd: Closing session with ID: 764387947[0m
+[1;31mE (132213) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (132213) security1: Session setup error 259[0m
+[1;31mE (132213) protocomm_httpd: Data handler failed[0m
+[0;33mW (132223) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (132233) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;33mW (132663) protocomm_httpd: Closing session with ID: 3635792138[0m
+[1;31mE (132663) security1: Invalid state of session 1 (expected 0)[0m
+[1;31mE (132663) security1: Session setup error 259[0m
+[1;31mE (132673) protocomm_httpd: Data handler failed[0m
+[0;33mW (132673) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;33mW (132683) protocomm_httpd: Resetting socket session id as socket 59was closed[0m
+[0;32mI (137213) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (137213) esp_insights: Sending data to cloud[0m
+[0;32mI (143263) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (143263) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=1, rev=2[0m
+[0;32mI (143303) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (151043) evt_bcast: Received event broadcast (110 bytes)[0m
+[0;32mI (151043) mode_mgr: Applied Event sequence: 3 colors, 5000 ms, scene=3, rev=3[0m
+[0;32mI (151063) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;33mW (154223) protocomm_httpd: Closing session with ID: 1433459804[0m
+[0;32mI (155063) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (191213) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (191213) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=3, rev=4[0m
+[0;32mI (191223) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (197223) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (197223) esp_insights: Sending data to cloud[0m
+[0;32mI (213323) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (213323) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=0, rev=5[0m
+[0;32mI (213333) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (236813) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (236813) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=3, rev=6[0m
+[0;32mI (236833) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (250033) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (250033) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=2, rev=7[0m
+[0;32mI (250043) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (257233) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (257233) esp_insights: Sending data to cloud[0m
+[0;32mI (262013) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (262013) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=3, rev=8[0m
+[0;32mI (262023) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (267173) evt_bcast: Received event broadcast (140 bytes)[0m
+[0;32mI (267183) mode_mgr: Applied Event sequence: 6 colors, 5000 ms, scene=1, rev=9[0m
+[0;32mI (267193) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#0077FF","battery_level":0}}[0m
+[0;32mI (273733) evt_bcast: Received event broadcast (91 bytes)[0m
+[0;32mI (273733) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=10[0m
+[0;32mI (273743) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#FF9400","battery_level":0}}[0m
+[0;32mI (277613) evt_bcast: Received event broadcast (91 bytes)[0m
+[0;32mI (277613) mode_mgr: Applied Event sequence: 1 colors, 5000 ms, scene=0, rev=11[0m
+[0;32mI (277623) esp_rmaker_param: Reporting params: {"Lightstick":{"Power":true,"Hue":280,"Saturation":100,"control_mode":"EVENT","personal_color":"#AA00FF","shake_enabled":false,"active_color":"#FF0000","battery_level":0}}[0m
+[0;33mW (298543) protocomm_httpd: Closing session with ID: 3695422499[0m
+[0;32mI (299643) esp_rmaker_node_config: Generated Node config of length 3282[0m
+[0;32mI (317243) esp_rmaker_param: Reporting params: {"Lightstick":{"battery_level":0}}[0m
+[0;32mI (317243) esp_insights: Sending data to cloud[0m

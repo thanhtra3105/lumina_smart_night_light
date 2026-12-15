@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "lightstick",
-    "project_version":    "2.0.0",
+    "project_version":    "2.0.2",
     "project_path":       "E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/lightstick",
     "idf_path":           "C:/Users/ADMIN/esp/v5.5.1/esp-idf",
     "build_dir":          "E:/THANHTRA/KI_9/PBL5/book-esp32c3-iot-projects-main/device_firmware/lightstick/build",

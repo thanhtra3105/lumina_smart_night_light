@@ -20,7 +20,7 @@ set(EXTRA_COMPONENT_DIRS
     $ENV{RAIMAKER_PATH}/examples/common/rmaker_app_insights
 )
 
-set(PROJECT_VER "2.0.0")
+set(PROJECT_VER "2.0.2")
 
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
 project(lightstick)

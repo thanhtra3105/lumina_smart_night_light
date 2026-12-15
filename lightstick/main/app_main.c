@@ -129,6 +129,12 @@ static void validate_ota_image(void)
 
 void app_main(void)
 {
+    /* Reduce verbose component logs to lower CPU/UART overhead */
+    esp_log_level_set("NimBLE", ESP_LOG_WARN);
+    esp_log_level_set("wifi", ESP_LOG_WARN);
+    esp_log_level_set("heap_metrics", ESP_LOG_WARN);
+    esp_log_level_set("wifi_metrics", ESP_LOG_WARN);
+
     ESP_LOGI(TAG, "=== Smart Lightstick ESP32-C3 MVP Starting ===");
 
     app_storage_init();
@@ -176,13 +182,12 @@ void app_main(void)
         char active_hex[8];
         mode_manager_get_active_color_hex(active_hex, sizeof(active_hex));
         const char *mode_str = mode_manager_mode_to_str(mode_manager_get_mode());
-        int batt_mv = battery_adc_get_mv();
         uint8_t batt_pct = battery_adc_get_pct();
 
-        ESP_LOGI(TAG, "Status: mode=%s color=%s batt=%dmV (%u%%) free_heap=%lu min_heap=%lu",
-                 mode_str, active_hex, batt_mv, batt_pct,
-                 (unsigned long)esp_get_free_heap_size(),
-                 (unsigned long)esp_get_minimum_free_heap_size());
+        // ESP_LOGI(TAG, "Status: mode=%s color=%s batt=%dmV (%u%%) free_heap=%lu min_heap=%lu",
+        //          mode_str, active_hex, battery_adc_get_mv(), batt_pct,
+        //          (unsigned long)esp_get_free_heap_size(),
+        //          (unsigned long)esp_get_minimum_free_heap_size());
 
         int diff_batt = (int)batt_pct - last_reported_batt;
         if (diff_batt < 0) diff_batt = -diff_batt;
